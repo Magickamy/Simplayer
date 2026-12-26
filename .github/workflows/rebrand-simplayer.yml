@@ -12,7 +12,7 @@ concurrency:
 jobs:
   rebrand:
     runs-on: ubuntu-latest
-    timeout-minutes: 4
+    timeout-minutes: 1
     steps:
       - uses: actions/checkout@v4
       - run: python3 scripts/rebrand_simplayer.py
