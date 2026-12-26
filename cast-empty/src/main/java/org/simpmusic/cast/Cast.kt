@@ -17,6 +17,11 @@ fun initCast(context: Context): Boolean {
 
 fun isCastAvailable(): Boolean = false
 
+// Keep the helper API in parity with the full Cast implementation.
+fun isGoogleCastSessionActive(): Boolean = false
+
+fun isCastPlaybackFinished(): Boolean = false
+
 fun wrapWithCastPlayer(
     context: Context,
     localPlayer: Player,
