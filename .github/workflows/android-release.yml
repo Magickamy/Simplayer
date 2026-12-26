@@ -20,6 +20,7 @@ jobs:
   build-full-release:
     name: Build full release version
     runs-on: ubuntu-latest
+    timeout-minutes: 120
     defaults:
       run:
         shell: bash
@@ -82,6 +83,7 @@ jobs:
   build-vivo-release:
     name: Build vivo release version
     runs-on: ubuntu-latest
+    timeout-minutes: 120
     defaults:
       run:
         shell: bash
@@ -142,6 +144,7 @@ jobs:
   build-foss-release:
     name: Build foss release version
     runs-on: ubuntu-latest
+    timeout-minutes: 120
     defaults:
       run:
         shell: bash
