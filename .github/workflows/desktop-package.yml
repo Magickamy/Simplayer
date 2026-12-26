@@ -41,7 +41,7 @@ jobs:
   build-desktop-packages:
     name: Build desktop packages (AppImage + Mac zip + Windows msix)
     runs-on: ubuntu-22.04
-    timeout-minutes: 4
+    timeout-minutes: 60
     defaults:
       run:
         shell: bash
@@ -201,7 +201,7 @@ jobs:
   wrap-mac-dmg:
     name: Wrap macOS .zip → .dmg (installer UX)
     runs-on: macos-latest
-    timeout-minutes: 4
+    timeout-minutes: 60
     needs: build-desktop-packages
     defaults:
       run:

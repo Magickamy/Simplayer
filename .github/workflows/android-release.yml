@@ -24,7 +24,7 @@ jobs:
   lint-vital:
     name: Lint release (${{ matrix.name }})
     runs-on: ubuntu-latest
-    timeout-minutes: 4
+    timeout-minutes: 60
     strategy:
       fail-fast: false
       matrix:
@@ -43,7 +43,7 @@ jobs:
   build-full-release:
     name: Build full release version
     runs-on: ubuntu-latest
-    timeout-minutes: 4
+    timeout-minutes: 60
     env:
       ORG_GRADLE_PROJECT_skipLintVital: "true"
     defaults:
@@ -108,7 +108,7 @@ jobs:
   build-vivo-release:
     name: Build vivo release version
     runs-on: ubuntu-latest
-    timeout-minutes: 4
+    timeout-minutes: 60
     env:
       ORG_GRADLE_PROJECT_skipLintVital: "true"
     defaults:
@@ -171,7 +171,7 @@ jobs:
   build-foss-release:
     name: Build foss release version
     runs-on: ubuntu-latest
-    timeout-minutes: 4
+    timeout-minutes: 60
     env:
       ORG_GRADLE_PROJECT_skipLintVital: "true"
     defaults:
@@ -216,7 +216,7 @@ jobs:
   build-desktop-packages:
     name: Build desktop packages (AppImage + Mac zip + Windows msix)
     runs-on: ubuntu-22.04
-    timeout-minutes: 4
+    timeout-minutes: 60
     defaults:
       run:
         shell: bash
@@ -380,7 +380,7 @@ jobs:
   wrap-mac-dmg:
     name: Wrap macOS .zip → .dmg (installer UX)
     runs-on: macos-latest
-    timeout-minutes: 4
+    timeout-minutes: 60
     needs: build-desktop-packages
     defaults:
       run:
@@ -454,7 +454,7 @@ jobs:
     permissions:
       contents: read
     runs-on: xcode-27
-    timeout-minutes: 4
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v6
         with:
