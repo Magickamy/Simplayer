@@ -1,5 +1,9 @@
 name: Build APK for Release (Full & FOSS) && Desktop app && iOS IPA release
 
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
 on:
   workflow_dispatch:
   push:
