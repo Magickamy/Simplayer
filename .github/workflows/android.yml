@@ -123,7 +123,7 @@ jobs:
           path: composeApp/src/commonMain/composeResources/files
 
       - name: Build release APK
-        timeout-minutes: 2
+        timeout-minutes: 3
         run: ./scripts/gradle_ci.sh androidApp:assembleRelease
 
       - name: Check build-tools version
@@ -203,7 +203,7 @@ jobs:
           path: composeApp/src/commonMain/composeResources/files
 
       - name: Build vivo release APK
-        timeout-minutes: 2
+        timeout-minutes: 3
         run: ./scripts/gradle_ci.sh vivoAndroidApp:assembleRelease
 
       - name: Check build-tools version
