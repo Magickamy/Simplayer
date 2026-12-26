@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """One-time, repository-wide SimpMusic -> Simplayer rebrand."""
 from pathlib import Path
+import re
 import subprocess
 
 ROOT = Path.cwd()
@@ -33,8 +34,16 @@ for path in tracked_files():
         continue
     protected = "Based on SimpMusic by maxrave-dev"
     text = text.replace(protected, LEGAL_SENTINEL)
+    # Keep upstream URLs intact; those must continue pointing to the original project.
+    urls = []
+    def hold_url(match):
+        urls.append(match.group(0))
+        return f"__UPSTREAM_URL_{len(urls)-1}__"
+    text = re.sub(r"https?://[^\\s\\\"'<>]+", hold_url, text)
     for old, new in replacements:
         text = text.replace(old, new)
+    for index, url in enumerate(urls):
+        text = text.replace(f"__UPSTREAM_URL_{index}__", url)
     text = text.replace(LEGAL_SENTINEL, protected)
     if text.encode("utf-8") != data:
         path.write_text(text, encoding="utf-8", newline="")
