@@ -25,14 +25,14 @@ plugins {
     id("org.gradle.toolchains.foojay-resolver-convention") version "1.0.0"
 }
 
-// Core modules live in the `core` git submodule INSIDE this repo.
-// We intentionally resolve ONLY the in-repo submodule and no longer probe a
+// Core modules live in the `Core` source directory inside this repo.
+// We intentionally resolve ONLY the in-repo Core source directory and no longer probe a
 // sibling `../core` outside SimpMusic: another project (FPT Play `core`) shares
 // the same folder name one level up, and the old co-development lookup bound to
 // it by mistake, breaking configuration with ":common ... does not exist".
-val coreDir = File(rootDir, "core")
-val serviceDir = File(rootDir, "core/service")
-val mediaDir = File(rootDir, "core/media")
+val coreDir = File(rootDir, "Core")
+val serviceDir = File(rootDir, "Core/service")
+val mediaDir = File(rootDir, "Core/media")
 
 rootProject.name = "SimpMusic"
 include(
