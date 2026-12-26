@@ -1,0 +1,60 @@
+/*
+ * SimpMusic - https://github.com/maxrave-dev/SimpMusic
+ * Copyright (C) 2023-present maxrave-dev and contributors
+ *
+ * Licensed under the GNU General Public License v3.0 with additional terms
+ * under section 7 (see the LICENSE file). In short:
+ * - Do not use this code in closed-source or non-GPL software. Any software
+ *   that includes it and is distributed must be released, with its full
+ *   source code, under the GPL v3.
+ * - Keep this notice intact and show "Based on SimpMusic by maxrave-dev"
+ *   in the app's About or Credits screen.
+ * - Give modified versions a different name, application ID and icon, and do
+ *   not use the SimpMusic name or logo.
+ * - Do not use this code to train, fine-tune or evaluate AI models.
+ *
+ * Violations will be reported, including DMCA takedown notices to the
+ * hosting service or app store.
+ */
+
+package com.magickamy.simplayer.ios
+
+import com.magickamy.simplayer.MetricsBridge
+import com.magickamy.simplayer.WebViewLinkBridge
+import com.magickamy.simplayer.cast.CastBridge
+
+fun iosAppDidLaunch() = com.magickamy.simplayer.iosAppDidLaunch()
+
+fun iosAppDidBecomeActive() = com.magickamy.simplayer.iosAppDidBecomeActive()
+
+fun iosAppDidEnterBackground() = com.magickamy.simplayer.iosAppDidEnterBackground()
+
+fun iosHandleBackgroundSessionEvents(
+    identifier: String,
+    completion: () -> Unit,
+) = com.magickamy.simplayer.iosHandleBackgroundSessionEvents(identifier, completion)
+
+fun iosSetCastBridge(bridge: CastBridge) = com.magickamy.simplayer.iosSetCastBridge(bridge)
+
+fun iosSetMetricsBridge(bridge: MetricsBridge) = com.magickamy.simplayer.iosSetMetricsBridge(bridge)
+
+fun iosSetWebViewLinkBridge(bridge: WebViewLinkBridge) = com.magickamy.simplayer.iosSetWebViewLinkBridge(bridge)
+
+/** What Swift's GoogleCast listeners report (CastBridge.swift); composeApp's own object is not exported. */
+object CastEvents {
+    fun devicesChanged(
+        ids: List<String>,
+        names: List<String>,
+        connectedId: String?,
+    ) = com.magickamy.simplayer.cast.CastEvents.devicesChanged(ids, names, connectedId)
+
+    fun sessionChanged(deviceName: String?) = com.magickamy.simplayer.cast.CastEvents.sessionChanged(deviceName)
+
+    fun statusChanged(
+        playing: Boolean,
+        buffering: Boolean,
+        positionMs: Long,
+        durationMs: Long,
+        finished: Boolean,
+    ) = com.magickamy.simplayer.cast.CastEvents.statusChanged(playing, buffering, positionMs, durationMs, finished)
+}

@@ -332,7 +332,7 @@ fn command(archived: bool) -> (Command, Option<PathBuf>) {
     }
     cmd.arg("-cp")
         .arg(lib.join("*"))
-        .arg("com.maxrave.simpmusic.server.MainKt");
+        .arg("com.magickamy.simplayer.server.MainKt");
     (cmd, archive)
 }
 

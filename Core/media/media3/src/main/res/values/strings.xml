@@ -7,7 +7,7 @@
     <string name="repeat_all">Repeat All</string>
     <string name="repeat_off">Repeat Off</string>
     <string name="shuffle">Shuffle</string>
-    <string name="notification_channel_name" translatable="false">SimpMusic Playback Notification</string>
+    <string name="notification_channel_name" translatable="false">Simplayer Playback Notification</string>
     <string name="home">Home</string>
     <string name="search">Search</string>
     <string name="library">Library</string>
@@ -24,7 +24,7 @@
     <string name="pinned">Pinned</string>
     <string name="quick_add">Quick add</string>
     <string name="quick_add_done">Added to %1$s</string>
-    <string name="quick_add_not_set">Pick a Quick-add playlist in SimpMusic, Settings, Android Auto</string>
+    <string name="quick_add_not_set">Pick a Quick-add playlist in Simplayer, Settings, Android Auto</string>
     <string name="quick_add_failed">Couldn\'t add this song</string>
     <string name="nothing_playing">Nothing is playing</string>
     <plurals name="n_song">

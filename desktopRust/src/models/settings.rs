@@ -341,7 +341,7 @@ mod tests {
     /// The server's table, read off its source: a key, how it is declared there, and whether it can be written.
     fn table() -> HashMap<String, (String, bool)> {
         let source = include_str!(
-            "../../../desktopServer/src/main/kotlin/com/maxrave/simpmusic/server/bridge/SettingsTable.kt"
+            "../../../desktopServer/src/main/kotlin/com/magickamy/simplayer/server/bridge/SettingsTable.kt"
         );
         let end = source
             .find("private val TEXT_SIZES")
@@ -394,7 +394,7 @@ mod tests {
             assert_eq!(table[key].0, "secret", "{key}");
         }
         let source = include_str!(
-            "../../../desktopServer/src/main/kotlin/com/maxrave/simpmusic/server/bridge/SettingsTable.kt"
+            "../../../desktopServer/src/main/kotlin/com/magickamy/simplayer/server/bridge/SettingsTable.kt"
         );
         for private in [
             "Token",

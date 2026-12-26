@@ -6,7 +6,7 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-SOURCE = ROOT.parent / "composeApp/src/commonMain/kotlin/com/maxrave/simpmusic/ui/icon"
+SOURCE = ROOT.parent / "composeApp/src/commonMain/kotlin/com/magickamy/simplayer/ui/icon"
 ASSETS = ROOT / "assets/icons"
 RUST = ROOT / "src/icons/generated.rs"
 COMMANDS = {

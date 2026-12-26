@@ -4,7 +4,7 @@
 
 # The routes: every body and event is a @Serializable class of this package, found through its serializer, and
 # Main.kt looks its own class up by name for the version.
--keep class com.maxrave.simpmusic.server.** { *; }
+-keep class com.magickamy.simplayer.server.** { *; }
 
 # Ktor's server finds its engine's settings and its plugins' configuration by reflection.
 -keep class io.ktor.server.** { *; }

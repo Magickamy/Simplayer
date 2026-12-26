@@ -34,8 +34,8 @@ object Config {
      */
     val OFFICIAL_PACKAGE_NAMES =
         setOf(
-            "com.maxrave.simpmusic",
-            "com.maxrave.simpmusic.dev",
+            "com.magickamy.simplayer",
+            "com.magickamy.simplayer.dev",
             "com.spotify.music",
         )
 

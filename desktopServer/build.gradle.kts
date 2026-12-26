@@ -28,7 +28,7 @@ kotlin {
 }
 
 application {
-    mainClass = "com.maxrave.simpmusic.server.MainKt"
+    mainClass = "com.magickamy.simplayer.server.MainKt"
 }
 
 tasks.jar {
@@ -153,8 +153,8 @@ tasks.register<JavaExec>("proguardServer") {
                 }
                 appendLine("-outjars '${output.invariantSeparatorsPath}'")
                 jmods.sorted().forEach { appendLine("-libraryjars '${it.invariantSeparatorsPath}'(!**.jar;!module-info.class)") }
-                appendLine("-keep public class com.maxrave.simpmusic.server.MainKt { public static void main(java.lang.String[]); }")
-                appendLine("-keep public class com.maxrave.simpmusic.server.MainKt { public static void main(); }")
+                appendLine("-keep public class com.magickamy.simplayer.server.MainKt { public static void main(java.lang.String[]); }")
+                appendLine("-keep public class com.magickamy.simplayer.server.MainKt { public static void main(); }")
                 rules.forEach { appendLine("-include '${it.invariantSeparatorsPath}'") }
             },
         )

@@ -12,7 +12,7 @@ permissions:
 jobs:
   vendor-core:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 4
     steps:
       - name: Checkout Simplayer
         uses: actions/checkout@v4
@@ -38,6 +38,8 @@ jobs:
           rm -rf Core/.git
           rm -rf core-source
           rm -f .gitmodules
+          git add -A
+          python3 scripts/rebrand_simplayer.py
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A

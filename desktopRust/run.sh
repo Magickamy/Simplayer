@@ -51,7 +51,7 @@ case "${1:-}" in
   --compare)
     if [ "$#" -ne 1 ]; then echo "Usage: desktopRust/run.sh --compare" >&2; exit 2; fi
     reference="$PWD/composeApp/build/ui-reference"
-    UI_REFERENCE_DIR="$reference" ./gradlew :composeApp:jvmTest --tests "com.maxrave.simpmusic.ui.UiReferenceTest" --rerun
+    UI_REFERENCE_DIR="$reference" ./gradlew :composeApp:jvmTest --tests "com.magickamy.simplayer.ui.UiReferenceTest" --rerun
     result=0
     run_gallery --compare "$reference" "$reference/report" || result=$?
     if [ -f "$reference/report/report.html" ]; then

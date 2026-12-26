@@ -77,7 +77,7 @@
         </intent>
     </queries>
     <queries>
-        <package android:name="com.maxrave.simpmusic" />
+        <package android:name="com.magickamy.simplayer" />
     </queries>
     <queries>
         <intent>

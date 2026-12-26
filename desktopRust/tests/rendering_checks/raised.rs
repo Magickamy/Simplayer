@@ -549,7 +549,7 @@ fn a_crash() -> Result<()> {
             .event(appearance(mode, "en", "DEFAULT", false, false));
         stage.settle()?;
         let frames: String = (0..60)
-            .map(|i| format!("\tat com.maxrave.simpmusic.server.SomeClass$aMethod{i}$1.invokeSuspend(SomeClass.kt:{i})\n"))
+            .map(|i| format!("\tat com.magickamy.simplayer.server.SomeClass$aMethod{i}$1.invokeSuspend(SomeClass.kt:{i})\n"))
             .collect();
         let report = Report {
             thread: Some("DefaultDispatcher-worker-3".into()),

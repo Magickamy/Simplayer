@@ -23,7 +23,7 @@ plugins {
 val androidAppDir = rootProject.file("androidApp")
 
 android {
-    namespace = "com.maxrave.simpmusic"
+    namespace = "com.magickamy.simplayer"
     compileSdk {
         version = release(37) { minorApiLevel = 2 }
     }

@@ -45,7 +45,7 @@ kotlin {
         freeCompilerArgs.add("-Xexpect-actual-classes")
     }
     android {
-        namespace = "com.maxrave.simpmusic.composeapp"
+        namespace = "com.magickamy.simplayer.composeapp"
         compileSdk {
             version = release(37) { minorApiLevel = 2 }
         }
@@ -851,7 +851,7 @@ val mpvSetupAll by tasks.registering {
 }
 
 buildkonfig {
-    packageName = "com.maxrave.simpmusic"
+    packageName = "com.magickamy.simplayer"
     exposeObjectWithName = "BuildKonfig"
     defaultConfigs {
         val versionName =

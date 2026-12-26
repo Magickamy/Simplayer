@@ -1,36 +1,25 @@
 name: Rebrand SimpMusic to Simplayer
-
 on:
+  workflow_dispatch:
   push:
-    branches:
-      - dev
-    paths:
-      - .github/workflows/rebrand-simplayer.yml
-      - scripts/rebrand_simplayer.py
-
+    branches: [main, dev]
+    paths: [.github/workflows/rebrand-simplayer.yml, scripts/rebrand_simplayer.py]
 permissions:
   contents: write
-
+concurrency:
+  group: rebrand-${{ github.ref }}
+  cancel-in-progress: true
 jobs:
   rebrand:
-    if: github.event_name == 'push'
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 4
     steps:
-      - name: Checkout branch
-        uses: actions/checkout@v4
-        with:
-          ref: ${{ github.ref_name }}
-          fetch-depth: 0
-      - name: Apply repository-wide rename
-        run: python3 scripts/rebrand_simplayer.py
-      - name: Commit migration
+      - uses: actions/checkout@v4
+      - run: python3 scripts/rebrand_simplayer.py
+      - name: Commit if changed
         run: |
-          if [ -n "$(git status --porcelain)" ]; then
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git commit -m "Rebrand application and technical identifiers as Simplayer"
-            git push origin HEAD:${{ github.ref_name }}
-          else
-            echo "No changes required."
-          fi
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: apply Simplayer identity"
+          git push origin "HEAD:${GITHUB_REF_NAME}"

@@ -24,7 +24,7 @@ jobs:
   build-full-release:
     name: Build full release version
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 4
     defaults:
       run:
         shell: bash
@@ -87,7 +87,7 @@ jobs:
   build-vivo-release:
     name: Build vivo release version
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 4
     defaults:
       run:
         shell: bash
@@ -148,7 +148,7 @@ jobs:
   build-foss-release:
     name: Build foss release version
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 4
     defaults:
       run:
         shell: bash
@@ -197,7 +197,7 @@ jobs:
       contents: read
     # As build-ios-release: what macOS draws around a window goes by the SDK the app was linked with.
     runs-on: xcode-27
-    timeout-minutes: 240
+    timeout-minutes: 4
     defaults:
       run:
         shell: bash
@@ -314,7 +314,7 @@ jobs:
     permissions:
       contents: read
     runs-on: xcode-27
-    timeout-minutes: 120
+    timeout-minutes: 4
     steps:
       - uses: actions/checkout@v6
         with:
