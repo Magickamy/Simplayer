@@ -65,6 +65,9 @@ for path in sorted(ROOT.rglob("*"), key=lambda p: len(p.parts), reverse=True):
     if name != path.name:
         target = path.with_name(name)
         if target.exists():
+            if path.is_dir() and not any(path.iterdir()):
+                path.rmdir()
+                continue
             raise RuntimeError(f"Refusing to overwrite path: {target}")
         path.rename(target)
 
