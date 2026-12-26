@@ -2,6 +2,7 @@
 """One-time, repository-wide SimpMusic -> Simplayer rebrand."""
 from pathlib import Path
 import re
+import shutil
 import subprocess
 
 ROOT = Path.cwd()
@@ -74,7 +75,21 @@ for path in sorted(ROOT.rglob("*"), key=lambda p: len(p.parts), reverse=True):
     if name != path.name:
         target = path.with_name(name)
         if target.exists():
-            if path.is_dir() and not any(path.iterdir()):
+            if path.is_dir() and target.is_dir():
+                # File-level moves may already have populated the destination.
+                # Merge any remaining tracked/untracked children without overwriting.
+                for child in list(path.iterdir()):
+                    destination = target / child.name
+                    if destination.exists():
+                        if child.is_dir() and destination.is_dir():
+                            shutil.copytree(child, destination, dirs_exist_ok=True)
+                            shutil.rmtree(child)
+                        elif child.is_file() and destination.is_file() and child.read_bytes() == destination.read_bytes():
+                            child.unlink()
+                        else:
+                            raise RuntimeError(f"Conflicting paths during directory merge: {child}")
+                    else:
+                        child.rename(destination)
                 path.rmdir()
                 continue
             raise RuntimeError(f"Refusing to overwrite path: {target}")
