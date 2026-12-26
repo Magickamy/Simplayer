@@ -17,6 +17,12 @@ fun initCast(context: Context): Boolean {
 
 fun isCastAvailable(): Boolean = false
 
+/** No Google Cast session exists in non-Cast builds. */
+fun isGoogleCastSessionActive(): Boolean = false
+
+/** Non-Cast builds cannot report a completed Google Cast queue. */
+fun isCastPlaybackFinished(): Boolean = false
+
 fun wrapWithCastPlayer(
     context: Context,
     localPlayer: Player,
