@@ -4,6 +4,7 @@ import android.content.Context
 import androidx.media3.cast.CastPlayer
 import androidx.media3.common.Player
 import androidx.mediarouter.media.MediaRouteSelector
+import com.google.android.gms.cast.MediaStatus
 import com.google.android.gms.cast.framework.CastContext
 import com.google.android.gms.common.ConnectionResult
 import com.google.android.gms.common.GoogleApiAvailability
@@ -48,6 +49,33 @@ fun initCast(context: Context): Boolean {
 }
 
 fun isCastAvailable(): Boolean = castAvailable
+
+/**
+ * Returns true only while a Google Cast session is connected.
+ * Safe to call from playback callbacks and on devices without Play Services.
+ */
+fun isGoogleCastSessionActive(): Boolean =
+    try {
+        castContext?.sessionManager?.currentCastSession?.isConnected == true
+    } catch (e: Exception) {
+        Logger.e(TAG, "Failed to read Cast session state: ${e.message}", e)
+        false
+    }
+
+/**
+ * True when the receiver has entered IDLE because its media queue finished.
+ * Other IDLE reasons (interruption, cancellation, error) are not treated as completion.
+ */
+fun isCastPlaybackFinished(): Boolean =
+    try {
+        val client = castContext?.sessionManager?.currentCastSession?.remoteMediaClient
+        client != null &&
+            client.playerState == MediaStatus.PLAYER_STATE_IDLE &&
+            client.idleReason == MediaStatus.IDLE_REASON_FINISHED
+    } catch (e: Exception) {
+        Logger.e(TAG, "Failed to read Cast playback state: ${e.message}", e)
+        false
+    }
 
 /**
  * Wraps [localPlayer] in a [CastPlayer] so playback can switch seamlessly between
