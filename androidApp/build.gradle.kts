@@ -14,6 +14,8 @@ plugins {
 }
 
 android {
+    // CI runs lintVital in its own job to fit the time limit.
+    lint { checkReleaseBuilds = !providers.gradleProperty("skipLintVital").isPresent }
     val abis = arrayOf("armeabi-v7a", "arm64-v8a", "x86_64")
 
     namespace = "com.magickamy.simplayer"

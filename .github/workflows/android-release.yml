@@ -21,10 +21,31 @@ permissions:
   contents: write
 
 jobs:
+  lint-vital:
+    name: Lint release (${{ matrix.name }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { name: full, task: "androidApp:lintVitalRelease", full: "true" }
+          - { name: vivo, task: "vivoAndroidApp:lintVitalRelease", full: "true" }
+          - { name: foss, task: "androidApp:lintVitalRelease", full: "false" }
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-java@v5
+        with: {distribution: microsoft, java-version: '21'}
+      - uses: gradle/actions/setup-gradle@v4
+        with: {cache-read-only: false}
+      - run: ./gradlew ${{ matrix.task }} -PisFullBuild=${{ matrix.full }}
+
   build-full-release:
     name: Build full release version
     runs-on: ubuntu-latest
     timeout-minutes: 4
+    env:
+      ORG_GRADLE_PROJECT_skipLintVital: "true"
     defaults:
       run:
         shell: bash
@@ -88,6 +109,8 @@ jobs:
     name: Build vivo release version
     runs-on: ubuntu-latest
     timeout-minutes: 4
+    env:
+      ORG_GRADLE_PROJECT_skipLintVital: "true"
     defaults:
       run:
         shell: bash
@@ -149,6 +172,8 @@ jobs:
     name: Build foss release version
     runs-on: ubuntu-latest
     timeout-minutes: 4
+    env:
+      ORG_GRADLE_PROJECT_skipLintVital: "true"
     defaults:
       run:
         shell: bash
