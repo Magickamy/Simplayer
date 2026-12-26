@@ -64,6 +64,9 @@ include(
     ":listenTogether",
     ":loginSync",
     ":listenbrainz",
+    ":librefm",
+    ":teal",
+    ":lanCast",
 )
 
 // The iOS app's framework (see iosFramework/build.gradle.kts), opt-in like composeApp's iOS targets.
@@ -94,3 +97,6 @@ project(":media3").projectDir = File(mediaDir, "media3")
 project(":media3-ui").projectDir = File(mediaDir, "media3-ui")
 
 enableFeaturePreview("TYPESAFE_PROJECT_ACCESSORS")
+project(":librefm").projectDir = File(serviceDir, "librefm")
+project(":teal").projectDir = File(serviceDir, "teal")
+project(":lanCast").projectDir = File(serviceDir, "lanCast")
