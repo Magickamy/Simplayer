@@ -26,7 +26,7 @@ on:
       - '.github/ISSUE_TEMPLATE/**'
 
 jobs:
-  build:
+  libraries:
     runs-on: ubuntu-latest
     timeout-minutes: 4
     steps:
@@ -39,7 +39,10 @@ jobs:
         with:
           java-version: 21
           distribution: "microsoft"
-          cache: 'gradle'
+
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          cache-read-only: false
 
       - name: Update build product flavor
         run: |
@@ -65,10 +68,63 @@ jobs:
           echo "DISCORD_CLIENT_ID=${{ secrets.DISCORD_CLIENT_ID }}" >> ./local.properties
 
       - name: Generate aboutLibraries.json
-        run: ./gradlew exportLibraryDefinitions
+        run: ./scripts/gradle_ci.sh exportLibraryDefinitions
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: aboutlibraries
+          path: composeApp/src/commonMain/composeResources/files/aboutlibraries.json
+
+  build:
+    needs: libraries
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          submodules: 'recursive'
+
+      - name: set up JDK 21
+        uses: actions/setup-java@v4
+        with:
+          java-version: 21
+          distribution: "microsoft"
+
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          cache-read-only: false
+
+      - name: Update build product flavor
+        run: |
+          echo "" >> ./gradle.properties
+          echo "isFullBuild=true" >> ./gradle.properties
+
+      - name: Update Sentry Secrets
+        env:
+          SENTRY_DSN: ${{ secrets.SENTRY_DSN }}
+          SENTRY_AUTH_TOKEN: ${{ secrets.SENTRY_AUTH_TOKEN }}
+        run: |
+          echo 'SENTRY_DSN=${{ secrets.SENTRY_DSN }}' > ./local.properties
+          echo "SENTRY_AUTH_TOKEN=${{ secrets.SENTRY_AUTH_TOKEN }}" >> ./local.properties
+
+      - name: Update Last.fm secrets
+        env:
+          LASTFM_API_KEY: ${{ secrets.LASTFM_API_KEY }}
+          LASTFM_SECRET: ${{ secrets.LASTFM_SECRET }}
+          DISCORD_CLIENT_ID: ${{ secrets.DISCORD_CLIENT_ID }}
+        run: |
+          echo "LASTFM_API_KEY=${{ secrets.LASTFM_API_KEY }}" >> ./local.properties
+          echo "LASTFM_SECRET=${{ secrets.LASTFM_SECRET }}" >> ./local.properties
+          echo "DISCORD_CLIENT_ID=${{ secrets.DISCORD_CLIENT_ID }}" >> ./local.properties
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: aboutlibraries
+          path: composeApp/src/commonMain/composeResources/files
 
       - name: Build release APK
-        run: ./gradlew androidApp:assembleRelease
+        timeout-minutes: 2
+        run: ./scripts/gradle_ci.sh androidApp:assembleRelease
 
       - name: Check build-tools version
         shell: bash
@@ -100,6 +156,7 @@ jobs:
 
   # SimpMusic for vivo (vivoAndroidApp, com.spotify.music), same Full build as above.
   build-vivo:
+    needs: libraries
     runs-on: ubuntu-latest
     timeout-minutes: 4
     steps:
@@ -112,7 +169,10 @@ jobs:
         with:
           java-version: 21
           distribution: "microsoft"
-          cache: 'gradle'
+
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          cache-read-only: false
 
       - name: Update build product flavor
         run: |
@@ -137,11 +197,14 @@ jobs:
           echo "LASTFM_SECRET=${{ secrets.LASTFM_SECRET }}" >> ./local.properties
           echo "DISCORD_CLIENT_ID=${{ secrets.DISCORD_CLIENT_ID }}" >> ./local.properties
 
-      - name: Generate aboutLibraries.json
-        run: ./gradlew exportLibraryDefinitions
+      - uses: actions/download-artifact@v4
+        with:
+          name: aboutlibraries
+          path: composeApp/src/commonMain/composeResources/files
 
       - name: Build vivo release APK
-        run: ./gradlew vivoAndroidApp:assembleRelease
+        timeout-minutes: 2
+        run: ./scripts/gradle_ci.sh vivoAndroidApp:assembleRelease
 
       - name: Check build-tools version
         shell: bash
