@@ -1,5 +1,9 @@
 name: Build desktop packages (cross-OS via Conveyor)
 
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
 # Two-job pipeline:
 #  1) build-desktop-packages (ubuntu-22.04) — Conveyor cross-builds
 #     AppImage, Mac .zip (aarch64 + amd64), Windows .msix from Linux.
