@@ -43,7 +43,7 @@ env:
 jobs:
   triage:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 4
     steps:
       - name: Triage untrusted PRs
         id: triage

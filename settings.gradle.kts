@@ -34,7 +34,7 @@ val coreDir = File(rootDir, "Core")
 val serviceDir = File(rootDir, "Core/service")
 val mediaDir = File(rootDir, "Core/media")
 
-rootProject.name = "SimpMusic"
+rootProject.name = "Simplayer"
 include(
     ":androidApp",
     ":vivoAndroidApp",

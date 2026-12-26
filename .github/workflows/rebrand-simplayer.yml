@@ -1,0 +1,25 @@
+name: Rebrand SimpMusic to Simplayer
+on:
+  workflow_dispatch:
+  push:
+    branches: [main, dev]
+    paths: [.github/workflows/rebrand-simplayer.yml, scripts/rebrand_simplayer.py]
+permissions:
+  contents: write
+concurrency:
+  group: rebrand-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  rebrand:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/rebrand_simplayer.py
+      - name: Commit if changed
+        run: |
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: apply Simplayer identity"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
