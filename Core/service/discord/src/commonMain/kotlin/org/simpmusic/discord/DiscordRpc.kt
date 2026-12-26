@@ -87,8 +87,8 @@ class DiscordRpc(
         val endTime = now + ((durationMillis - currentPlaybackTimeMillis) / playbackSpeed).toLong()
         val buttons =
             listOf(
-                "Listen on SimpMusic" to "https://simpmusic.org/app/watch?v=${song.videoId}",
-                "Visit SimpMusic" to "https://github.com/maxrave-dev/SimpMusic",
+                "Listen on Simplayer" to "https://music.youtube.com/watch?v=${song.videoId}",
+                "Visit Simplayer" to "https://github.com/Magickamy/Simplayer",
             )
         gateway.sendPresence(
             Presence(
@@ -156,6 +156,6 @@ class DiscordRpc(
         const val TYPE_LISTENING = 2
         const val USER_AGENT = "Discord-Android/314013;RNA"
         const val APP_ICON =
-            "https://api.simpmusic.org/storage/v1/object/public/images/logo.png"
+            "https://disabled.invalid/storage/v1/object/public/images/logo.png"
     }
 }

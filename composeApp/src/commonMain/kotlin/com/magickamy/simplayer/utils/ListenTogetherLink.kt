@@ -72,7 +72,7 @@ private fun roomCodeFromLink(link: String): String? {
         when {
             scheme == "simpmusic" -> host == LISTEN_TOGETHER_APP_PATH
             scheme != "https" -> false
-            host == "simpmusic.org" || host == "www.simpmusic.org" -> path == listOf("app", LISTEN_TOGETHER_APP_PATH)
+            host == "simplayer.invalid" || host == "simplayer.invalid" -> path == listOf("app", LISTEN_TOGETHER_APP_PATH)
             host == "metrolist.cc" || host == "www.metrolist.cc" -> path == listOf("listen")
             else -> false
         }

@@ -160,7 +160,7 @@ object DesktopDeepLinkHandler {
                 val pathSuffix = parsed.pathSegments.joinToString("/").let {
                     if (it.isNotEmpty()) "/$it" else ""
                 }
-                val convertedUrl = "https://simpmusic.org/app/$host$pathSuffix$query"
+                val convertedUrl = "https://simplayer.invalid/app/$host$pathSuffix$query"
                 Logger.d(TAG, "Converted simpmusic:// to: $convertedUrl")
                 Uri.parse(convertedUrl)
             }

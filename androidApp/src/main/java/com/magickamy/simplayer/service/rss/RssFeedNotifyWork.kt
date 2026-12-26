@@ -192,10 +192,10 @@ class RssFeedNotifyWork(
 
     companion object {
         private const val TAG = "RssFeedNotifyWork"
-        const val FEED_URL = "https://www.simpmusic.org/rss.xml"
+        const val FEED_URL = "https://disabled.invalid/rss.xml"
 
         // The only link form the old maxrave.dev feed served: https://maxrave.dev/articles/<slug>.
-        private const val LEGACY_POST_URL = "https://maxrave.dev/articles/"
+        private const val LEGACY_POST_URL = "https://github.com/Magickamy/Simplayer"
 
         // 48h — wider than the 24h schedule so a delayed run still catches recent posts;
         // the DB dedup prevents any double push.

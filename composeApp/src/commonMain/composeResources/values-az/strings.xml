@@ -806,7 +806,7 @@
     <string name="audio_output_hdmi">HDMI</string>
     <string name="import_data">Pleylistləri idxal et</string>
     <string name="import_playlists_from_other_apps">Başqa tətbiqdən pleylistləri idxal et</string>
-    <string name="import_data_intro">İdxal Spotify, Apple Music və ya başqa YT Music müştəri tətbiqindən çevrilmiş pleylistləri, o cümlədən Spotify və ya Apple Music linkindən pleylist və albomları gətirir.\nÇevirmə aləti: https://www.simpmusic.org/tools\nSimpMusic-də yalnız öz formatımızda olan pleylist faylları idxal edilə bilər</string>
+    <string name="import_data_intro">İdxal Spotify, Apple Music və ya başqa YT Music müştəri tətbiqindən çevrilmiş pleylistləri, o cümlədən Spotify və ya Apple Music linkindən pleylist və albomları gətirir.\nÇevirmə aləti: https://github.com/Magickamy/Simplayer\nSimpMusic-də yalnız öz formatımızda olan pleylist faylları idxal edilə bilər</string>
     <string name="import_reading_file">Fayl oxunur…</string>
     <string name="import_progress_matching">YouTube Music-də mahnılar axtarılır: %2$d mahnıdan %1$d</string>
     <string name="import_progress_songs">%2$d mahnıdan %1$d</string>

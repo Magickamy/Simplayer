@@ -103,8 +103,8 @@ object IosBackgroundWork {
     private const val BLOG_KEY = "simpmusic.lastBlogCheck"
     private const val RELEASES_EVERY_MS = 12L * 60 * 60 * 1000
     private const val BLOG_EVERY_MS = 24L * 60 * 60 * 1000
-    private const val FEED_URL = "https://www.simpmusic.org/rss.xml"
-    private const val LEGACY_POST_URL = "https://maxrave.dev/articles/"
+    private const val FEED_URL = "https://disabled.invalid/rss.xml"
+    private const val LEGACY_POST_URL = "https://github.com/Magickamy/Simplayer"
     private const val WINDOW_MS = 48L * 60L * 60L * 1000L
 
     private val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main)

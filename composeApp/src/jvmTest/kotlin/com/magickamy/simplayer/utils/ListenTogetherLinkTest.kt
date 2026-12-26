@@ -42,8 +42,8 @@ class ListenTogetherLinkTest {
 
     @Test
     fun acceptsTheLinksThatCanCarryARoom() {
-        assertEquals("ABCD1234", roomCodeFromText("https://simpmusic.org/app/listen-together?code=abcd1234"))
-        assertEquals("ABCD1234", roomCodeFromText("https://www.simpmusic.org/app/listen-together?code=ABCD1234"))
+        assertEquals("ABCD1234", roomCodeFromText("https://simplayer.invalid/app/listen-together?code=abcd1234"))
+        assertEquals("ABCD1234", roomCodeFromText("https://simplayer.invalid/app/listen-together?code=ABCD1234"))
         assertEquals("ABCD1234", roomCodeFromText("https://metrolist.cc/listen?code=ABCD1234"))
     }
 
@@ -55,9 +55,9 @@ class ListenTogetherLinkTest {
 
     @Test
     fun refusesOtherHostsAndPaths() {
-        assertNull(roomCodeFromText("https://simpmusic.org.evil.example/app/listen-together?code=ABCD1234"))
+        assertNull(roomCodeFromText("https://simplayer.invalid.evil.example/app/listen-together?code=ABCD1234"))
         assertNull(roomCodeFromText("https://evil.example/listen?code=ABCD1234"))
-        assertNull(roomCodeFromText("https://simpmusic.org/app/watch?code=ABCD1234"))
+        assertNull(roomCodeFromText("https://music.youtube.com/watch?code=ABCD1234"))
         assertNull(roomCodeFromText("http://metrolist.cc/listen?code=ABCD1234"))
         assertNull(roomCodeFromText("simpmusic://watch?code=ABCD1234"))
         assertNull(roomCodeFromText("wordbyword://listen-together?code=ABCD1234"))

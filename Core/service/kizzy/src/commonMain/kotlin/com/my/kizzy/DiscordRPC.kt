@@ -34,8 +34,8 @@ class DiscordRPC(
             smallText = song.artistName?.firstOrNull(),
             buttons =
                 listOf(
-                    "Listen on SimpMusic" to "https://simpmusic.org/app/watch?v=${song.videoId}",
-                    "Visit SimpMusic" to "https://github.com/maxrave-dev/SimpMusic",
+                    "Listen on Simplayer" to "https://music.youtube.com/watch?v=${song.videoId}",
+                    "Visit Simplayer" to "https://github.com/Magickamy/Simplayer",
                 ),
             type = Type.LISTENING,
             since = currentTime,
@@ -49,6 +49,6 @@ class DiscordRPC(
         private const val APPLICATION_ID = "1271273225120125040"
         private const val APP_NAME: String = "SimpMusic"
         private const val APP_ICON: String =
-            "https://api.simpmusic.org/storage/v1/object/public/images/logo.png"
+            "https://disabled.invalid/storage/v1/object/public/images/logo.png"
     }
 }

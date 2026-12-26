@@ -434,7 +434,7 @@ class RemotePlayerConfigStore(
                         // pointing [FaradayCipherEngine.PLAYER_CONFIG_URL] back at upstream is a
                         // one-line change if our registry ever stops being published.
                         "raw.githubusercontent.com" ->
-                            url.encodedPath.startsWith("/maxrave-dev/simpmusic-files/") ||
+                            url.encodedPath.startsWith("/Magickamy/Simplayer/") ||
                                 url.encodedPath.startsWith("/MetrolistGroup/faraday/")
                         "cdn.jsdelivr.net" -> url.encodedPath.startsWith("/gh/MetrolistGroup/faraday@")
                         "github.com" -> url.encodedPath.startsWith("/MetrolistGroup/faraday/releases/download/")

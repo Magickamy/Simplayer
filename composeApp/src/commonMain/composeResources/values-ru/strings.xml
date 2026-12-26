@@ -149,7 +149,7 @@
     <string name="developer_blog">Блог разработчика</string>
     <string name="developer_blog_tagline">Читайте заметки разработчика, руководства и информацию о процессе разработки</string>
     <string name="blog_promo_title">Что-то новое из разработки</string>
-    <string name="blog_promo_message">Я только что запустил свой персональный блог на simpmusic.org — поделитесь историей за Simplayer, музыкальными погружениями и инженерными заметками. Читайте, если интересно ✨</string>
+    <string name="blog_promo_message">Я только что запустил свой персональный блог на simplayer.invalid — поделитесь историей за Simplayer, музыкальными погружениями и инженерными заметками. Читайте, если интересно ✨</string>
     <string name="visit_blog">Посетить блог</string>
     <string name="paypal">PayPal</string>
     <string name="title">Название</string>
@@ -813,7 +813,7 @@
     <string name="audio_output_hdmi">HDMI</string>
     <string name="import_data">Импортировать плейлист</string>
     <string name="import_playlists_from_other_apps">Импортирует плейлисты из других приложений</string>
-    <string name="import_data_intro">Импорт добавляет плейлисты, сконвертированные из Spotify, Apple Music или другого клиента YT Music, включая плейлисты и альбомы по ссылке Spotify или Apple Music.\nИнструмент для конвертации: https://www.simpmusic.org/tools\nВ Simplayer можно импортировать только файлы плейлистов в нашем собственном формате</string>
+    <string name="import_data_intro">Импорт добавляет плейлисты, сконвертированные из Spotify, Apple Music или другого клиента YT Music, включая плейлисты и альбомы по ссылке Spotify или Apple Music.\nИнструмент для конвертации: https://github.com/Magickamy/Simplayer\nВ Simplayer можно импортировать только файлы плейлистов в нашем собственном формате</string>
     <string name="import_reading_file">Чтение файла…</string>
     <string name="import_progress_matching">Поиск песен в YouTube Music: %1$d из %2$d</string>
     <string name="import_progress_songs">%1$d из %2$d песен</string>
@@ -821,7 +821,7 @@
     <string name="import_result_not_found">%1$d песен не найдено в YouTube Music, они пропущены.</string>
     <string name="import_result_skipped">%1$d записей было пропущено, потому что такой песни нет в файле.</string>
     <string name="import_failed">Сбой импорта</string>
-    <string name="import_invalid_file">Этот файл не является допустимым файлом импорта Simplayer. Сначала конвертируйте вашу библиотеку на simpmusic.org.</string>
+    <string name="import_invalid_file">Этот файл не является допустимым файлом импорта Simplayer. Сначала конвертируйте вашу библиотеку на simplayer.invalid.</string>
     <string name="analytics">Статистика</string>
     <string name="select_all">Выделить все</string>
     <string name="n_selected">%1$d выбрано</string>
@@ -1059,7 +1059,7 @@
     <string name="library_sync_logins_waiting">Ждем, пока %1$s примет данные. Подтвердите на компьютере.</string>
     <string name="library_sync_logins_declined">%1$s не принял данные для входа.</string>
     <string name="modified_build_title">Неофициальное приложение</string>
-    <string name="modified_build_message">Вы используете неофициальную версию Simplayer, которая была модифицирована или пересобрана посторонними людьми. Оно не может быть использовано. Загрузите официальную версию с simpmusic.org.</string>
+    <string name="modified_build_message">Вы используете неофициальную версию Simplayer, которая была модифицирована или пересобрана посторонними людьми. Оно не может быть использовано. Загрузите официальную версию с simplayer.invalid.</string>
     <string name="taste_title">Какой Ваш музыкальный вкус?</string>
     <string name="taste_invite">Позвольте ИИ посмотреть Вашу историю прослушивания за 12 месяцев и рассказать Вам.</string>
     <string name="taste_loading_title">Читаем историю прослушивания...</string>

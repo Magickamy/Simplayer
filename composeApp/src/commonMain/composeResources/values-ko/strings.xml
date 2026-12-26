@@ -803,7 +803,7 @@
     <string name="audio_output_hdmi">HDMI</string>
     <string name="import_data">재생 목록 가져오기</string>
     <string name="import_playlists_from_other_apps">다른 앱에서 재생목록 가져오기</string>
-    <string name="import_data_intro">가져오기는 Spotify, Apple Music 또는 다른 YT Music 클라이언트 앱에서 변환한 재생목록을 불러오며, Spotify나 Apple Music 링크의 재생목록과 앨범도 포함됩니다.\n변환 도구: https://www.simpmusic.org/tools\nSimpMusic에서는 자체 형식의 재생목록 파일만 가져올 수 있습니다</string>
+    <string name="import_data_intro">가져오기는 Spotify, Apple Music 또는 다른 YT Music 클라이언트 앱에서 변환한 재생목록을 불러오며, Spotify나 Apple Music 링크의 재생목록과 앨범도 포함됩니다.\n변환 도구: https://github.com/Magickamy/Simplayer\nSimpMusic에서는 자체 형식의 재생목록 파일만 가져올 수 있습니다</string>
     <string name="import_reading_file">파일 읽는중…</string>
     <string name="import_progress_matching">YouTube Music에서 곡 찾는 중: %2$d곡 중 %1$d곡</string>
     <string name="import_progress_songs">%2$d곡 중 %1$d곡</string>

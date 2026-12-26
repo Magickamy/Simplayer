@@ -63,7 +63,7 @@ class SimpMusicLyrics {
             httpClient = createClient()
         }
 
-    private val baseUrl = "https://api-lyrics.simpmusic.org/v1/"
+    private val baseUrl = "https://disabled.invalid/v1/"
 
     private val amTokenManager = AMTokenManager()
 
@@ -101,7 +101,7 @@ class SimpMusicLyrics {
                 deflate(0.8F)
             }
             defaultRequest {
-                url("https://api-lyrics.simpmusic.org/v1")
+                url("https://disabled.invalid/v1")
             }
             if (proxy != null) {
                 engine {
