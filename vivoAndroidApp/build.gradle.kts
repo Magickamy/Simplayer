@@ -23,6 +23,8 @@ plugins {
 val androidAppDir = rootProject.file("androidApp")
 
 android {
+    // CI runs lintVital in its own job to fit the time limit.
+    lint { checkReleaseBuilds = !providers.gradleProperty("skipLintVital").isPresent }
     namespace = "com.magickamy.simplayer"
     compileSdk {
         version = release(37) { minorApiLevel = 2 }
