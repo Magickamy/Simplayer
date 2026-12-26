@@ -65,10 +65,10 @@ jobs:
           echo "DISCORD_CLIENT_ID=${{ secrets.DISCORD_CLIENT_ID }}" >> ./local.properties
 
       - name: Generate aboutLibraries.json
-        run: ./gradlew exportLibraryDefinitions
+        run: ./scripts/gradle_ci.sh exportLibraryDefinitions
 
       - name: Build release APK
-        run: ./gradlew androidApp:assembleRelease
+        run: ./scripts/gradle_ci.sh androidApp:assembleRelease
 
       - name: Check build-tools version
         shell: bash
@@ -138,10 +138,10 @@ jobs:
           echo "DISCORD_CLIENT_ID=${{ secrets.DISCORD_CLIENT_ID }}" >> ./local.properties
 
       - name: Generate aboutLibraries.json
-        run: ./gradlew exportLibraryDefinitions
+        run: ./scripts/gradle_ci.sh exportLibraryDefinitions
 
       - name: Build vivo release APK
-        run: ./gradlew vivoAndroidApp:assembleRelease
+        run: ./scripts/gradle_ci.sh vivoAndroidApp:assembleRelease
 
       - name: Check build-tools version
         shell: bash
