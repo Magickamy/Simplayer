@@ -20,6 +20,7 @@ jobs:
   build-full-release:
     name: Build full release version
     runs-on: ubuntu-latest
+    timeout-minutes: 120
     defaults:
       run:
         shell: bash
@@ -82,6 +83,7 @@ jobs:
   build-vivo-release:
     name: Build vivo release version
     runs-on: ubuntu-latest
+    timeout-minutes: 120
     defaults:
       run:
         shell: bash
@@ -142,6 +144,7 @@ jobs:
   build-foss-release:
     name: Build foss release version
     runs-on: ubuntu-latest
+    timeout-minutes: 120
     defaults:
       run:
         shell: bash
@@ -184,6 +187,7 @@ jobs:
   build-desktop-packages:
     name: Build desktop packages (AppImage + Mac zip + Windows msix)
     runs-on: ubuntu-22.04
+    timeout-minutes: 120
     defaults:
       run:
         shell: bash
@@ -347,6 +351,7 @@ jobs:
   wrap-mac-dmg:
     name: Wrap macOS .zip → .dmg (installer UX)
     runs-on: macos-latest
+    timeout-minutes: 120
     needs: build-desktop-packages
     defaults:
       run:
