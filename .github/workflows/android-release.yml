@@ -24,14 +24,14 @@ jobs:
   lint-vital:
     name: Lint release (${{ matrix.name }})
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: ${{ matrix.limit }}
     strategy:
       fail-fast: false
       matrix:
         include:
-          - { name: full, task: "androidApp:lintVitalRelease", full: "true" }
-          - { name: vivo, task: "vivoAndroidApp:lintVitalRelease", full: "true" }
-          - { name: foss, task: "androidApp:lintVitalRelease", full: "false" }
+          - { name: full, task: "androidApp:lintVitalRelease", full: "true", limit: 6 }
+          - { name: vivo, task: "vivoAndroidApp:lintVitalRelease", full: "true", limit: 5 }
+          - { name: foss, task: "androidApp:lintVitalRelease", full: "false", limit: 6 }
     steps:
       - uses: actions/checkout@v6
       - uses: actions/setup-java@v5
@@ -43,7 +43,7 @@ jobs:
   build-full-release:
     name: Build full release version
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 11
     env:
       ORG_GRADLE_PROJECT_skipLintVital: "true"
     defaults:
@@ -108,7 +108,7 @@ jobs:
   build-vivo-release:
     name: Build vivo release version
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 12
     env:
       ORG_GRADLE_PROJECT_skipLintVital: "true"
     defaults:
@@ -171,7 +171,7 @@ jobs:
   build-foss-release:
     name: Build foss release version
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 16
     env:
       ORG_GRADLE_PROJECT_skipLintVital: "true"
     defaults:
