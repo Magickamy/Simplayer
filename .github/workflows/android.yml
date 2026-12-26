@@ -39,7 +39,10 @@ jobs:
         with:
           java-version: 21
           distribution: "microsoft"
-          cache: 'gradle'
+
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          cache-read-only: false
 
       - name: Update build product flavor
         run: |
@@ -68,6 +71,7 @@ jobs:
         run: ./scripts/gradle_ci.sh exportLibraryDefinitions
 
       - name: Build release APK
+        timeout-minutes: 2
         run: ./scripts/gradle_ci.sh androidApp:assembleRelease
 
       - name: Check build-tools version
@@ -112,7 +116,10 @@ jobs:
         with:
           java-version: 21
           distribution: "microsoft"
-          cache: 'gradle'
+
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          cache-read-only: false
 
       - name: Update build product flavor
         run: |
@@ -141,6 +148,7 @@ jobs:
         run: ./scripts/gradle_ci.sh exportLibraryDefinitions
 
       - name: Build vivo release APK
+        timeout-minutes: 2
         run: ./scripts/gradle_ci.sh vivoAndroidApp:assembleRelease
 
       - name: Check build-tools version
