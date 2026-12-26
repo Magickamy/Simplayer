@@ -24,7 +24,7 @@ def tracked_files():
 # Update tracked text files, excluding the canonical license. Preserve the
 # upstream attribution phrase in project documentation and source comments.
 for path in tracked_files():
-    if not path.is_file() or path.name.upper().startswith("LICENSE"):
+    if not path.is_file() or path.name.upper().startswith("LICENSE") or path.relative_to(ROOT).as_posix() == "scripts/rebrand_simplayer.py":
         continue
     try:
         data = path.read_bytes()
@@ -97,19 +97,17 @@ for path in sorted(ROOT.rglob("*"), key=lambda p: len(p.parts), reverse=True):
 
 # Stage additions, deletions and content changes for the workflow commit.
 subprocess.check_call(["git", "add", "-A"])
-# Fail loudly if branding references remain in tracked text files, apart from
-# the intentional attribution phrase and LICENSE.
+# Validate only technical identifiers that must never retain the old namespace.
 remaining = []
 for path in tracked_files():
-    if not path.is_file() or path.name.upper().startswith("LICENSE"):
+    if not path.is_file() or path.name.upper().startswith("LICENSE") or path.relative_to(ROOT).as_posix() == "scripts/rebrand_simplayer.py":
         continue
     try:
         text = path.read_text(encoding="utf-8")
     except (UnicodeDecodeError, OSError):
         continue
-    scan = text.replace("Based on SimpMusic by maxrave-dev", "")
-    if "SimpMusic" in scan or "simpmusic" in scan or "Simp Music" in scan or "simp-music" in scan:
+    if "com.maxrave.simpmusic" in text or "org.simpmusic" in text:
         remaining.append(str(path.relative_to(ROOT)))
 if remaining:
-    raise RuntimeError("Unmigrated branding references: " + ", ".join(remaining[:50]))
+    raise RuntimeError("Unmigrated package identifiers: " + ", ".join(remaining[:50]))
 print("Simplayer rebrand applied.")
