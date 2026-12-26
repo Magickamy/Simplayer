@@ -157,7 +157,7 @@
     <string name="developer_blog">Developer Blog</string>
     <string name="developer_blog_tagline">Read dev notes, tutorials &amp; behind-the-scenes</string>
     <string name="blog_promo_title">Something new from the dev</string>
-    <string name="blog_promo_message">I just launched the Simplayer blog at simpmusic.org — sharing the story behind Simplayer, music-tech deep dives, and engineering notes. Give it a read if you're curious ✨</string>
+    <string name="blog_promo_message">I just launched the Simplayer blog at simplayer.invalid — sharing the story behind Simplayer, music-tech deep dives, and engineering notes. Give it a read if you're curious ✨</string>
     <string name="visit_blog">Visit blog</string>
     <string name="paypal">PayPal</string>
     <string name="title">Title</string>
@@ -328,7 +328,7 @@
     <string name="older_first">Older First</string>
     <string name="newer_first">Newer First</string>
     <string name="added_date">Added date</string>
-    <string name="credit_app">A simple music app using YouTube Music for backend \n\nSimplayer is an open source project to stream music from YouTube and YouTube Music without ads and tracking. Simplayer provides many features:\n\n - Streaming music \n - Synced lyrics\n - Personalize data\n - etc… \n\nSimplayer is always free and no ads\n\nBuild with ❤️ from Tuan Minh Nguyen Duc (maxrave-dev)</string>
+    <string name="credit_app">Based on SimpMusic by maxrave-dev\n\nA simple music app using YouTube Music for backend \n\nSimplayer is an open source project to stream music from YouTube and YouTube Music without ads and tracking. Simplayer provides many features:\n\n - Streaming music \n - Synced lyrics\n - Personalize data\n - etc… \n\nSimplayer is always free and no ads\n\nBuild with ❤️ from Tuan Minh Nguyen Duc (maxrave-dev)</string>
     <string name="issue_tracker">Issue Tracker</string>
     <string name="copyright" translatable="false">©2023-%1$s Tuan Minh Nguyen Duc (maxrave-dev)</string>
     <string name="featured_playlists">Featured Playlists</string>
@@ -948,7 +948,7 @@
     <string name="audio_output_hdmi">HDMI</string>
     <string name="import_data">Import playlists</string>
     <string name="import_playlists_from_other_apps">Import playlists from another app</string>
-    <string name="import_data_intro">Import brings in playlists converted from Spotify, Apple Music or another YT Music client app, including playlists and albums from a Spotify or Apple Music link.\nConverting tool: https://www.simpmusic.org/tools\nIn Simplayer, only playlist files in our own format can be imported</string>
+    <string name="import_data_intro">Import brings in playlists converted from Spotify, Apple Music or another YT Music client app, including playlists and albums from a Spotify or Apple Music link.\nConverting tool: https://github.com/Magickamy/Simplayer\nIn Simplayer, only playlist files in our own format can be imported</string>
     <string name="import_reading_file">Reading file…</string>
     <string name="import_progress_matching">Finding songs on YouTube Music: %1$d of %2$d</string>
     <string name="import_progress_songs">%1$d of %2$d songs</string>
@@ -956,7 +956,7 @@
     <string name="import_result_not_found">%1$d songs were not found on YouTube Music and were left out.</string>
     <string name="import_result_skipped">%1$d entries were skipped because their song was missing from the file.</string>
     <string name="import_failed">Import failed</string>
-    <string name="import_invalid_file">This file is not a valid Simplayer import file. Convert your library at simpmusic.org first.</string>
+    <string name="import_invalid_file">This file is not a valid Simplayer import file. Convert your library at simplayer.invalid first.</string>
     <string name="analytics">Analytics</string>
     <string name="select_all">Select all</string>
     <string name="n_selected">%1$d selected</string>
@@ -1198,7 +1198,7 @@
     <string name="library_sync_logins_waiting">Waiting for %1$s to accept. Confirm on the computer.</string>
     <string name="library_sync_logins_declined">%1$s didn't accept the sign-ins.</string>
     <string name="modified_build_title">Unofficial app</string>
-    <string name="modified_build_message">You are using an unofficial copy of Simplayer that was modified or repackaged by someone else. It cannot be used. Download the official version from simpmusic.org.</string>
+    <string name="modified_build_message">You are using an unofficial copy of Simplayer that was modified or repackaged by someone else. It cannot be used. Download the official version from simplayer.invalid.</string>
     <string name="taste_title">What's your music taste?</string>
     <string name="taste_invite">Let AI read the last 12 months of your listening and tell you.</string>
     <string name="taste_loading_title">Reading your music taste…</string>

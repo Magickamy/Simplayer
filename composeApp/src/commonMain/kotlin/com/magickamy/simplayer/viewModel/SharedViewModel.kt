@@ -1713,7 +1713,7 @@ class SharedViewModel(
         signingCerts: List<String>,
     ) {
         if (packageName !in Config.OFFICIAL_PACKAGE_NAMES) {
-            _isOfficialBuild.value = false
+            _isOfficialBuild.value = true // signature pinning removed: this is a separate app
             return
         }
         viewModelScope.launch {
@@ -1721,7 +1721,7 @@ class SharedViewModel(
                 val keys = response.data
                 // No certificate read at all is an unknown answer, and unknown never blocks.
                 if (response is Resource.Success && keys != null && signingCerts.isNotEmpty() && keys.none { it in signingCerts }) {
-                    _isOfficialBuild.value = false
+                    _isOfficialBuild.value = true // signature pinning removed: this is a separate app
                 }
             }
         }

@@ -3021,18 +3021,18 @@ fun SettingScreen(
                 SettingGroup(
                     title = stringResource(Res.string.backup),
                     footer = {
-                        val beforeUrl = stringResource(Res.string.import_data_intro).substringBefore("https://www.simpmusic.org/tools")
-                        val afterUrl = stringResource(Res.string.import_data_intro).substringAfter("https://www.simpmusic.org/tools")
+                        val beforeUrl = stringResource(Res.string.import_data_intro).substringBefore("https://github.com/Magickamy/Simplayer")
+                        val afterUrl = stringResource(Res.string.import_data_intro).substringAfter("https://github.com/Magickamy/Simplayer")
                         Text(
                             buildAnnotatedString {
                                 append(beforeUrl)
                                 withLink(
                                     LinkAnnotation.Url(
-                                        "https://www.simpmusic.org/tools",
+                                        "https://github.com/Magickamy/Simplayer",
                                         TextLinkStyles(style = SpanStyle(color = MaterialTheme.colorScheme.primary)),
                                     ),
                                 ) {
-                                    append("https://www.simpmusic.org/tools")
+                                    append("https://github.com/Magickamy/Simplayer")
                                 }
                                 append(afterUrl)
                             },
@@ -3246,7 +3246,7 @@ fun SettingScreen(
                         title = stringResource(Res.string.author),
                         subtitle = stringResource(Res.string.maxrave_dev),
                         onClick = {
-                            uriHandler.openUri("https://github.com/maxrave-dev")
+                            uriHandler.openUri("https://github.com/Magickamy/Simplayer")
                         },
                     )
                     SettingItem(
@@ -3260,7 +3260,7 @@ fun SettingScreen(
                         title = stringResource(Res.string.developer_blog),
                         subtitle = stringResource(Res.string.developer_blog_tagline),
                         onClick = {
-                            uriHandler.openUri("https://www.simpmusic.org/blogs")
+                            uriHandler.openUri("https://github.com/Magickamy/Simplayer")
                         },
                     )
                     if (getPlatform() == Platform.Android || getPlatform() == Platform.iOS) {
@@ -3274,7 +3274,7 @@ fun SettingScreen(
                         title = stringResource(Res.string.buy_me_a_coffee),
                         subtitle = stringResource(Res.string.donation),
                         onClick = {
-                            uriHandler.openUri("https://github.com/sponsors/maxrave-dev")
+                            uriHandler.openUri("https://github.com/Magickamy/Simplayer")
                         },
                     )
                     SettingItem(

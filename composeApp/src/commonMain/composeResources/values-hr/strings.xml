@@ -147,7 +147,7 @@
     <string name="developer_blog">Developer Blog</string>
     <string name="developer_blog_tagline">Read dev notes, tutorials &amp; behind-the-scenes</string>
     <string name="blog_promo_title">Something new from the dev</string>
-    <string name="blog_promo_message">Upravo sam pokrenuo Simplayer blog na simpmusic.org — dijelim priču iza Simplayera, detaljne tekstove o glazbenoj tehnologiji i inženjerske bilješke. Pročitaj ako te zanima ✨</string>
+    <string name="blog_promo_message">Upravo sam pokrenuo Simplayer blog na simplayer.invalid — dijelim priču iza Simplayera, detaljne tekstove o glazbenoj tehnologiji i inženjerske bilješke. Pročitaj ako te zanima ✨</string>
     <string name="visit_blog">Visit blog</string>
     <string name="paypal">PayPal</string>
     <string name="title">Title</string>
@@ -809,7 +809,7 @@
     <string name="audio_output_hdmi">HDMI</string>
     <string name="import_data">Import playlists</string>
     <string name="import_playlists_from_other_apps">Import playlists from another app</string>
-    <string name="import_data_intro">Uvoz donosi popise za reprodukciju pretvorene iz Spotifyja, Apple Musica ili druge YT Music klijentske aplikacije, uključujući popise i albume s poveznice na Spotify ili Apple Music.\nAlat za pretvorbu: https://www.simpmusic.org/tools\nU Simplayer se mogu uvesti samo datoteke popisa za reprodukciju u našem vlastitom formatu</string>
+    <string name="import_data_intro">Uvoz donosi popise za reprodukciju pretvorene iz Spotifyja, Apple Musica ili druge YT Music klijentske aplikacije, uključujući popise i albume s poveznice na Spotify ili Apple Music.\nAlat za pretvorbu: https://github.com/Magickamy/Simplayer\nU Simplayer se mogu uvesti samo datoteke popisa za reprodukciju u našem vlastitom formatu</string>
     <string name="import_reading_file">Reading file…</string>
     <string name="import_progress_matching">Traženje pjesama na YouTube Musicu: %1$d od %2$d</string>
     <string name="import_progress_songs">%1$d of %2$d songs</string>
@@ -817,7 +817,7 @@
     <string name="import_result_not_found">%1$d pjesama nije pronađeno na YouTube Musicu pa su izostavljene.</string>
     <string name="import_result_skipped">%1$d entries were skipped because their song was missing from the file.</string>
     <string name="import_failed">Import failed</string>
-    <string name="import_invalid_file">This file is not a valid Simplayer import file. Convert your library at simpmusic.org first.</string>
+    <string name="import_invalid_file">This file is not a valid Simplayer import file. Convert your library at simplayer.invalid first.</string>
     <string name="analytics">Analytics</string>
     <string name="select_all">Select all</string>
     <string name="n_selected">%1$d selected</string>
@@ -1055,7 +1055,7 @@
     <string name="library_sync_logins_waiting">Čeka se da %1$s prihvati. Potvrdi na računalu.</string>
     <string name="library_sync_logins_declined">%1$s nije prihvatio prijave.</string>
     <string name="modified_build_title">Neslužbena aplikacija</string>
-    <string name="modified_build_message">Koristiš neslužbenu kopiju Simplayera koju je netko drugi izmijenio ili ponovno zapakirao. Ne može se koristiti. Preuzmi službenu verziju sa simpmusic.org.</string>
+    <string name="modified_build_message">Koristiš neslužbenu kopiju Simplayera koju je netko drugi izmijenio ili ponovno zapakirao. Ne može se koristiti. Preuzmi službenu verziju sa simplayer.invalid.</string>
     <string name="taste_title">Kakav je tvoj glazbeni ukus?</string>
     <string name="taste_invite">Neka umjetna inteligencija pročita tvoje slušanje u zadnjih 12 mjeseci i kaže ti.</string>
     <string name="taste_loading_title">Čitam tvoj glazbeni ukus…</string>

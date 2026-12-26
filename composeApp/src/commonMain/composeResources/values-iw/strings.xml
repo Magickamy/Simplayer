@@ -811,7 +811,7 @@ Simplayer תמיד בחינם וללא פרסומות \n\nנבנה ב-❤️ מ�
     <string name="audio_output_hdmi">HDMI</string>
     <string name="import_data">יבא פלייליסטים</string>
     <string name="import_playlists_from_other_apps">יבא פלייליסטים מאפליקציה אחרת</string>
-    <string name="import_data_intro">ייבוא מביא פלייליסטים שהומרו מ-Spotify, מ-Apple Music או מאפליקציית לקוח אחרת של YT Music, כולל פלייליסטים ואלבומים מקישור של Spotify או Apple Music.\nכלי המרה: https://www.simpmusic.org/tools\nב-SimpMusic ניתן לייבא רק קובצי פלייליסטים בפורמט שלנו</string>
+    <string name="import_data_intro">ייבוא מביא פלייליסטים שהומרו מ-Spotify, מ-Apple Music או מאפליקציית לקוח אחרת של YT Music, כולל פלייליסטים ואלבומים מקישור של Spotify או Apple Music.\nכלי המרה: https://github.com/Magickamy/Simplayer\nב-SimpMusic ניתן לייבא רק קובצי פלייליסטים בפורמט שלנו</string>
     <string name="import_reading_file">קורא קובץ…</string>
     <string name="import_progress_matching">מחפש שירים ב-YouTube Music: %1$d מתוך %2$d</string>
     <string name="import_progress_songs">%1$d מתוך %2$d שירים</string>
@@ -1057,7 +1057,7 @@ Simplayer תמיד בחינם וללא פרסומות \n\nנבנה ב-❤️ מ�
     <string name="library_sync_logins_waiting">ממתין לאישור של %1$s. אשר במחשב.</string>
     <string name="library_sync_logins_declined">%1$s לא אישר את החשבונות המחוברים.</string>
     <string name="modified_build_title">אפליקציה לא רשמית</string>
-    <string name="modified_build_message">אתה משתמש בעותק לא רשמי של Simplayer ששונה או נארז מחדש על ידי מישהו אחר. לא ניתן להשתמש בו. הורד את הגרסה הרשמית מהאתר simpmusic.org.</string>
+    <string name="modified_build_message">אתה משתמש בעותק לא רשמי של Simplayer ששונה או נארז מחדש על ידי מישהו אחר. לא ניתן להשתמש בו. הורד את הגרסה הרשמית מהאתר simplayer.invalid.</string>
     <string name="taste_title">מהו טעם המוזיקה שלך?</string>
     <string name="taste_invite">תן לבינה מלאכותית לקרוא את 12 החודשים האחרונים של ההאזנות שלך ולספר לך.</string>
     <string name="taste_loading_title">קורא את טעם המוזיקה שלך…</string>

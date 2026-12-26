@@ -145,7 +145,7 @@
     <string name="developer_blog">Blog degli sviluppatori</string>
     <string name="developer_blog_tagline">Leggi le note degli sviluppatori, i tutorial e i dietro le quinte</string>
     <string name="blog_promo_title">Novità dagli sviluppatori</string>
-    <string name="blog_promo_message">Ho appena lanciato un blog su simpmusic.org — condividendo la storia dietro Simplayer, riflessioni sulle tecnologie musicali e note d'ingegneria. Dagli una lettura se ti va ✨</string>
+    <string name="blog_promo_message">Ho appena lanciato un blog su simplayer.invalid — condividendo la storia dietro Simplayer, riflessioni sulle tecnologie musicali e note d'ingegneria. Dagli una lettura se ti va ✨</string>
     <string name="visit_blog">Visita il blog</string>
     <string name="paypal">PayPal</string>
     <string name="title">Titolo</string>
@@ -806,7 +806,7 @@
     <string name="audio_output_hdmi">HDMI</string>
     <string name="import_data">Importa playlist</string>
     <string name="import_playlists_from_other_apps">Importa playlist da un'altra app</string>
-    <string name="import_data_intro">Importa le playlist convertite da Spotify, Apple Music o da un'altra app client YT Music, comprese playlist e album da un link di Spotify o Apple Music.\nStrumento di conversione: https://www.simpmusic.org/tools\nIn Simplayer si possono importare solo file di playlist nel nostro formato</string>
+    <string name="import_data_intro">Importa le playlist convertite da Spotify, Apple Music o da un'altra app client YT Music, comprese playlist e album da un link di Spotify o Apple Music.\nStrumento di conversione: https://github.com/Magickamy/Simplayer\nIn Simplayer si possono importare solo file di playlist nel nostro formato</string>
     <string name="import_reading_file">Lettura del file in corso...</string>
     <string name="import_progress_matching">Ricerca dei brani su YouTube Music: %1$d su %2$d</string>
     <string name="import_progress_songs">%1$d su %2$d brani</string>
@@ -814,7 +814,7 @@
     <string name="import_result_not_found">%1$d brani non sono stati trovati su YouTube Music e sono stati esclusi.</string>
     <string name="import_result_skipped">%1$d voci sono state saltate perché la loro canzone mancava dal file.</string>
     <string name="import_failed">Importo fallito</string>
-    <string name="import_invalid_file">Questo documento non è un file di importazione Simplayer valido. Converti prima la tua libreria su simpmusic.org.</string>
+    <string name="import_invalid_file">Questo documento non è un file di importazione Simplayer valido. Converti prima la tua libreria su simplayer.invalid.</string>
     <string name="analytics">Statistiche</string>
     <string name="select_all">Seleziona tutto</string>
     <string name="n_selected">%1$d selezionati</string>
@@ -1052,7 +1052,7 @@
     <string name="library_sync_logins_waiting">In attesa che %1$s venga accettato. Conferma sul computer.</string>
     <string name="library_sync_logins_declined">%1$s non ha accettato gli accessi.</string>
     <string name="modified_build_title">Applicazione non ufficiale</string>
-    <string name="modified_build_message">Stai usando una copia non ufficiale di Simplayer che è stata modificata o riconfezionata da qualcun altro. Non è utilizzabile. Scarica la versione ufficiale da simpmusic.org.</string>
+    <string name="modified_build_message">Stai usando una copia non ufficiale di Simplayer che è stata modificata o riconfezionata da qualcun altro. Non è utilizzabile. Scarica la versione ufficiale da simplayer.invalid.</string>
     <string name="taste_title">Qual è il tuo gusto musicale?</string>
     <string name="taste_invite">Lascia che l'IA legga gli ultimi 12 mesi del tuo ascolto e ti dica.</string>
     <string name="taste_loading_title">Lettura dei tuoi gusti musicali…</string>

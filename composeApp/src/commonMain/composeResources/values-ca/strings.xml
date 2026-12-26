@@ -145,7 +145,7 @@
     <string name="developer_blog">Blog del desenvolupador</string>
     <string name="developer_blog_tagline">Llegir notes de desenvolupament, tutorials &amp; continguts entre bastidors</string>
     <string name="blog_promo_title">Novetats del desenvolupador</string>
-    <string name="blog_promo_message">Acabo de llançar el blog de Simplayer a simpmusic.org — hi comparteixo la història de Simplayer, articles a fons sobre tecnologia musical i notes d'enginyeria. Doni-hi un cop d'ull si té curiositat ✨</string>
+    <string name="blog_promo_message">Acabo de llançar el blog de Simplayer a simplayer.invalid — hi comparteixo la història de Simplayer, articles a fons sobre tecnologia musical i notes d'enginyeria. Doni-hi un cop d'ull si té curiositat ✨</string>
     <string name="visit_blog">Visita el blog</string>
     <string name="paypal">PayPal</string>
     <string name="title">Títol</string>
@@ -806,7 +806,7 @@
     <string name="audio_output_hdmi">HDMI</string>
     <string name="import_data">Importa llistes de reproducció</string>
     <string name="import_playlists_from_other_apps">Importa llistes de reproducció d'una altra aplicació</string>
-    <string name="import_data_intro">La importació afegeix llistes de reproducció convertides des de Spotify, Apple Music o una altra aplicació client de YT Music, incloses llistes i àlbums des d'un enllaç de Spotify o Apple Music.\nEina de conversió: https://www.simpmusic.org/tools\nA Simplayer només es poden importar fitxers de llistes de reproducció en el nostre propi format</string>
+    <string name="import_data_intro">La importació afegeix llistes de reproducció convertides des de Spotify, Apple Music o una altra aplicació client de YT Music, incloses llistes i àlbums des d'un enllaç de Spotify o Apple Music.\nEina de conversió: https://github.com/Magickamy/Simplayer\nA Simplayer només es poden importar fitxers de llistes de reproducció en el nostre propi format</string>
     <string name="import_reading_file">S'està llegint el fitxer…</string>
     <string name="import_progress_matching">Cercant cançons a YouTube Music: %1$d de %2$d</string>
     <string name="import_progress_songs">%1$d de %2$d cançons</string>
@@ -814,7 +814,7 @@
     <string name="import_result_not_found">No s'han trobat %1$d cançons a YouTube Music i s'han omès.</string>
     <string name="import_result_skipped">S'han omès %1$d entrades perquè la cançó no era al fitxer.</string>
     <string name="import_failed">La importació ha fallat</string>
-    <string name="import_invalid_file">Aquest fitxer no és un fitxer d'importació vàlid de Simplayer. Converteixi primer la biblioteca a simpmusic.org.</string>
+    <string name="import_invalid_file">Aquest fitxer no és un fitxer d'importació vàlid de Simplayer. Converteixi primer la biblioteca a simplayer.invalid.</string>
     <string name="analytics">Estadístiques</string>
     <string name="select_all">Selecciona-ho tot</string>
     <string name="n_selected">%1$d seleccionats</string>
@@ -1052,7 +1052,7 @@
     <string name="library_sync_logins_waiting">S'està esperant que %1$s accepti. Confirmi-ho a l'ordinador.</string>
     <string name="library_sync_logins_declined">%1$s no ha acceptat els inicis de sessió.</string>
     <string name="modified_build_title">Aplicació no oficial</string>
-    <string name="modified_build_message">Està utilitzant una còpia no oficial de Simplayer que algú altre ha modificat o reempaquetat. No es pot utilitzar. Baixi la versió oficial des de simpmusic.org.</string>
+    <string name="modified_build_message">Està utilitzant una còpia no oficial de Simplayer que algú altre ha modificat o reempaquetat. No es pot utilitzar. Baixi la versió oficial des de simplayer.invalid.</string>
     <string name="taste_title">Quin és el seu gust musical?</string>
     <string name="taste_invite">Deixi que la IA llegeixi els últims 12 mesos del que ha escoltat i li ho expliqui.</string>
     <string name="taste_loading_title">S'està llegint el seu gust musical…</string>

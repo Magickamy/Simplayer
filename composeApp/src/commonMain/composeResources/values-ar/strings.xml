@@ -153,7 +153,7 @@
     <string name="developer_blog">مدونة المطور</string>
     <string name="developer_blog_tagline">ملاحظات التطوير والدروس &amp; ما وراء الكواليس</string>
     <string name="blog_promo_title">جديد من المطور</string>
-    <string name="blog_promo_message">أطلقتُ للتو مدونة Simplayer على simpmusic.org — أشارك فيها قصة Simplayer ومقالات معمّقة عن تقنيات الموسيقى وملاحظات هندسية. ألقِ نظرة إن كنت مهتمًا ✨</string>
+    <string name="blog_promo_message">أطلقتُ للتو مدونة Simplayer على simplayer.invalid — أشارك فيها قصة Simplayer ومقالات معمّقة عن تقنيات الموسيقى وملاحظات هندسية. ألقِ نظرة إن كنت مهتمًا ✨</string>
     <string name="visit_blog">زيارة المدونة</string>
     <string name="paypal">PayPal</string>
     <string name="title">العنوان</string>
@@ -818,7 +818,7 @@
     <string name="audio_output_hdmi">HDMI</string>
     <string name="import_data">استيراد قوائم التشغيل</string>
     <string name="import_playlists_from_other_apps">استيراد قوائم التشغيل من تطبيق آخر</string>
-    <string name="import_data_intro">يجلب الاستيراد قوائم التشغيل المحوّلة من Spotify أو Apple Music أو تطبيق عميل آخر لـ YT Music، بما في ذلك قوائم التشغيل والألبومات من رابط Spotify أو Apple Music.\nأداة التحويل: https://www.simpmusic.org/tools\nفي Simplayer، يمكن استيراد ملفات قوائم التشغيل بتنسيقنا الخاص فقط</string>
+    <string name="import_data_intro">يجلب الاستيراد قوائم التشغيل المحوّلة من Spotify أو Apple Music أو تطبيق عميل آخر لـ YT Music، بما في ذلك قوائم التشغيل والألبومات من رابط Spotify أو Apple Music.\nأداة التحويل: https://github.com/Magickamy/Simplayer\nفي Simplayer، يمكن استيراد ملفات قوائم التشغيل بتنسيقنا الخاص فقط</string>
     <string name="import_reading_file">جارٍ قراءة الملف…</string>
     <string name="import_progress_matching">جارٍ البحث عن الأغاني على YouTube Music: %1$d من %2$d</string>
     <string name="import_progress_songs">%1$d من %2$d أغنية</string>
@@ -826,7 +826,7 @@
     <string name="import_result_not_found">لم يُعثر على %1$d أغنية على YouTube Music فتم استبعادها.</string>
     <string name="import_result_skipped">تم تخطي %1$d إدخال لأن أغنيتها غير موجودة في الملف.</string>
     <string name="import_failed">فشل الاستيراد</string>
-    <string name="import_invalid_file">هذا الملف ليس ملف استيراد Simplayer صالح. حول مكتبتك علي simpmusic.org أولا.</string>
+    <string name="import_invalid_file">هذا الملف ليس ملف استيراد Simplayer صالح. حول مكتبتك علي simplayer.invalid أولا.</string>
     <string name="analytics">الإحصاءات</string>
     <string name="select_all">تحديد الكل</string>
     <string name="n_selected">تم تحديد %1$d</string>
@@ -1064,7 +1064,7 @@
     <string name="library_sync_logins_waiting">بانتظار قبول %1$s. أكّد على الكمبيوتر.</string>
     <string name="library_sync_logins_declined">لم يقبل %1$s عمليات تسجيل الدخول.</string>
     <string name="modified_build_title">تطبيق غير رسمي</string>
-    <string name="modified_build_message">أنت تستخدم نسخة غير رسمية من Simplayer عدّلها أو أعاد تجميعها شخص آخر. لا يمكن استخدامها. نزّل الإصدار الرسمي من simpmusic.org.</string>
+    <string name="modified_build_message">أنت تستخدم نسخة غير رسمية من Simplayer عدّلها أو أعاد تجميعها شخص آخر. لا يمكن استخدامها. نزّل الإصدار الرسمي من simplayer.invalid.</string>
     <string name="taste_title">ما ذوقك الموسيقي؟</string>
     <string name="taste_invite">دع الذكاء الاصطناعي يقرأ استماعك في آخر 12 شهرًا ويخبرك.</string>
     <string name="taste_loading_title">جارٍ قراءة ذوقك الموسيقي…</string>

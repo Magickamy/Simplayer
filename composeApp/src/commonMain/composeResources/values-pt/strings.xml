@@ -145,7 +145,7 @@
     <string name="developer_blog">Blog do Desenvolvedor</string>
     <string name="developer_blog_tagline">Leia notas de desenvolvimento, tutoriais &amp; nos bastidores</string>
     <string name="blog_promo_title">Algo novo do desenvolvimento</string>
-    <string name="blog_promo_message">Acabei de lançar o blog da Simplayer em simpmusic.org — partilho a história por trás da Simplayer, análises aprofundadas de tecnologia musical e notas de engenharia. Dê uma vista de olhos se tiver curiosidade ✨</string>
+    <string name="blog_promo_message">Acabei de lançar o blog da Simplayer em simplayer.invalid — partilho a história por trás da Simplayer, análises aprofundadas de tecnologia musical e notas de engenharia. Dê uma vista de olhos se tiver curiosidade ✨</string>
     <string name="visit_blog">Visite o Blog</string>
     <string name="paypal">PayPal</string>
     <string name="title">Título</string>
@@ -806,7 +806,7 @@
     <string name="audio_output_hdmi">HDMI</string>
     <string name="import_data">Importar listas de reprodução</string>
     <string name="import_playlists_from_other_apps">Importar listas de reprodução de outra app</string>
-    <string name="import_data_intro">A importação traz listas de reprodução convertidas a partir do Spotify, Apple Music ou outra aplicação cliente do YT Music, incluindo listas de reprodução e álbuns a partir de uma ligação do Spotify ou Apple Music.\nFerramenta de conversão: https://www.simpmusic.org/tools\nNo Simplayer, só podem ser importados ficheiros de listas de reprodução no nosso próprio formato</string>
+    <string name="import_data_intro">A importação traz listas de reprodução convertidas a partir do Spotify, Apple Music ou outra aplicação cliente do YT Music, incluindo listas de reprodução e álbuns a partir de uma ligação do Spotify ou Apple Music.\nFerramenta de conversão: https://github.com/Magickamy/Simplayer\nNo Simplayer, só podem ser importados ficheiros de listas de reprodução no nosso próprio formato</string>
     <string name="import_reading_file">A ler o ficheiro…</string>
     <string name="import_progress_matching">A procurar músicas no YouTube Music: %1$d de %2$d</string>
     <string name="import_progress_songs">%1$d de %2$d músicas</string>
@@ -814,7 +814,7 @@
     <string name="import_result_not_found">%1$d músicas não foram encontradas no YouTube Music e foram excluídas.</string>
     <string name="import_result_skipped">Foram ignoradas %1$d entradas porque a música não estava no ficheiro.</string>
     <string name="import_failed">A importação falhou</string>
-    <string name="import_invalid_file">Este ficheiro não é um ficheiro de importação válido da Simplayer. Converta primeiro a sua biblioteca em simpmusic.org.</string>
+    <string name="import_invalid_file">Este ficheiro não é um ficheiro de importação válido da Simplayer. Converta primeiro a sua biblioteca em simplayer.invalid.</string>
     <string name="analytics">Estatísticas</string>
     <string name="select_all">Selecionar tudo</string>
     <string name="n_selected">%1$d selecionados</string>
@@ -1052,7 +1052,7 @@
     <string name="library_sync_logins_waiting">À espera que %1$s aceite. Confirme no computador.</string>
     <string name="library_sync_logins_declined">%1$s não aceitou as sessões.</string>
     <string name="modified_build_title">App não oficial</string>
-    <string name="modified_build_message">Está a usar uma cópia não oficial da Simplayer que foi modificada ou reempacotada por outra pessoa. Não pode ser usada. Transfira a versão oficial em simpmusic.org.</string>
+    <string name="modified_build_message">Está a usar uma cópia não oficial da Simplayer que foi modificada ou reempacotada por outra pessoa. Não pode ser usada. Transfira a versão oficial em simplayer.invalid.</string>
     <string name="taste_title">Qual é o seu gosto musical?</string>
     <string name="taste_invite">Deixe a IA ler os últimos 12 meses do que ouviu e dizer-lhe.</string>
     <string name="taste_loading_title">A ler o seu gosto musical…</string>

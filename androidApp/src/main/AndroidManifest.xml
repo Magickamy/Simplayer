@@ -167,7 +167,7 @@
                 <category android:name="android.intent.category.BROWSABLE" />
 
                 <data android:scheme="https" />
-                <data android:host="simpmusic.org" />
+                <data android:host="simplayer.invalid" />
                 <data android:pathPrefix="/app/" />
             </intent-filter>
 

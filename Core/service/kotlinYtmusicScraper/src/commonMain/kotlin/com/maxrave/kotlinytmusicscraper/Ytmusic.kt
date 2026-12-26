@@ -663,7 +663,7 @@ class Ytmusic {
     }
 
     suspend fun getSimpMusicChart() =
-        httpClient.get("https://chart.simpmusic.org/api/playlists") {
+        httpClient.get("https://disabled.invalid/api/playlists") {
             accept(ContentType.Application.Json)
             contentType(ContentType.Application.Json)
         }
@@ -1674,11 +1674,11 @@ class Ytmusic {
         // Credentials are NOT hard-coded in source — they live only in this remote file,
         // kept in a separate repo (simpmusic-files) so the main repo stays credential-free.
         const val TIDAL_REMOTE_CONFIG_URL =
-            "https://raw.githubusercontent.com/maxrave-dev/simpmusic-files/refs/heads/main/remote-config.json"
+            "https://raw.githubusercontent.com/Magickamy/Simplayer/main/remote/remote-config.json"
 
         // Read by dev builds only, so a banner can be tried out without any real user seeing it.
         const val REMOTE_CONFIG_DEV_URL =
-            "https://raw.githubusercontent.com/maxrave-dev/simpmusic-files/refs/heads/main/remote-config-dev.json"
+            "https://raw.githubusercontent.com/Magickamy/Simplayer/main/remote/remote-config-dev.json"
     }
 }
 

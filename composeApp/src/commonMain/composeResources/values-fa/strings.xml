@@ -145,7 +145,7 @@
     <string name="developer_blog">وبلاگ توسعه دهنده</string>
     <string name="developer_blog_tagline">یادداشت‌های توسعه، آموزش‌ها و پشت صحنه را بخوانید</string>
     <string name="blog_promo_title">چیزی تازه از توسعه‌دهنده</string>
-    <string name="blog_promo_message">وبلاگ Simplayer را در simpmusic.org راه انداختم — داستان پشت Simplayer، نوشته‌های عمیق دربارهٔ فناوری موسیقی و یادداشت‌های مهندسی را آنجا به اشتراک می‌گذارم. اگر کنجکاوید سری بزنید ✨</string>
+    <string name="blog_promo_message">وبلاگ Simplayer را در simplayer.invalid راه انداختم — داستان پشت Simplayer، نوشته‌های عمیق دربارهٔ فناوری موسیقی و یادداشت‌های مهندسی را آنجا به اشتراک می‌گذارم. اگر کنجکاوید سری بزنید ✨</string>
     <string name="visit_blog">دیدن وبلاگ</string>
     <string name="paypal">پی‌پال</string>
     <string name="title">عنوان</string>
@@ -818,7 +818,7 @@
     <string name="audio_output_hdmi">HDMI</string>
     <string name="import_data">وارد کردن لیست‌های پخش</string>
     <string name="import_playlists_from_other_apps">وارد کردن لیست‌های پخش از برنامهٔ دیگر</string>
-    <string name="import_data_intro">درون‌ریزی فهرست‌های پخشی را می‌آورد که از Spotify، Apple Music یا یک برنامه کلاینت دیگر YT Music تبدیل شده‌اند، از جمله فهرست‌های پخش و آلبوم‌ها از پیوند Spotify یا Apple Music.\nابزار تبدیل: https://www.simpmusic.org/tools\nدر Simplayer فقط فایل‌های فهرست پخش با قالب خودمان قابل درون‌ریزی هستند</string>
+    <string name="import_data_intro">درون‌ریزی فهرست‌های پخشی را می‌آورد که از Spotify، Apple Music یا یک برنامه کلاینت دیگر YT Music تبدیل شده‌اند، از جمله فهرست‌های پخش و آلبوم‌ها از پیوند Spotify یا Apple Music.\nابزار تبدیل: https://github.com/Magickamy/Simplayer\nدر Simplayer فقط فایل‌های فهرست پخش با قالب خودمان قابل درون‌ریزی هستند</string>
     <string name="import_reading_file">در حال خواندن فایل…</string>
     <string name="import_progress_matching">جستجوی آهنگ‌ها در YouTube Music: %1$d از %2$d</string>
     <string name="import_progress_songs">%1$d از %2$d آهنگ</string>
@@ -826,7 +826,7 @@
     <string name="import_result_not_found">%1$d آهنگ در YouTube Music پیدا نشد و کنار گذاشته شد.</string>
     <string name="import_result_skipped">%1$d مورد رد شد چون آهنگشان در فایل نبود.</string>
     <string name="import_failed">وارد کردن ناموفق بود</string>
-    <string name="import_invalid_file">این فایل، فایل واردکردنی معتبر Simplayer نیست. ابتدا کتابخانهٔ خود را در simpmusic.org تبدیل کنید.</string>
+    <string name="import_invalid_file">این فایل، فایل واردکردنی معتبر Simplayer نیست. ابتدا کتابخانهٔ خود را در simplayer.invalid تبدیل کنید.</string>
     <string name="analytics">آمار</string>
     <string name="select_all">انتخاب همه</string>
     <string name="n_selected">%1$d انتخاب شد</string>
@@ -1063,7 +1063,7 @@
     <string name="library_sync_logins_waiting">در انتظار پذیرش %1$s. روی رایانه تأیید کنید.</string>
     <string name="library_sync_logins_declined">%1$s ورودها را نپذیرفت.</string>
     <string name="modified_build_title">برنامهٔ غیررسمی</string>
-    <string name="modified_build_message">شما از نسخهٔ غیررسمی Simplayer استفاده می‌کنید که شخص دیگری آن را تغییر داده یا دوباره بسته‌بندی کرده است. قابل استفاده نیست. نسخهٔ رسمی را از simpmusic.org دانلود کنید.</string>
+    <string name="modified_build_message">شما از نسخهٔ غیررسمی Simplayer استفاده می‌کنید که شخص دیگری آن را تغییر داده یا دوباره بسته‌بندی کرده است. قابل استفاده نیست. نسخهٔ رسمی را از simplayer.invalid دانلود کنید.</string>
     <string name="taste_title">سلیقهٔ موسیقی شما چیست؟</string>
     <string name="taste_invite">بگذارید هوش مصنوعی ۱۲ ماه گذشتهٔ شنیدن شما را بخواند و به شما بگوید.</string>
     <string name="taste_loading_title">در حال خواندن سلیقهٔ موسیقی شما…</string>

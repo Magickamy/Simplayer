@@ -145,7 +145,7 @@
     <string name="developer_blog">Kehittäjän blogi</string>
     <string name="developer_blog_tagline">Kehitysmuistiinpanoja, ohjeita &amp; kulissien takaa</string>
     <string name="blog_promo_title">Uutta kehittäjältä</string>
-    <string name="blog_promo_message">Julkaisin juuri Simplayer-blogin osoitteessa simpmusic.org — kerron siellä Simplayerin taustoista, kirjoitan syvällisesti musiikkiteknologiasta ja jaan teknisiä muistiinpanoja. Kurkkaa, jos kiinnostaa ✨</string>
+    <string name="blog_promo_message">Julkaisin juuri Simplayer-blogin osoitteessa simplayer.invalid — kerron siellä Simplayerin taustoista, kirjoitan syvällisesti musiikkiteknologiasta ja jaan teknisiä muistiinpanoja. Kurkkaa, jos kiinnostaa ✨</string>
     <string name="visit_blog">Siirry blogiin</string>
     <string name="paypal">PayPal</string>
     <string name="title">Otsikko</string>
@@ -806,7 +806,7 @@
     <string name="audio_output_hdmi">HDMI</string>
     <string name="import_data">Tuo soittolistoja</string>
     <string name="import_playlists_from_other_apps">Tuo soittolistoja toisesta sovelluksesta</string>
-    <string name="import_data_intro">Tuonti tuo soittolistoja, jotka on muunnettu Spotifysta, Apple Musicista tai muusta YT Music -sovelluksesta, mukaan lukien soittolistat ja albumit Spotify- tai Apple Music -linkistä.\nMuunnostyökalu: https://www.simpmusic.org/tools\nSimpMusiciin voi tuoda vain omassa muodossamme olevia soittolistatiedostoja</string>
+    <string name="import_data_intro">Tuonti tuo soittolistoja, jotka on muunnettu Spotifysta, Apple Musicista tai muusta YT Music -sovelluksesta, mukaan lukien soittolistat ja albumit Spotify- tai Apple Music -linkistä.\nMuunnostyökalu: https://github.com/Magickamy/Simplayer\nSimpMusiciin voi tuoda vain omassa muodossamme olevia soittolistatiedostoja</string>
     <string name="import_reading_file">Luetaan tiedostoa…</string>
     <string name="import_progress_matching">Haetaan kappaleita YouTube Musicista: %1$d / %2$d</string>
     <string name="import_progress_songs">%1$d / %2$d kappaletta</string>
@@ -814,7 +814,7 @@
     <string name="import_result_not_found">%1$d kappaletta ei löytynyt YouTube Musicista, joten ne jätettiin pois.</string>
     <string name="import_result_skipped">%1$d merkintää ohitettiin, koska niiden kappale puuttui tiedostosta.</string>
     <string name="import_failed">Tuonti epäonnistui</string>
-    <string name="import_invalid_file">Tämä ei ole kelvollinen Simplayer-tuontitiedosto. Muunna kirjastosi ensin osoitteessa simpmusic.org.</string>
+    <string name="import_invalid_file">Tämä ei ole kelvollinen Simplayer-tuontitiedosto. Muunna kirjastosi ensin osoitteessa simplayer.invalid.</string>
     <string name="analytics">Tilastot</string>
     <string name="select_all">Valitse kaikki</string>
     <string name="n_selected">%1$d valittu</string>
@@ -1052,7 +1052,7 @@
     <string name="library_sync_logins_waiting">Odotetaan, että %1$s hyväksyy. Vahvista tietokoneella.</string>
     <string name="library_sync_logins_declined">%1$s ei hyväksynyt kirjautumisia.</string>
     <string name="modified_build_title">Epävirallinen sovellus</string>
-    <string name="modified_build_message">Käytät epävirallista Simplayer-kopiota, jota joku muu on muokannut tai paketoinut uudelleen. Sitä ei voi käyttää. Lataa virallinen versio osoitteesta simpmusic.org.</string>
+    <string name="modified_build_message">Käytät epävirallista Simplayer-kopiota, jota joku muu on muokannut tai paketoinut uudelleen. Sitä ei voi käyttää. Lataa virallinen versio osoitteesta simplayer.invalid.</string>
     <string name="taste_title">Millainen on musiikkimakusi?</string>
     <string name="taste_invite">Anna tekoälyn lukea viimeisen 12 kuukauden kuuntelusi ja kertoa sinulle.</string>
     <string name="taste_loading_title">Luetaan musiikkimakuasi…</string>

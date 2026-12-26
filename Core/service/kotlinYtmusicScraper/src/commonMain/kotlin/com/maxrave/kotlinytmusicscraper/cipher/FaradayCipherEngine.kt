@@ -280,7 +280,7 @@ class FaradayCipherEngine(
          * A URL that fails either gate makes the store return null with no error anywhere.
          */
         const val PLAYER_CONFIG_URL: String =
-            "https://raw.githubusercontent.com/maxrave-dev/simpmusic-files/main/registry/player_configs.json"
+            "https://raw.githubusercontent.com/Magickamy/Simplayer/main/remote/registry/player_configs.json"
 
         /** Metrolist's own table — same schema, already whitelisted by [RemotePlayerConfigStore]. */
         const val METROLIST_PLAYER_CONFIG_URL: String =

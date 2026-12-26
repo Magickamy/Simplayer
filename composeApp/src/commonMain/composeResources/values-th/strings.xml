@@ -143,7 +143,7 @@
     <string name="developer_blog">บล็อกนักพัฒนา</string>
     <string name="developer_blog_tagline">อ่านบันทึกจากผู้พัฒนา บทแนะนำ &amp; เบื้องหลังการทำงาน</string>
     <string name="blog_promo_title">สิ่งใหม่จากผู้พัฒนา</string>
-    <string name="blog_promo_message">ฉันเพิ่งเปิดบล็อก Simplayer ที่ simpmusic.org — แบ่งปันเรื่องราวเบื้องหลัง Simplayer เจาะลึกเทคโนโลยีดนตรี และบันทึกด้านวิศวกรรม ลองอ่านดูถ้าคุณสนใจ ✨</string>
+    <string name="blog_promo_message">ฉันเพิ่งเปิดบล็อก Simplayer ที่ simplayer.invalid — แบ่งปันเรื่องราวเบื้องหลัง Simplayer เจาะลึกเทคโนโลยีดนตรี และบันทึกด้านวิศวกรรม ลองอ่านดูถ้าคุณสนใจ ✨</string>
     <string name="visit_blog">เยี่ยมชมบล็อก</string>
     <string name="paypal">PayPal</string>
     <string name="title">ชื่อ</string>
@@ -803,7 +803,7 @@
     <string name="audio_output_hdmi">HDMI</string>
     <string name="import_data">นำเข้าเพลย์ลิสต์</string>
     <string name="import_playlists_from_other_apps">นำเข้าเพลย์ลิสต์จากแอปอื่น</string>
-    <string name="import_data_intro">การนำเข้าจะนำเพลย์ลิสต์ที่แปลงมาจาก Spotify, Apple Music หรือแอปไคลเอนต์ YT Music อื่นเข้ามา รวมถึงเพลย์ลิสต์และอัลบั้มจากลิงก์ Spotify หรือ Apple Music\nเครื่องมือแปลง: https://www.simpmusic.org/tools\nใน Simplayer นำเข้าได้เฉพาะไฟล์เพลย์ลิสต์ในรูปแบบของเราเท่านั้น</string>
+    <string name="import_data_intro">การนำเข้าจะนำเพลย์ลิสต์ที่แปลงมาจาก Spotify, Apple Music หรือแอปไคลเอนต์ YT Music อื่นเข้ามา รวมถึงเพลย์ลิสต์และอัลบั้มจากลิงก์ Spotify หรือ Apple Music\nเครื่องมือแปลง: https://github.com/Magickamy/Simplayer\nใน Simplayer นำเข้าได้เฉพาะไฟล์เพลย์ลิสต์ในรูปแบบของเราเท่านั้น</string>
     <string name="import_reading_file">กำลังอ่านไฟล์...</string>
     <string name="import_progress_matching">กำลังค้นหาเพลงใน YouTube Music: %1$d จาก %2$d</string>
     <string name="import_progress_songs">%1$d จาก %2$d เพลง</string>
@@ -811,7 +811,7 @@
     <string name="import_result_not_found">ไม่พบ %1$d เพลงใน YouTube Music จึงไม่ได้นำเข้า</string>
     <string name="import_result_skipped">ข้าม %1$d รายการเพราะไม่มีเพลงนั้นในไฟล์</string>
     <string name="import_failed">นำเข้าไม่สำเร็จ</string>
-    <string name="import_invalid_file">ไฟล์นี้ไม่ใช่ไฟล์นำเข้า Simplayer ที่ถูกต้อง โปรดแปลงคลังเพลงของคุณที่ simpmusic.org ก่อน</string>
+    <string name="import_invalid_file">ไฟล์นี้ไม่ใช่ไฟล์นำเข้า Simplayer ที่ถูกต้อง โปรดแปลงคลังเพลงของคุณที่ simplayer.invalid ก่อน</string>
     <string name="analytics">การวิเคราะห์</string>
     <string name="select_all">เลือกทั้งหมด</string>
     <string name="n_selected">เลือกแล้ว %1$d รายการ</string>
@@ -1049,7 +1049,7 @@
     <string name="library_sync_logins_waiting">กำลังรอให้ %1$s ยอมรับ ยืนยันบนคอมพิวเตอร์</string>
     <string name="library_sync_logins_declined">%1$s ไม่ยอมรับข้อมูลการลงชื่อเข้าใช้</string>
     <string name="modified_build_title">แอปที่ไม่เป็นทางการ</string>
-    <string name="modified_build_message">คุณกำลังใช้ Simplayer ฉบับที่ไม่เป็นทางการซึ่งถูกผู้อื่นแก้ไขหรือแพ็กใหม่ ไม่สามารถใช้งานได้ ดาวน์โหลดเวอร์ชันทางการจาก simpmusic.org</string>
+    <string name="modified_build_message">คุณกำลังใช้ Simplayer ฉบับที่ไม่เป็นทางการซึ่งถูกผู้อื่นแก้ไขหรือแพ็กใหม่ ไม่สามารถใช้งานได้ ดาวน์โหลดเวอร์ชันทางการจาก simplayer.invalid</string>
     <string name="taste_title">รสนิยมดนตรีของคุณเป็นแบบไหน</string>
     <string name="taste_invite">ให้ AI อ่านการฟังของคุณในช่วง 12 เดือนที่ผ่านมาแล้วบอกคุณ</string>
     <string name="taste_loading_title">กำลังอ่านรสนิยมดนตรีของคุณ…</string>
