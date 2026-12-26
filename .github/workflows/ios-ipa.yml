@@ -1,5 +1,9 @@
 name: Build iOS IPA (unsigned)
 
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
 # Runs on every push to dev, as the desktop packages do; the build-ios-release job in android-release.yml builds main.
 # Full build only, there is no FOSS IPA.
 #
