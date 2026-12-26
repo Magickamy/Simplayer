@@ -1,5 +1,9 @@
 name: Build Desktop packages (AppImage, Windows, macOS)
 
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
 # The Desktop app in Rust for every push to dev. Same steps as build-desktop-release in android-release.yml, which
 # builds main.
 
