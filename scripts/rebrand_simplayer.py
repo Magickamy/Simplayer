@@ -39,7 +39,7 @@ for path in tracked_files():
     def hold_url(match):
         urls.append(match.group(0))
         return f"__UPSTREAM_URL_{len(urls)-1}__"
-    text = re.sub(r"https?://[^\\s\\\"'<>]+", hold_url, text)
+    text = re.sub(r"""https?://[^\s"'<>]+""", hold_url, text)
     for old, new in replacements:
         text = text.replace(old, new)
     for index, url in enumerate(urls):
