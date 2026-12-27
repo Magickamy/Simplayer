@@ -208,6 +208,11 @@ class Ytmusic {
     private fun createClient() =
         HttpClient(getEngine()) {
             expectSuccess = true
+            // Slow tunnels (VPN over WebSocket) need more than the 10 s engine default.
+            install(io.ktor.client.plugins.HttpTimeout) {
+                connectTimeoutMillis = 30_000
+                socketTimeoutMillis = 30_000
+            }
             install(CurlLogger) {
                 logger = { Logger.d(TAG, it) }
             }
@@ -229,7 +234,7 @@ class Ytmusic {
             }
             install(Logging) {
                 logger = io.ktor.client.plugins.logging.Logger.DEFAULT
-                level = LogLevel.ALL
+                level = LogLevel.INFO
             }
             install(ContentNegotiation) {
                 protobuf()

@@ -44,6 +44,8 @@ class NewPipeDownloaderImpl(
     private val client =
         OkHttpClient
             .Builder()
+            .connectTimeout(30, java.util.concurrent.TimeUnit.SECONDS)
+            .readTimeout(30, java.util.concurrent.TimeUnit.SECONDS)
             .applyAppNetwork()
             .proxy(proxy)
             .build()
