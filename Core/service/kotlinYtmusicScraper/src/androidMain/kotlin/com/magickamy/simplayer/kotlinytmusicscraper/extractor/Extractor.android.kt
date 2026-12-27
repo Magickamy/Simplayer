@@ -54,6 +54,8 @@ actual class Extractor {
         ServiceList.YouTube.tokens = cookie ?: ""
     }
 
+    private val botChecked = java.util.concurrent.ConcurrentHashMap.newKeySet<String>()
+
     actual fun newPipePlayer(videoId: String): List<Pair<Int, String>> {
         // Three attempts, kept separate on purpose. PipePipe's own local-then-server fallback lives
         // inside a single StreamInfo call and only fires when the local decoder THROWS — but the
@@ -77,8 +79,11 @@ actual class Extractor {
         // the API path when it is absent (verified in the bytecode of the pinned f8982ca9e7 jar).
         // PipePipe's own `disableLocalDecoder` does exactly this but is private, which is why it
         // cannot simply be called from here.
-        YoutubeApiDecoder.setLocalDecoder(null)
-        pipePipeStreams(videoId, REMOTE_TIER)?.let { return it }
+        // A bot check is about this device's IP, not the decoder, so tier 2 would only add delay.
+        if (videoId !in botChecked) {
+            YoutubeApiDecoder.setLocalDecoder(null)
+            pipePipeStreams(videoId, REMOTE_TIER)?.let { return it }
+        }
 
         // Tier 3 — a different extractor entirely.
         return braveStreams(videoId)
@@ -128,6 +133,7 @@ actual class Extractor {
         videoId: String,
         tier: String,
     ): List<Pair<Int, String>>? {
+        botChecked.remove(videoId)
         try {
             val streamInfo =
                 StreamInfo.getInfo(ServiceList.YouTube, "https://music.youtube.com/watch?v=$videoId")
@@ -154,6 +160,7 @@ actual class Extractor {
             return pipeResult
         } catch (e: Throwable) {
             Logger.w(TAG, "PipePipe[$tier] extractor failed for $videoId: ${e.message}")
+            if (e.message?.contains("not a bot", ignoreCase = true) == true) botChecked.add(videoId)
             return null
         }
     }
