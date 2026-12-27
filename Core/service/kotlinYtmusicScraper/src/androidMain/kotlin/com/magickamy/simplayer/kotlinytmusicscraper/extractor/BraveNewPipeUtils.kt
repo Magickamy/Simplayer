@@ -41,6 +41,8 @@ internal fun List<Pair<Int, String>>.hasRequiredItags(): Boolean {
 private val streamHealthCheckClient: OkHttpClient by lazy {
     OkHttpClient
         .Builder()
+            .connectTimeout(30, java.util.concurrent.TimeUnit.SECONDS)
+            .readTimeout(30, java.util.concurrent.TimeUnit.SECONDS)
         .applyAppNetwork()
         .build()
 }
@@ -72,6 +74,8 @@ class BraveNewPipeDownloaderImpl(
     private val client =
         OkHttpClient
             .Builder()
+            .connectTimeout(30, java.util.concurrent.TimeUnit.SECONDS)
+            .readTimeout(30, java.util.concurrent.TimeUnit.SECONDS)
             .applyAppNetwork()
             .proxy(proxy)
             .build()
