@@ -19,16 +19,16 @@
 
 package com.magickamy.simplayer.server.route.page
 
-import com.maxrave.common.AppIdentity
-import com.maxrave.common.CHART_SUPPORTED_COUNTRY
-import com.maxrave.domain.data.model.home.HomeItem
-import com.maxrave.domain.data.model.home.chart.Chart
-import com.maxrave.domain.data.model.home.chart.ItemArtist
-import com.maxrave.domain.data.model.promo.Promo
-import com.maxrave.domain.manager.DataStoreManager
-import com.maxrave.domain.manager.DataStoreManager.Values.TRUE
-import com.maxrave.domain.repository.AccountRepository
-import com.maxrave.domain.repository.HomeRepository
+import com.magickamy.simplayer.common.AppIdentity
+import com.magickamy.simplayer.common.CHART_SUPPORTED_COUNTRY
+import com.magickamy.simplayer.domain.data.model.home.HomeItem
+import com.magickamy.simplayer.domain.data.model.home.chart.Chart
+import com.magickamy.simplayer.domain.data.model.home.chart.ItemArtist
+import com.magickamy.simplayer.domain.data.model.promo.Promo
+import com.magickamy.simplayer.domain.manager.DataStoreManager
+import com.magickamy.simplayer.domain.manager.DataStoreManager.Values.TRUE
+import com.magickamy.simplayer.domain.repository.AccountRepository
+import com.magickamy.simplayer.domain.repository.HomeRepository
 import com.magickamy.simplayer.server.bridge.FOOTGUNS_STAR_KEY
 import com.magickamy.simplayer.server.bridge.shownAccount
 import com.magickamy.simplayer.server.http.CardDto

@@ -19,13 +19,13 @@
 
 package com.magickamy.simplayer.server.bridge
 
-import com.maxrave.domain.data.model.home.Content
-import com.maxrave.domain.data.model.searchResult.songs.Album
-import com.maxrave.domain.data.model.searchResult.songs.Artist
-import com.maxrave.domain.data.model.searchResult.songs.Thumbnail
-import com.maxrave.domain.data.model.streams.YouTubeWatchEndpoint
-import com.maxrave.domain.mediaservice.handler.SimpleMediaState
-import com.maxrave.domain.utils.toTrack
+import com.magickamy.simplayer.domain.data.model.home.Content
+import com.magickamy.simplayer.domain.data.model.searchResult.songs.Album
+import com.magickamy.simplayer.domain.data.model.searchResult.songs.Artist
+import com.magickamy.simplayer.domain.data.model.searchResult.songs.Thumbnail
+import com.magickamy.simplayer.domain.data.model.streams.YouTubeWatchEndpoint
+import com.magickamy.simplayer.domain.mediaservice.handler.SimpleMediaState
+import com.magickamy.simplayer.domain.utils.toTrack
 import com.magickamy.simplayer.server.http.AddToQueueDto
 import com.magickamy.simplayer.server.http.CardDto
 import com.magickamy.simplayer.server.http.MenuSleepDto

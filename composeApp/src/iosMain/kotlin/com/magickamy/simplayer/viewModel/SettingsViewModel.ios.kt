@@ -21,16 +21,16 @@
 package com.magickamy.simplayer.viewModel
 
 import com.eygraber.uri.Uri
-import com.maxrave.common.Config
+import com.magickamy.simplayer.common.Config
 import coil3.SingletonImageLoader
 import coil3.PlatformContext
-import com.maxrave.common.DB_NAME
-import com.maxrave.common.SETTINGS_FILENAME
-import com.maxrave.data.io.appDataDirectory
-import com.maxrave.data.io.fileDir
-import com.maxrave.domain.repository.CacheRepository
-import com.maxrave.domain.repository.CommonRepository
-import com.maxrave.logger.Logger
+import com.magickamy.simplayer.common.DB_NAME
+import com.magickamy.simplayer.common.SETTINGS_FILENAME
+import com.magickamy.simplayer.data.io.appDataDirectory
+import com.magickamy.simplayer.data.io.fileDir
+import com.magickamy.simplayer.domain.repository.CacheRepository
+import com.magickamy.simplayer.domain.repository.CommonRepository
+import com.magickamy.simplayer.logger.Logger
 import com.magickamy.simplayer.expect.topViewController
 import com.magickamy.simplayer.restartIosApp
 import multiplatform.network.cmptoast.ToastGravity

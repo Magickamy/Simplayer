@@ -23,8 +23,8 @@
 
 package com.magickamy.simplayer.recognition
 
-import com.maxrave.ktorext.getEngine
-import com.maxrave.logger.Logger
+import com.magickamy.simplayer.ktorext.getEngine
+import com.magickamy.simplayer.logger.Logger
 import io.ktor.client.HttpClient
 import io.ktor.client.plugins.HttpTimeout
 import io.ktor.client.request.header

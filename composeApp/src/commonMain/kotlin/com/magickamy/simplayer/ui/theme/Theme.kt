@@ -37,7 +37,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.dp
 import com.materialkolor.PaletteStyle
 import com.materialkolor.rememberDynamicColorScheme
-import com.maxrave.domain.manager.DataStoreManager
+import com.magickamy.simplayer.domain.manager.DataStoreManager
 import com.magickamy.simplayer.expect.ui.SystemBarAppearanceEffect
 import com.magickamy.simplayer.expect.ui.platformDynamicColorScheme
 

@@ -19,7 +19,7 @@
 
 package com.magickamy.simplayer.ui.tips
 
-import com.maxrave.domain.manager.DataStoreManager
+import com.magickamy.simplayer.domain.manager.DataStoreManager
 import com.magickamy.simplayer.getPlatform
 import com.magickamy.simplayer.utils.compareVersions
 import kotlinx.coroutines.CoroutineScope

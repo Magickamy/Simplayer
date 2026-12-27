@@ -19,18 +19,18 @@
 
 package com.magickamy.simplayer.server.bridge
 
-import com.maxrave.common.QUALITY
-import com.maxrave.common.SUPPORTED_LANGUAGE
-import com.maxrave.common.VIDEO_QUALITY
-import com.maxrave.domain.data.player.CrossfeedLevel
-import com.maxrave.domain.data.player.EightDDirection
-import com.maxrave.domain.data.player.ModulationType
-import com.maxrave.domain.data.player.NightLevel
-import com.maxrave.domain.data.player.ReverbPreset
-import com.maxrave.domain.manager.DataStoreManager
-import com.maxrave.domain.manager.DataStoreManager.Values.FALSE
-import com.maxrave.domain.manager.DataStoreManager.Values.TRUE
-import com.maxrave.domain.manager.NetworkPrefs
+import com.magickamy.simplayer.common.QUALITY
+import com.magickamy.simplayer.common.SUPPORTED_LANGUAGE
+import com.magickamy.simplayer.common.VIDEO_QUALITY
+import com.magickamy.simplayer.domain.data.player.CrossfeedLevel
+import com.magickamy.simplayer.domain.data.player.EightDDirection
+import com.magickamy.simplayer.domain.data.player.ModulationType
+import com.magickamy.simplayer.domain.data.player.NightLevel
+import com.magickamy.simplayer.domain.data.player.ReverbPreset
+import com.magickamy.simplayer.domain.manager.DataStoreManager
+import com.magickamy.simplayer.domain.manager.DataStoreManager.Values.FALSE
+import com.magickamy.simplayer.domain.manager.DataStoreManager.Values.TRUE
+import com.magickamy.simplayer.domain.manager.NetworkPrefs
 import com.magickamy.simplayer.server.http.HttpFailure
 import io.ktor.http.HttpStatusCode
 import kotlinx.coroutines.flow.Flow

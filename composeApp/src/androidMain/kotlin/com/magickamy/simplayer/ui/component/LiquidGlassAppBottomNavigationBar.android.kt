@@ -64,8 +64,8 @@ import androidx.navigation.NavController
 import androidx.navigation.NavDestination.Companion.hasRoute
 import androidx.navigation.NavDestination.Companion.hierarchy
 import androidx.navigation.compose.currentBackStackEntryAsState
-import com.maxrave.domain.data.player.GenericMediaItem
-import com.maxrave.logger.Logger
+import com.magickamy.simplayer.domain.data.player.GenericMediaItem
+import com.magickamy.simplayer.logger.Logger
 import com.magickamy.simplayer.expect.ui.PlatformBackdrop
 import com.magickamy.simplayer.ui.navigation.destination.home.AnalyticsDestination
 import com.magickamy.simplayer.ui.navigation.destination.home.HomeDestination

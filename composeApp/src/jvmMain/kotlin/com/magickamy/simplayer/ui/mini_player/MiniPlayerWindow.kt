@@ -38,7 +38,7 @@ import androidx.compose.ui.window.Window
 import androidx.compose.ui.window.WindowPlacement
 import androidx.compose.ui.window.WindowPosition
 import androidx.compose.ui.window.WindowState
-import com.maxrave.logger.Logger
+import com.magickamy.simplayer.logger.Logger
 import com.magickamy.simplayer.ui.theme.LocalSystemFont
 import com.magickamy.simplayer.ui.theme.LocalTextScale
 import com.magickamy.simplayer.ui.theme.LocalTitleMarquee

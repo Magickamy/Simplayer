@@ -71,8 +71,8 @@ import androidx.compose.ui.unit.dp
 import androidx.core.content.ContextCompat
 import androidx.lifecycle.compose.LifecycleResumeEffect
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
-import com.maxrave.domain.data.model.librarysync.LibrarySyncProblem
-import com.maxrave.domain.data.model.librarysync.LibrarySyncState
+import com.magickamy.simplayer.domain.data.model.librarysync.LibrarySyncProblem
+import com.magickamy.simplayer.domain.data.model.librarysync.LibrarySyncState
 import com.magickamy.simplayer.extension.findActivity
 import com.magickamy.simplayer.ui.component.QrScanner
 import com.magickamy.simplayer.ui.component.rememberSurfaceDarkColors

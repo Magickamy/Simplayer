@@ -1,0 +1,150 @@
+{
+  "formatVersion" : "1.1",
+  "component" : {
+    "group" : "com.github.maxrave-dev",
+    "module" : "PipePipeExtractor",
+    "version" : "78e6f0d162",
+    "attributes" : {
+      "org.gradle.status" : "release"
+    }
+  },
+  "createdBy" : {
+    "gradle" : {
+      "version" : "9.5.1"
+    }
+  },
+  "variants" : [ {
+    "name" : "apiElements",
+    "attributes" : {
+      "org.gradle.category" : "library",
+      "org.gradle.dependency.bundling" : "external",
+      "org.gradle.jvm.version" : "17",
+      "org.gradle.libraryelements" : "jar",
+      "org.gradle.usage" : "java-api"
+    },
+    "dependencies" : [ {
+      "group" : "com.squareup.wire",
+      "module" : "wire-runtime",
+      "version" : {
+        "requires" : "6.4.1"
+      }
+    } ],
+    "files" : [ {
+      "name" : "extractor-78e6f0d162.jar",
+      "url" : "extractor-78e6f0d162.jar",
+      "size" : 1050665,
+      "sha512" : "ac50733e06c00d13b51c62872b945a57620592ee342a1deadb217498e70351bb9eef2715bda226ca90f4a89f2144b86a6143b9ec856a274e915b6119b04579e8",
+      "sha256" : "0b3177c3aea4bd70eb3a2e00f3ea8e68764f331d21a0bc8930162725ea0a3ca0",
+      "sha1" : "b948a540ef4de539d01b7e018f5bb04fc588fb2c",
+      "md5" : "a202e41ac75b2e4ca3a77f6f2aea4993"
+    } ]
+  }, {
+    "name" : "runtimeElements",
+    "attributes" : {
+      "org.gradle.category" : "library",
+      "org.gradle.dependency.bundling" : "external",
+      "org.gradle.jvm.version" : "17",
+      "org.gradle.libraryelements" : "jar",
+      "org.gradle.usage" : "java-runtime"
+    },
+    "dependencies" : [ {
+      "group" : "com.github.maxrave-dev.PipePipeExtractor",
+      "module" : "timeago-parser",
+      "version" : {
+        "requires" : "78e6f0d162"
+      }
+    }, {
+      "group" : "com.github.TeamNewPipe",
+      "module" : "nanojson",
+      "version" : {
+        "requires" : "1d9e1aea9049fc9f85e68b43ba39fe7be1c1f751"
+      }
+    }, {
+      "group" : "org.jsoup",
+      "module" : "jsoup",
+      "version" : {
+        "requires" : "1.22.2"
+      }
+    }, {
+      "group" : "org.java-websocket",
+      "module" : "Java-WebSocket",
+      "version" : {
+        "requires" : "1.6.0"
+      }
+    }, {
+      "group" : "com.github.spotbugs",
+      "module" : "spotbugs-annotations",
+      "version" : {
+        "requires" : "4.10.2"
+      }
+    }, {
+      "group" : "org.nibor.autolink",
+      "module" : "autolink",
+      "version" : {
+        "requires" : "0.12.0"
+      }
+    }, {
+      "group" : "com.google.protobuf",
+      "module" : "protobuf-java",
+      "version" : {
+        "requires" : "4.35.1"
+      }
+    }, {
+      "group" : "com.squareup.okhttp3",
+      "module" : "okhttp",
+      "version" : {
+        "requires" : "5.4.0"
+      }
+    }, {
+      "group" : "org.brotli",
+      "module" : "dec",
+      "version" : {
+        "requires" : "0.1.2"
+      }
+    }, {
+      "group" : "org.apache.commons",
+      "module" : "commons-lang3",
+      "version" : {
+        "requires" : "3.20.0"
+      }
+    }, {
+      "group" : "org.bouncycastle",
+      "module" : "bcprov-jdk18on",
+      "version" : {
+        "requires" : "1.85"
+      }
+    }, {
+      "group" : "com.squareup.wire",
+      "module" : "wire-runtime",
+      "version" : {
+        "requires" : "6.4.1"
+      }
+    } ],
+    "files" : [ {
+      "name" : "extractor-78e6f0d162.jar",
+      "url" : "extractor-78e6f0d162.jar",
+      "size" : 1050665,
+      "sha512" : "ac50733e06c00d13b51c62872b945a57620592ee342a1deadb217498e70351bb9eef2715bda226ca90f4a89f2144b86a6143b9ec856a274e915b6119b04579e8",
+      "sha256" : "0b3177c3aea4bd70eb3a2e00f3ea8e68764f331d21a0bc8930162725ea0a3ca0",
+      "sha1" : "b948a540ef4de539d01b7e018f5bb04fc588fb2c",
+      "md5" : "a202e41ac75b2e4ca3a77f6f2aea4993"
+    } ]
+  }, {
+    "name" : "sourcesElements",
+    "attributes" : {
+      "org.gradle.category" : "documentation",
+      "org.gradle.dependency.bundling" : "external",
+      "org.gradle.docstype" : "sources",
+      "org.gradle.usage" : "java-runtime"
+    },
+    "files" : [ {
+      "name" : "extractor-78e6f0d162.jar",
+      "url" : "extractor-78e6f0d162.jar",
+      "size" : 564529,
+      "sha512" : "5e767ab9a48c9c6e0d23c74c7c80df26db6fd835b3586f45f1a8950b09cc0055429ec9275022fa26a23443a0f954b35badc1bc90db324b41891fc4f023cd9fb5",
+      "sha256" : "28482983e1ae721b54704f62f858d89f2e5321a8b46aa92fc8d7f7afc4bddfb8",
+      "sha1" : "ab5190a4bfe87347dd3ef2be5585c4ba3bb90b8c",
+      "md5" : "6537dd4dfa76f618c83e2a579d9bf5f1"
+    } ]
+  } ]
+}

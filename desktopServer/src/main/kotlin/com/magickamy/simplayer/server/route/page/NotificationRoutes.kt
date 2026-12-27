@@ -19,8 +19,8 @@
 
 package com.magickamy.simplayer.server.route.page
 
-import com.maxrave.domain.data.entities.NotificationEntity
-import com.maxrave.domain.repository.CommonRepository
+import com.magickamy.simplayer.domain.data.entities.NotificationEntity
+import com.magickamy.simplayer.domain.repository.CommonRepository
 import com.magickamy.simplayer.server.http.NotificationsDto
 import com.magickamy.simplayer.server.http.ServerEvent
 import com.magickamy.simplayer.server.http.respondJson

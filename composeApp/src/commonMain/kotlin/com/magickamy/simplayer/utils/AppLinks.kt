@@ -20,7 +20,7 @@
 package com.magickamy.simplayer.utils
 
 import com.eygraber.uri.Uri
-import com.maxrave.common.LibraryChipType
+import com.magickamy.simplayer.common.LibraryChipType
 import com.magickamy.simplayer.Platform
 import com.magickamy.simplayer.getPlatform
 

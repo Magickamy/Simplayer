@@ -46,7 +46,7 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import coil3.compose.AsyncImage
-import com.maxrave.domain.data.model.recognition.RecognizedSong
+import com.magickamy.simplayer.domain.data.model.recognition.RecognizedSong
 import com.magickamy.simplayer.ui.icon.Close
 import com.magickamy.simplayer.ui.icon.SimpIcons
 import com.magickamy.simplayer.ui.screen.home.analytics.monthShortName

@@ -19,7 +19,7 @@
 
 package com.magickamy.simplayer.utils
 
-import com.maxrave.domain.data.model.listentogether.RoomConnection
+import com.magickamy.simplayer.domain.data.model.listentogether.RoomConnection
 import kotlinx.coroutines.flow.flowOf
 import kotlinx.coroutines.runBlocking
 import kotlin.test.Test

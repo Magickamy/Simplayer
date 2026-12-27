@@ -66,7 +66,7 @@ import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.navigation.NavController
 import com.kyant.backdrop.highlight.Highlight
-import com.maxrave.domain.repository.ListenTogetherRepository
+import com.magickamy.simplayer.domain.repository.ListenTogetherRepository
 import com.magickamy.simplayer.expect.ui.PlatformBackdrop
 import com.magickamy.simplayer.ui.icon.Add
 import com.magickamy.simplayer.ui.icon.Groups

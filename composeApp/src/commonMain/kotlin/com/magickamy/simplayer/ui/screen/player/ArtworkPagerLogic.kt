@@ -19,7 +19,7 @@
 
 package com.magickamy.simplayer.ui.screen.player
 
-import com.maxrave.domain.data.model.browse.album.Track
+import com.magickamy.simplayer.domain.data.model.browse.album.Track
 
 /**
  * Pure helpers for the Spotify-style artwork pager on [NowPlayingScreen].

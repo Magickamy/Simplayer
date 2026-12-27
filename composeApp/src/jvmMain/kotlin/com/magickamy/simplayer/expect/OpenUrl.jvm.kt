@@ -19,7 +19,7 @@
 
 package com.magickamy.simplayer.expect
 
-import com.maxrave.logger.Logger
+import com.magickamy.simplayer.logger.Logger
 import multiplatform.network.cmptoast.showToast
 import java.awt.Desktop
 import java.awt.Toolkit

@@ -20,12 +20,12 @@
 package com.magickamy.simplayer.viewModel
 
 import androidx.lifecycle.viewModelScope
-import com.maxrave.domain.data.model.blocked.BlockedArtist
-import com.maxrave.domain.data.model.blocked.BlockedContent
-import com.maxrave.domain.data.model.blocked.BlockedSong
-import com.maxrave.domain.mediaservice.handler.dropBlockedFromRadio
-import com.maxrave.domain.repository.ArtistRepository
-import com.maxrave.domain.repository.BlockedContentRepository
+import com.magickamy.simplayer.domain.data.model.blocked.BlockedArtist
+import com.magickamy.simplayer.domain.data.model.blocked.BlockedContent
+import com.magickamy.simplayer.domain.data.model.blocked.BlockedSong
+import com.magickamy.simplayer.domain.mediaservice.handler.dropBlockedFromRadio
+import com.magickamy.simplayer.domain.repository.ArtistRepository
+import com.magickamy.simplayer.domain.repository.BlockedContentRepository
 import com.magickamy.simplayer.viewModel.base.BaseViewModel
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow

@@ -19,7 +19,7 @@
 
 package com.magickamy.simplayer.ui.component.taste
 
-import com.maxrave.ktorext.getEngine
+import com.magickamy.simplayer.ktorext.getEngine
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -50,7 +50,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.kmpalette.loader.rememberNetworkLoader
 import com.kmpalette.rememberDominantColorState
-import com.maxrave.domain.data.model.taste.TasteProfile
+import com.magickamy.simplayer.domain.data.model.taste.TasteProfile
 import com.magickamy.simplayer.ui.component.ShareImageSheet
 import com.magickamy.simplayer.ui.component.lyrics.ShareCardSignature
 import com.magickamy.simplayer.ui.component.lyrics.ShareLyricsCardMaxWidth

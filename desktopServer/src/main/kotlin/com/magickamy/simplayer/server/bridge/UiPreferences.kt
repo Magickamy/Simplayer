@@ -19,20 +19,20 @@
 
 package com.magickamy.simplayer.server.bridge
 
-import com.maxrave.common.SUPPORTED_LANGUAGE
-import com.maxrave.domain.manager.DataStoreManager
-import com.maxrave.domain.manager.DataStoreManager.Values.DEFAULT_THEME_COLOR_HEX
-import com.maxrave.domain.manager.DataStoreManager.Values.FALSE
-import com.maxrave.domain.manager.DataStoreManager.Values.THEME_COLOR_CUSTOM
-import com.maxrave.domain.manager.DataStoreManager.Values.THEME_COLOR_DEFAULT
-import com.maxrave.domain.manager.DataStoreManager.Values.THEME_COLOR_WALLPAPER
-import com.maxrave.domain.manager.DataStoreManager.Values.THEME_MODE_AMOLED
-import com.maxrave.domain.manager.DataStoreManager.Values.THEME_MODE_DARK
-import com.maxrave.domain.manager.DataStoreManager.Values.THEME_MODE_LIGHT
-import com.maxrave.domain.manager.DataStoreManager.Values.THEME_MODE_SYSTEM
-import com.maxrave.domain.manager.DataStoreManager.Values.TRUE
-import com.maxrave.domain.manager.NetworkPrefs
-import com.maxrave.ktorext.network.AppNetwork
+import com.magickamy.simplayer.common.SUPPORTED_LANGUAGE
+import com.magickamy.simplayer.domain.manager.DataStoreManager
+import com.magickamy.simplayer.domain.manager.DataStoreManager.Values.DEFAULT_THEME_COLOR_HEX
+import com.magickamy.simplayer.domain.manager.DataStoreManager.Values.FALSE
+import com.magickamy.simplayer.domain.manager.DataStoreManager.Values.THEME_COLOR_CUSTOM
+import com.magickamy.simplayer.domain.manager.DataStoreManager.Values.THEME_COLOR_DEFAULT
+import com.magickamy.simplayer.domain.manager.DataStoreManager.Values.THEME_COLOR_WALLPAPER
+import com.magickamy.simplayer.domain.manager.DataStoreManager.Values.THEME_MODE_AMOLED
+import com.magickamy.simplayer.domain.manager.DataStoreManager.Values.THEME_MODE_DARK
+import com.magickamy.simplayer.domain.manager.DataStoreManager.Values.THEME_MODE_LIGHT
+import com.magickamy.simplayer.domain.manager.DataStoreManager.Values.THEME_MODE_SYSTEM
+import com.magickamy.simplayer.domain.manager.DataStoreManager.Values.TRUE
+import com.magickamy.simplayer.domain.manager.NetworkPrefs
+import com.magickamy.simplayer.ktorext.network.AppNetwork
 import com.magickamy.simplayer.server.http.PreferencesDto
 import java.util.Locale
 import kotlinx.coroutines.flow.Flow

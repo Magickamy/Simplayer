@@ -1,0 +1,101 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../openai-core/4.2.0/openai-core-4.2.0.module",
+    "group": "org.simpmusic.gemini-kotlin",
+    "module": "openai-core",
+    "version": "4.2.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.10.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "linuxX64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "linux_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-io-core",
+          "version": {
+            "requires": "0.5.4"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.7.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.20"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-core",
+          "version": {
+            "requires": "1.7.3"
+          }
+        },
+        {
+          "group": "org.kotlincrypto.macs",
+          "module": "hmac-sha2",
+          "version": {
+            "requires": "0.5.3"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "openai-core.klib",
+          "url": "openai-core-linuxx64-4.2.0.klib",
+          "size": 2578889,
+          "sha512": "e72ddf212e97f2b2c46c2107760fd01fdd5f192e7d90af505d5bbde1987b96f4e8853d2a6b3ce7a70177f0e097e0340d665a3bcc559dc613cfce3142503d92fe",
+          "sha256": "3fc2828df3cec540e54ddbb39eeec3fee500378b303fc816728a45d6ac2ef3bb",
+          "sha1": "13bbcc945d9bbd487ce4c34f498caa60b98b3951",
+          "md5": "7810119cea457fb7c1e6764d1b1f94ce"
+        }
+      ]
+    },
+    {
+      "name": "linuxX64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "linux_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "openai-core-linuxx64-sources.jar",
+          "url": "openai-core-linuxx64-4.2.0-sources.jar",
+          "size": 224504,
+          "sha512": "6575380bc12773c94dbe50a7cf83059708bfcbfcc06eb440a75e123701dc9cb5f4e29d55c8649ffbca0861026fe6edfb2c0155b3f45e6c2a2e7a4985b7fcfa48",
+          "sha256": "26bc566156f957d7c86a9a67022a17898ff43d92b0330ab69a597c5eb7625fb0",
+          "sha1": "097aa19074d3fc1514aa28d2fc9d0fdd0c0a3f49",
+          "md5": "5ff1f87c2739ffea57e5986dd3e83bfa"
+        }
+      ]
+    }
+  ]
+}

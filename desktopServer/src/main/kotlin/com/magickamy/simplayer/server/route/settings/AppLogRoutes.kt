@@ -19,7 +19,7 @@
 
 package com.magickamy.simplayer.server.route.settings
 
-import com.maxrave.logger.Logger
+import com.magickamy.simplayer.logger.Logger
 import com.magickamy.simplayer.server.http.respondJson
 import io.ktor.server.routing.Route
 import io.ktor.server.routing.get

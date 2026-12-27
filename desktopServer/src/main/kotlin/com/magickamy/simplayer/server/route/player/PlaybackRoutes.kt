@@ -19,9 +19,9 @@
 
 package com.magickamy.simplayer.server.route.player
 
-import com.maxrave.domain.data.model.browse.album.Track
-import com.maxrave.domain.repository.LocalPlaylistRepository
-import com.maxrave.domain.repository.PlaylistRepository
+import com.magickamy.simplayer.domain.data.model.browse.album.Track
+import com.magickamy.simplayer.domain.repository.LocalPlaylistRepository
+import com.magickamy.simplayer.domain.repository.PlaylistRepository
 import com.magickamy.simplayer.server.bridge.PlayEndpointDto
 import com.magickamy.simplayer.server.bridge.PlayQueueDto
 import com.magickamy.simplayer.server.bridge.PlayerBridge

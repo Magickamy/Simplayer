@@ -19,9 +19,9 @@
 
 package org.simplayer.lyrics
 
-import com.maxrave.ktorext.crypto.Hmac
-import com.maxrave.ktorext.crypto.HmacUri
-import com.maxrave.logger.Logger
+import com.magickamy.simplayer.ktorext.crypto.Hmac
+import com.magickamy.simplayer.ktorext.crypto.HmacUri
+import com.magickamy.simplayer.logger.Logger
 import io.ktor.client.call.body
 import io.ktor.client.statement.HttpResponse
 import io.ktor.client.statement.bodyAsText
@@ -42,7 +42,7 @@ import org.simplayer.lyrics.models.response.LrclibObject
 import org.simplayer.lyrics.models.response.LyricsResponse
 import org.simplayer.lyrics.models.response.TranslatedLyricsResponse
 import org.simplayer.lyrics.parser.parseLrclibLyrics
-import com.maxrave.domain.utils.trackMatchScore
+import com.magickamy.simplayer.domain.utils.trackMatchScore
 import kotlin.math.abs
 
 private const val TAG = "SimplayerLyricsClient"

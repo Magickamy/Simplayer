@@ -87,11 +87,11 @@ import androidx.navigation.NavDestination.Companion.hierarchy
 import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
 import androidx.window.core.layout.WindowSizeClass.Companion.WIDTH_DP_MEDIUM_LOWER_BOUND
-import com.maxrave.common.LibraryChipType
-import com.maxrave.domain.data.player.GenericMediaItem
-import com.maxrave.domain.manager.DataStoreManager
-import com.maxrave.domain.manager.DataStoreManager.Values.TRUE
-import com.maxrave.logger.Logger
+import com.magickamy.simplayer.common.LibraryChipType
+import com.magickamy.simplayer.domain.data.player.GenericMediaItem
+import com.magickamy.simplayer.domain.manager.DataStoreManager
+import com.magickamy.simplayer.domain.manager.DataStoreManager.Values.TRUE
+import com.magickamy.simplayer.logger.Logger
 import com.magickamy.simplayer.expect.Orientation
 import com.magickamy.simplayer.expect.currentOrientation
 import com.magickamy.simplayer.expect.openUrl
@@ -142,7 +142,7 @@ import com.magickamy.simplayer.ui.theme.typo
 import com.magickamy.simplayer.utils.LISTEN_TOGETHER_APP_PATH
 import com.magickamy.simplayer.utils.VersionManager
 import com.magickamy.simplayer.utils.usageScreenName
-import com.maxrave.domain.utils.Telemetry
+import com.magickamy.simplayer.domain.utils.Telemetry
 import androidx.navigation.toRoute
 import com.magickamy.simplayer.utils.isAppLinkAvailable
 import com.magickamy.simplayer.utils.libraryTabOf

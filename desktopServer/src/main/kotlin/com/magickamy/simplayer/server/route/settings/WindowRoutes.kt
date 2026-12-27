@@ -19,8 +19,8 @@
 
 package com.magickamy.simplayer.server.route.settings
 
-import com.maxrave.domain.data.player.AppOnScreen
-import com.maxrave.logger.Logger
+import com.magickamy.simplayer.domain.data.player.AppOnScreen
+import com.magickamy.simplayer.logger.Logger
 import com.magickamy.simplayer.server.http.RestoreDto
 import com.magickamy.simplayer.server.http.decodeBody
 import com.magickamy.simplayer.server.http.postCommand

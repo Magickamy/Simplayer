@@ -48,9 +48,9 @@ import androidx.compose.ui.unit.IntOffset
 import androidx.compose.ui.unit.IntSize
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
-import com.maxrave.domain.manager.DataStoreManager
-import com.maxrave.domain.mediaservice.handler.MediaPlayerHandler
-import com.maxrave.logger.Logger
+import com.magickamy.simplayer.domain.manager.DataStoreManager
+import com.magickamy.simplayer.domain.mediaservice.handler.MediaPlayerHandler
+import com.magickamy.simplayer.logger.Logger
 import com.magickamy.simplayer.expect.ui.isLyricsBlurSupported
 import com.magickamy.simplayer.ui.screen.player.content.applemusic.rememberSweepPlayhead
 import com.magickamy.simplayer.viewModel.ANIMATED_LYRICS_BACKGROUND_KEY
@@ -85,7 +85,7 @@ internal fun rememberAnimatedLyricsBackground(): Boolean {
  *
  * With Pulse to the beat on, every bass hit of [videoId] at [positionMs] swells the page and spins the
  * copies faster for a moment (AMLL adds the bass level to its turn the same way), read from the audio the
- * player itself measured ([com.maxrave.domain.mediaservice.player.MediaPlayerInterface.bassPulse]).
+ * player itself measured ([com.magickamy.simplayer.domain.mediaservice.player.MediaPlayerInterface.bassPulse]).
  * It turns only while [playing], at most 30 times a second, and on Desktop not while the window is hidden.
  */
 @Composable

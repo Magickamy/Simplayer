@@ -35,7 +35,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.unit.dp
-import com.maxrave.domain.data.model.librarysync.PendingSettings
+import com.magickamy.simplayer.domain.data.model.librarysync.PendingSettings
 import com.magickamy.simplayer.ui.theme.typo
 import org.jetbrains.compose.resources.stringResource
 import simplayer.composeapp.generated.resources.Res

@@ -62,7 +62,7 @@ import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
-import com.maxrave.domain.manager.DataStoreManager
+import com.magickamy.simplayer.domain.manager.DataStoreManager
 import com.magickamy.simplayer.expect.ui.DeviceVolumeController
 import com.magickamy.simplayer.expect.ui.isLyricsBlurSupported
 import com.magickamy.simplayer.ui.component.AppleMusicLyricPaddingX

@@ -22,7 +22,7 @@ package com.magickamy.simplayer.expect
 import android.content.ComponentName
 import android.content.Context
 import android.content.pm.PackageManager
-import com.maxrave.media3.di.stopService
+import com.magickamy.simplayer.media3.di.stopService
 import org.koin.mp.KoinPlatform.getKoin
 
 // One <activity-alias> per icon in androidApp's manifest. The class names are fixed forever: renaming one

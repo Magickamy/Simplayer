@@ -19,8 +19,8 @@
 
 package com.magickamy.simplayer.server.platform
 
-import com.maxrave.domain.data.player.AppOnScreen
-import com.maxrave.logger.Logger
+import com.magickamy.simplayer.domain.data.player.AppOnScreen
+import com.magickamy.simplayer.logger.Logger
 import com.simplayer.media_jvm.mpv.MpvPlayer
 import com.simplayer.media_jvm.mpv.MpvPlayerAdapter
 import com.simplayer.media_jvm.mpv.MpvVideoFrameSource

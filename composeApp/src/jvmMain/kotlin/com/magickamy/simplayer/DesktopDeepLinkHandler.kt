@@ -20,8 +20,8 @@
 package com.magickamy.simplayer
 
 import com.eygraber.uri.Uri
-import com.maxrave.domain.data.model.intent.GenericIntent
-import com.maxrave.logger.Logger
+import com.magickamy.simplayer.domain.data.model.intent.GenericIntent
+import com.magickamy.simplayer.logger.Logger
 import java.nio.file.Files
 import java.nio.file.Path
 import java.util.concurrent.atomic.AtomicReference

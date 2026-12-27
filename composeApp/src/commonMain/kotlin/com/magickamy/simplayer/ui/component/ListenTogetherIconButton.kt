@@ -33,7 +33,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
-import com.maxrave.domain.repository.ListenTogetherRepository
+import com.magickamy.simplayer.domain.repository.ListenTogetherRepository
 import com.magickamy.simplayer.ui.icon.Groups
 import com.magickamy.simplayer.ui.icon.SimpIcons
 import org.koin.compose.koinInject

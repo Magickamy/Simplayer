@@ -19,9 +19,9 @@
 
 package com.magickamy.simplayer.server.route.settings
 
-import com.maxrave.domain.manager.DataStoreManager
-import com.maxrave.domain.manager.DataStoreManager.Values.FALSE
-import com.maxrave.domain.manager.DataStoreManager.Values.TRUE
+import com.magickamy.simplayer.domain.manager.DataStoreManager
+import com.magickamy.simplayer.domain.manager.DataStoreManager.Values.FALSE
+import com.magickamy.simplayer.domain.manager.DataStoreManager.Values.TRUE
 import com.magickamy.simplayer.server.bridge.Duties
 import com.magickamy.simplayer.server.bridge.TIP_BASELINE_KEY
 import com.magickamy.simplayer.server.bridge.badSetting

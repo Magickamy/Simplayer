@@ -37,8 +37,8 @@ import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalView
 import androidx.core.app.PictureInPictureModeChangedInfo
 import androidx.core.util.Consumer
-import com.maxrave.domain.data.model.ui.ScreenSizeInfo
-import com.maxrave.logger.Logger
+import com.magickamy.simplayer.domain.data.model.ui.ScreenSizeInfo
+import com.magickamy.simplayer.logger.Logger
 
 fun Context.getActivityOrNull(): Activity? {
     var context = this

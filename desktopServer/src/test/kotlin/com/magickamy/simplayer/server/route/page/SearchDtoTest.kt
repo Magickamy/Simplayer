@@ -19,8 +19,8 @@
 
 package com.magickamy.simplayer.server.route.page
 
-import com.maxrave.domain.data.model.browse.album.Track
-import com.maxrave.domain.data.model.searchResult.playlists.PlaylistsResult
+import com.magickamy.simplayer.domain.data.model.browse.album.Track
+import com.magickamy.simplayer.domain.data.model.searchResult.playlists.PlaylistsResult
 import com.magickamy.simplayer.server.http.serverJson
 import org.junit.Assert.assertEquals
 import org.junit.Test

@@ -20,8 +20,8 @@
 package org.simplayer.crashlytics
 
 import android.content.Context
-import com.maxrave.domain.data.player.PlayerError
-import com.maxrave.logger.Logger
+import com.magickamy.simplayer.domain.data.player.PlayerError
+import com.magickamy.simplayer.logger.Logger
 
 // Sent crash to Sentry
 fun reportCrash(throwable: Throwable) {

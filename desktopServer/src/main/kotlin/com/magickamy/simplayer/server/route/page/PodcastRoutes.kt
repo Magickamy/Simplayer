@@ -19,15 +19,15 @@
 
 package com.magickamy.simplayer.server.route.page
 
-import com.maxrave.domain.data.entities.EpisodeEntity
-import com.maxrave.domain.data.entities.PodcastWithEpisodes
-import com.maxrave.domain.data.entities.PodcastsEntity
-import com.maxrave.domain.data.model.browse.album.Track
-import com.maxrave.domain.data.model.podcast.PodcastBrowse
-import com.maxrave.domain.data.model.searchResult.songs.Artist
-import com.maxrave.domain.repository.PodcastRepository
-import com.maxrave.domain.utils.Resource
-import com.maxrave.domain.utils.toTrack
+import com.magickamy.simplayer.domain.data.entities.EpisodeEntity
+import com.magickamy.simplayer.domain.data.entities.PodcastWithEpisodes
+import com.magickamy.simplayer.domain.data.entities.PodcastsEntity
+import com.magickamy.simplayer.domain.data.model.browse.album.Track
+import com.magickamy.simplayer.domain.data.model.podcast.PodcastBrowse
+import com.magickamy.simplayer.domain.data.model.searchResult.songs.Artist
+import com.magickamy.simplayer.domain.repository.PodcastRepository
+import com.magickamy.simplayer.domain.utils.Resource
+import com.magickamy.simplayer.domain.utils.toTrack
 import com.magickamy.simplayer.server.http.ArtistDto
 import com.magickamy.simplayer.server.http.HttpFailure
 import com.magickamy.simplayer.server.http.LikeListDto

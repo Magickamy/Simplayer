@@ -19,12 +19,12 @@
 
 package com.simplayer.media_jvm.mpv
 
-import com.maxrave.domain.data.player.Crossfeed
-import com.maxrave.domain.data.player.CrossfeedLevel
-import com.maxrave.domain.data.player.ModulationEffect
-import com.maxrave.domain.data.player.ModulationType
-import com.maxrave.domain.data.player.NightLevel
-import com.maxrave.domain.data.player.OutputMix
+import com.magickamy.simplayer.domain.data.player.Crossfeed
+import com.magickamy.simplayer.domain.data.player.CrossfeedLevel
+import com.magickamy.simplayer.domain.data.player.ModulationEffect
+import com.magickamy.simplayer.domain.data.player.ModulationType
+import com.magickamy.simplayer.domain.data.player.NightLevel
+import com.magickamy.simplayer.domain.data.player.OutputMix
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue

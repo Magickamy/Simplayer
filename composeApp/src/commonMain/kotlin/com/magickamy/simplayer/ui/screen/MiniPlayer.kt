@@ -125,10 +125,10 @@ import coil3.compose.AsyncImage
 import coil3.compose.LocalPlatformContext
 import coil3.request.ImageRequest
 import coil3.request.crossfade
-import com.maxrave.domain.data.entities.SongEntity
-import com.maxrave.domain.manager.DataStoreManager
-import com.maxrave.domain.utils.connectArtists
-import com.maxrave.logger.Logger
+import com.magickamy.simplayer.domain.data.entities.SongEntity
+import com.magickamy.simplayer.domain.manager.DataStoreManager
+import com.magickamy.simplayer.domain.utils.connectArtists
+import com.magickamy.simplayer.logger.Logger
 import com.magickamy.simplayer.Platform
 import com.magickamy.simplayer.expect.toggleMiniPlayer
 import com.magickamy.simplayer.expect.ui.PlatformBackdrop

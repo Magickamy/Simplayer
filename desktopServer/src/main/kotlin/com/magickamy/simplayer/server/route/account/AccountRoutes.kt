@@ -19,9 +19,9 @@
 
 package com.magickamy.simplayer.server.route.account
 
-import com.maxrave.domain.repository.BrowserLoginTarget
-import com.maxrave.domain.repository.BrowserProfile
-import com.maxrave.domain.repository.BrowserProfileStatus
+import com.magickamy.simplayer.domain.repository.BrowserLoginTarget
+import com.magickamy.simplayer.domain.repository.BrowserProfile
+import com.magickamy.simplayer.domain.repository.BrowserProfileStatus
 import com.magickamy.simplayer.server.bridge.Accounts
 import com.magickamy.simplayer.server.bridge.BrowserProfileDto
 import com.magickamy.simplayer.server.bridge.badSetting

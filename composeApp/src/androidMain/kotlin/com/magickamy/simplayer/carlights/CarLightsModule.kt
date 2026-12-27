@@ -19,7 +19,7 @@
 
 package com.magickamy.simplayer.carlights
 
-import com.maxrave.domain.repository.CarLightsRepository
+import com.magickamy.simplayer.domain.repository.CarLightsRepository
 import org.koin.android.ext.koin.androidContext
 import org.koin.dsl.module
 

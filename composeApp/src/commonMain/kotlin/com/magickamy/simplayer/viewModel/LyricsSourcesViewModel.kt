@@ -20,8 +20,8 @@
 package com.magickamy.simplayer.viewModel
 
 import androidx.lifecycle.viewModelScope
-import com.maxrave.domain.data.model.lyrics.LyricsSourceSetting
-import com.maxrave.domain.manager.DataStoreManager
+import com.magickamy.simplayer.domain.data.model.lyrics.LyricsSourceSetting
+import com.magickamy.simplayer.domain.manager.DataStoreManager
 import com.magickamy.simplayer.viewModel.base.BaseViewModel
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow

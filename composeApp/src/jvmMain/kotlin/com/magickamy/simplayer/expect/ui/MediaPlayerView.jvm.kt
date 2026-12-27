@@ -22,11 +22,11 @@ package com.magickamy.simplayer.expect.ui
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.TextStyle
-import com.maxrave.domain.data.model.metadata.Lyrics
-import com.maxrave.domain.data.model.streams.TimeLine
-import com.maxrave.media_jvm_ui.ui.MediaPlayerViewWithSubtitleJvm
-import com.maxrave.media_jvm_ui.ui.MediaPlayerViewWithUrl
-import com.maxrave.media_jvm_ui.ui.rememberVideoAspectRatioJvm
+import com.magickamy.simplayer.domain.data.model.metadata.Lyrics
+import com.magickamy.simplayer.domain.data.model.streams.TimeLine
+import com.magickamy.simplayer.media_jvm_ui.ui.MediaPlayerViewWithSubtitleJvm
+import com.magickamy.simplayer.media_jvm_ui.ui.MediaPlayerViewWithUrl
+import com.magickamy.simplayer.media_jvm_ui.ui.rememberVideoAspectRatioJvm
 import com.magickamy.simplayer.ui.theme.typo
 
 @Composable

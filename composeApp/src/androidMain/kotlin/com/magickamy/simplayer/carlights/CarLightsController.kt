@@ -50,8 +50,8 @@ import androidx.core.location.LocationManagerCompat
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
-import com.maxrave.domain.repository.CarLightDevice
-import com.maxrave.logger.Logger
+import com.magickamy.simplayer.domain.repository.CarLightDevice
+import com.magickamy.simplayer.logger.Logger
 
 internal enum class CarLightsLink {
     // Feature disabled, or no saved device to look for.

@@ -22,8 +22,8 @@ package com.magickamy.simplayer.expect.ui
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.TextStyle
-import com.maxrave.domain.data.model.metadata.Lyrics
-import com.maxrave.domain.data.model.streams.TimeLine
+import com.magickamy.simplayer.domain.data.model.metadata.Lyrics
+import com.magickamy.simplayer.domain.data.model.streams.TimeLine
 
 @Composable
 expect fun MediaPlayerView(

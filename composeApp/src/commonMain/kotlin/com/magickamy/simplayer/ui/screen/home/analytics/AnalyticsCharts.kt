@@ -50,8 +50,8 @@ import androidx.compose.ui.text.rememberTextMeasurer
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.coerceAtMost
 import androidx.compose.ui.unit.dp
-import com.maxrave.domain.data.model.analytics.AnalyticsPeriodStats
-import com.maxrave.domain.data.model.analytics.ListeningFingerprint
+import com.magickamy.simplayer.domain.data.model.analytics.AnalyticsPeriodStats
+import com.magickamy.simplayer.domain.data.model.analytics.ListeningFingerprint
 import com.magickamy.simplayer.ui.theme.seed
 import com.magickamy.simplayer.ui.theme.typo
 import org.jetbrains.compose.resources.stringResource
@@ -60,7 +60,7 @@ import simplayer.composeapp.generated.resources.analytics_genre_looking_up
 import simplayer.composeapp.generated.resources.analytics_genre_coverage
 import org.jetbrains.compose.resources.pluralStringResource
 import androidx.compose.ui.text.style.TextOverflow
-import com.maxrave.domain.data.model.analytics.GenreStats
+import com.magickamy.simplayer.domain.data.model.analytics.GenreStats
 import simplayer.composeapp.generated.resources.albums
 import simplayer.composeapp.generated.resources.analytics_axis_concentration
 import simplayer.composeapp.generated.resources.analytics_axis_consistency

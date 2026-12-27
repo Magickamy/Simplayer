@@ -19,12 +19,12 @@
 
 package com.magickamy.simplayer.cast
 
-import com.maxrave.data.player.GoogleCastRemoteRenderer
-import com.maxrave.data.player.IosCastDevice
-import com.maxrave.domain.mediaservice.player.RemoteOutputs
-import com.maxrave.data.player.IosCastHub
-import com.maxrave.data.player.IosCastRemote
-import com.maxrave.data.player.IosCastStatus
+import com.magickamy.simplayer.data.player.GoogleCastRemoteRenderer
+import com.magickamy.simplayer.data.player.IosCastDevice
+import com.magickamy.simplayer.domain.mediaservice.player.RemoteOutputs
+import com.magickamy.simplayer.data.player.IosCastHub
+import com.magickamy.simplayer.data.player.IosCastRemote
+import com.magickamy.simplayer.data.player.IosCastStatus
 import kotlin.experimental.ExperimentalObjCName
 import kotlin.native.ObjCName
 

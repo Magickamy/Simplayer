@@ -114,7 +114,7 @@
 -keep interface com.liskovsoft.** { *; }
 -keep class com.eclipsesource.v8.** { *; }
 -keep class com.liskovsoft.**
--keep class com.maxrave.kotlinytmusicscraper.** { *; }
+-keep class com.magickamy.simplayer.kotlinytmusicscraper.** { *; }
 
 
 ## Rules for NewPipeExtractor
@@ -122,43 +122,43 @@
 -keep class org.mozilla.classfile.ClassFileWriter
 -dontwarn org.mozilla.javascript.tools.**
 
--keep class com.maxrave.data.di.loader.LoaderKt { *; }
--keep class com.maxrave.data.mapping.MappingKt { *; }
--keep class com.maxrave.data.extension.** { *; }
+-keep class com.magickamy.simplayer.data.di.loader.LoaderKt { *; }
+-keep class com.magickamy.simplayer.data.mapping.MappingKt { *; }
+-keep class com.magickamy.simplayer.data.extension.** { *; }
 
--keep class com.maxrave.kotlinytmusicscraper.extension.** { *; }
--keep class com.maxrave.kotlinytmusicscraper.models.** { *; }
--keep class com.maxrave.kotlinytmusicscraper.parser.** { *; }
--keep class com.maxrave.kotlinytmusicscraper.pages.** { *; }
--keep class com.maxrave.kotlinytmusicscraper.utils.** { *; }
+-keep class com.magickamy.simplayer.kotlinytmusicscraper.extension.** { *; }
+-keep class com.magickamy.simplayer.kotlinytmusicscraper.models.** { *; }
+-keep class com.magickamy.simplayer.kotlinytmusicscraper.parser.** { *; }
+-keep class com.magickamy.simplayer.kotlinytmusicscraper.pages.** { *; }
+-keep class com.magickamy.simplayer.kotlinytmusicscraper.utils.** { *; }
 
 -keep class org.simplayer.lyrics.parser.** { *; }
 -keep class org.simplayer.lyrics.models.** { *; }
 -keep class com.simplayer.lyrics.parser.** { *; }
 
--dontwarn com.maxrave.kotlinytmusicscraper.YouTube$SearchFilter$Companion
--dontwarn com.maxrave.kotlinytmusicscraper.YouTube$SearchFilter
--dontwarn com.maxrave.kotlinytmusicscraper.YouTube
--dontwarn com.maxrave.media3.di.Media3ServiceModuleKt
--dontwarn com.maxrave.media3.exoplayer.ExoPlayerAdapter
--dontwarn com.maxrave.spotify.Spotify
--dontwarn com.maxrave.spotify.model.response.spotify.CanvasResponse$Canvas$ThumbOfCanva
--dontwarn com.maxrave.spotify.model.response.spotify.CanvasResponse$Canvas
--dontwarn com.maxrave.spotify.model.response.spotify.CanvasResponse
--dontwarn com.maxrave.spotify.model.response.spotify.ClientTokenResponse$GrantedToken
--dontwarn com.maxrave.spotify.model.response.spotify.ClientTokenResponse
--dontwarn com.maxrave.spotify.model.response.spotify.PersonalTokenResponse
--dontwarn com.maxrave.spotify.model.response.spotify.SpotifyLyricsResponse$Lyrics$Line
--dontwarn com.maxrave.spotify.model.response.spotify.SpotifyLyricsResponse$Lyrics
--dontwarn com.maxrave.spotify.model.response.spotify.SpotifyLyricsResponse
--dontwarn com.maxrave.spotify.model.response.spotify.search.SpotifySearchResponse$Data$Search$TracksV2$Items$Item$DataX$Duration
--dontwarn com.maxrave.spotify.model.response.spotify.search.SpotifySearchResponse$Data$Search$TracksV2$Items$Item$DataX
--dontwarn com.maxrave.spotify.model.response.spotify.search.SpotifySearchResponse$Data$Search$TracksV2$Items$Item
--dontwarn com.maxrave.spotify.model.response.spotify.search.SpotifySearchResponse$Data$Search$TracksV2$Items
--dontwarn com.maxrave.spotify.model.response.spotify.search.SpotifySearchResponse$Data$Search$TracksV2
--dontwarn com.maxrave.spotify.model.response.spotify.search.SpotifySearchResponse$Data$Search
--dontwarn com.maxrave.spotify.model.response.spotify.search.SpotifySearchResponse$Data
--dontwarn com.maxrave.spotify.model.response.spotify.search.SpotifySearchResponse
+-dontwarn com.magickamy.simplayer.kotlinytmusicscraper.YouTube$SearchFilter$Companion
+-dontwarn com.magickamy.simplayer.kotlinytmusicscraper.YouTube$SearchFilter
+-dontwarn com.magickamy.simplayer.kotlinytmusicscraper.YouTube
+-dontwarn com.magickamy.simplayer.media3.di.Media3ServiceModuleKt
+-dontwarn com.magickamy.simplayer.media3.exoplayer.ExoPlayerAdapter
+-dontwarn com.magickamy.simplayer.spotify.Spotify
+-dontwarn com.magickamy.simplayer.spotify.model.response.spotify.CanvasResponse$Canvas$ThumbOfCanva
+-dontwarn com.magickamy.simplayer.spotify.model.response.spotify.CanvasResponse$Canvas
+-dontwarn com.magickamy.simplayer.spotify.model.response.spotify.CanvasResponse
+-dontwarn com.magickamy.simplayer.spotify.model.response.spotify.ClientTokenResponse$GrantedToken
+-dontwarn com.magickamy.simplayer.spotify.model.response.spotify.ClientTokenResponse
+-dontwarn com.magickamy.simplayer.spotify.model.response.spotify.PersonalTokenResponse
+-dontwarn com.magickamy.simplayer.spotify.model.response.spotify.SpotifyLyricsResponse$Lyrics$Line
+-dontwarn com.magickamy.simplayer.spotify.model.response.spotify.SpotifyLyricsResponse$Lyrics
+-dontwarn com.magickamy.simplayer.spotify.model.response.spotify.SpotifyLyricsResponse
+-dontwarn com.magickamy.simplayer.spotify.model.response.spotify.search.SpotifySearchResponse$Data$Search$TracksV2$Items$Item$DataX$Duration
+-dontwarn com.magickamy.simplayer.spotify.model.response.spotify.search.SpotifySearchResponse$Data$Search$TracksV2$Items$Item$DataX
+-dontwarn com.magickamy.simplayer.spotify.model.response.spotify.search.SpotifySearchResponse$Data$Search$TracksV2$Items$Item
+-dontwarn com.magickamy.simplayer.spotify.model.response.spotify.search.SpotifySearchResponse$Data$Search$TracksV2$Items
+-dontwarn com.magickamy.simplayer.spotify.model.response.spotify.search.SpotifySearchResponse$Data$Search$TracksV2
+-dontwarn com.magickamy.simplayer.spotify.model.response.spotify.search.SpotifySearchResponse$Data$Search
+-dontwarn com.magickamy.simplayer.spotify.model.response.spotify.search.SpotifySearchResponse$Data
+-dontwarn com.magickamy.simplayer.spotify.model.response.spotify.search.SpotifySearchResponse
 -dontwarn org.simplayer.aiservice.AIHost
 -dontwarn org.simplayer.aiservice.AiClient
 -dontwarn org.simplayer.lyrics.SimplayerLyricsClient

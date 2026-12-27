@@ -19,12 +19,12 @@
 
 package com.magickamy.simplayer.server.platform
 
-import com.maxrave.common.AppIdentity
-import com.maxrave.data.io.getHomeFolderPath
-import com.maxrave.domain.data.player.PlayerError
-import com.maxrave.domain.utils.Telemetry
-import com.maxrave.domain.utils.TelemetrySink
-import com.maxrave.logger.Logger
+import com.magickamy.simplayer.common.AppIdentity
+import com.magickamy.simplayer.data.io.getHomeFolderPath
+import com.magickamy.simplayer.domain.data.player.PlayerError
+import com.magickamy.simplayer.domain.utils.Telemetry
+import com.magickamy.simplayer.domain.utils.TelemetrySink
+import com.magickamy.simplayer.logger.Logger
 import com.magickamy.simplayer.server.http.serverJson
 import io.sentry.ScopeCallback
 import io.sentry.ScopeType

@@ -19,21 +19,21 @@
 
 package com.magickamy.simplayer.server.bridge
 
-import com.maxrave.common.DB_NAME
-import com.maxrave.common.SELECTED_LANGUAGE
-import com.maxrave.common.SETTINGS_FILENAME
-import com.maxrave.data.io.getHomeFolderPath
-import com.maxrave.domain.manager.DataStoreManager
-import com.maxrave.domain.manager.DataStoreManager.Values.AI_KILO_MODEL
-import com.maxrave.domain.manager.DataStoreManager.Values.AI_PROVIDER_KILO
-import com.maxrave.domain.repository.ArtistRepository
-import com.maxrave.domain.repository.CommonRepository
-import com.maxrave.domain.repository.ImportProgress
-import com.maxrave.domain.repository.ImportRepository
-import com.maxrave.domain.repository.LibrarySyncRepository
-import com.maxrave.domain.repository.PlaybackPositionRepository
-import com.maxrave.domain.repository.SongRepository
-import com.maxrave.logger.Logger
+import com.magickamy.simplayer.common.DB_NAME
+import com.magickamy.simplayer.common.SELECTED_LANGUAGE
+import com.magickamy.simplayer.common.SETTINGS_FILENAME
+import com.magickamy.simplayer.data.io.getHomeFolderPath
+import com.magickamy.simplayer.domain.manager.DataStoreManager
+import com.magickamy.simplayer.domain.manager.DataStoreManager.Values.AI_KILO_MODEL
+import com.magickamy.simplayer.domain.manager.DataStoreManager.Values.AI_PROVIDER_KILO
+import com.magickamy.simplayer.domain.repository.ArtistRepository
+import com.magickamy.simplayer.domain.repository.CommonRepository
+import com.magickamy.simplayer.domain.repository.ImportProgress
+import com.magickamy.simplayer.domain.repository.ImportRepository
+import com.magickamy.simplayer.domain.repository.LibrarySyncRepository
+import com.magickamy.simplayer.domain.repository.PlaybackPositionRepository
+import com.magickamy.simplayer.domain.repository.SongRepository
+import com.magickamy.simplayer.logger.Logger
 import com.magickamy.simplayer.server.http.HttpFailure
 import com.magickamy.simplayer.server.platform.savesWhenEnded
 import io.ktor.http.HttpStatusCode

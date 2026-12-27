@@ -59,9 +59,9 @@ import androidx.webkit.WebViewOutcomeReceiver
 import androidx.webkit.WebViewStartUpConfig
 import androidx.webkit.WebViewStartUpResult
 import androidx.webkit.WebViewStartupException
-import com.maxrave.ktorext.network.AppNetwork
-import com.maxrave.ktorext.network.ProxyKind
-import com.maxrave.logger.Logger
+import com.magickamy.simplayer.ktorext.network.AppNetwork
+import com.magickamy.simplayer.ktorext.network.ProxyKind
+import com.magickamy.simplayer.logger.Logger
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.asExecutor
 import org.jetbrains.compose.resources.stringResource

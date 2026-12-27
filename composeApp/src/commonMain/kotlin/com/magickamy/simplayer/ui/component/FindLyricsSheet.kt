@@ -73,9 +73,9 @@ import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
-import com.maxrave.domain.data.model.lyrics.LyricsCandidate
-import com.maxrave.domain.extension.decodeHtmlEntities
-import com.maxrave.domain.utils.toSyncedLyrics
+import com.magickamy.simplayer.domain.data.model.lyrics.LyricsCandidate
+import com.magickamy.simplayer.domain.extension.decodeHtmlEntities
+import com.magickamy.simplayer.domain.utils.toSyncedLyrics
 import com.magickamy.simplayer.expect.ui.VerticalScrollBar
 import com.magickamy.simplayer.extension.formatDuration
 import com.magickamy.simplayer.ui.icon.Check

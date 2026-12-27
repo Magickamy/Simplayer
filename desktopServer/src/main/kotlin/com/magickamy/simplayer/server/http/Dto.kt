@@ -19,13 +19,13 @@
 
 package com.magickamy.simplayer.server.http
 
-import com.maxrave.domain.data.model.browse.album.Track
-import com.maxrave.domain.data.model.home.Content
-import com.maxrave.domain.data.model.searchResult.songs.Album
-import com.maxrave.domain.data.model.searchResult.songs.Artist
-import com.maxrave.domain.data.model.searchResult.songs.Thumbnail
-import com.maxrave.domain.data.model.streams.YouTubeWatchEndpoint
-import com.maxrave.domain.manager.DataStoreManager
+import com.magickamy.simplayer.domain.data.model.browse.album.Track
+import com.magickamy.simplayer.domain.data.model.home.Content
+import com.magickamy.simplayer.domain.data.model.searchResult.songs.Album
+import com.magickamy.simplayer.domain.data.model.searchResult.songs.Artist
+import com.magickamy.simplayer.domain.data.model.searchResult.songs.Thumbnail
+import com.magickamy.simplayer.domain.data.model.streams.YouTubeWatchEndpoint
+import com.magickamy.simplayer.domain.manager.DataStoreManager
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.json.Json

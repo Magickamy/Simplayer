@@ -19,7 +19,7 @@
 
 package com.magickamy.simplayer.extension
 
-import com.maxrave.logger.Logger
+import com.magickamy.simplayer.logger.Logger
 
 fun levenshtein(
     lhs: CharSequence,

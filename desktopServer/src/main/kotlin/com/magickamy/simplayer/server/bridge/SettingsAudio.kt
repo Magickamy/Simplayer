@@ -19,21 +19,21 @@
 
 package com.magickamy.simplayer.server.bridge
 
-import com.maxrave.domain.data.player.AudioEffects
-import com.maxrave.domain.data.player.CrossfeedLevel
-import com.maxrave.domain.data.player.DelayEffect
-import com.maxrave.domain.data.player.Distortion
-import com.maxrave.domain.data.player.EightDDirection
-import com.maxrave.domain.data.player.EightDEffect
-import com.maxrave.domain.data.player.ModulationEffect
-import com.maxrave.domain.data.player.ModulationType
-import com.maxrave.domain.data.player.NightLevel
-import com.maxrave.domain.data.player.OutputMix
-import com.maxrave.domain.data.player.ReverbEffect
-import com.maxrave.domain.data.player.ReverbPreset
-import com.maxrave.domain.manager.DataStoreManager
-import com.maxrave.domain.mediaservice.player.MediaPlayerInterface
-import com.maxrave.domain.repository.EqualizerRepository
+import com.magickamy.simplayer.domain.data.player.AudioEffects
+import com.magickamy.simplayer.domain.data.player.CrossfeedLevel
+import com.magickamy.simplayer.domain.data.player.DelayEffect
+import com.magickamy.simplayer.domain.data.player.Distortion
+import com.magickamy.simplayer.domain.data.player.EightDDirection
+import com.magickamy.simplayer.domain.data.player.EightDEffect
+import com.magickamy.simplayer.domain.data.player.ModulationEffect
+import com.magickamy.simplayer.domain.data.player.ModulationType
+import com.magickamy.simplayer.domain.data.player.NightLevel
+import com.magickamy.simplayer.domain.data.player.OutputMix
+import com.magickamy.simplayer.domain.data.player.ReverbEffect
+import com.magickamy.simplayer.domain.data.player.ReverbPreset
+import com.magickamy.simplayer.domain.manager.DataStoreManager
+import com.magickamy.simplayer.domain.mediaservice.player.MediaPlayerInterface
+import com.magickamy.simplayer.domain.repository.EqualizerRepository
 import kotlinx.coroutines.flow.first
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.json.JsonPrimitive

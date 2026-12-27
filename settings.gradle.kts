@@ -12,6 +12,15 @@ pluginManagement {
 dependencyResolutionManagement {
     repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
     repositories {
+        // Libraries from the original author are kept in this repository.
+        exclusiveContent {
+            forRepository { maven { url = uri("third_party/maven") } }
+            filter {
+                includeGroupByRegex("org\\.simpmusic.*")
+                includeGroupByRegex("com\\.github\\.maxrave-dev.*")
+                includeGroupByRegex("io\\.github\\.maxrave-dev")
+            }
+        }
         google()
         mavenCentral()
         gradlePluginPortal()

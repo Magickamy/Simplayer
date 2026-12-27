@@ -40,7 +40,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.em
-import com.maxrave.domain.utils.connectArtists
+import com.magickamy.simplayer.domain.utils.connectArtists
 import com.magickamy.simplayer.ui.screen.home.wrapped.WrappedTokens
 import com.magickamy.simplayer.ui.screen.home.wrapped.formatCount
 import com.magickamy.simplayer.viewModel.WrappedAlbum

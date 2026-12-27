@@ -36,11 +36,11 @@ import coil3.disk.DiskCache
 import coil3.network.okhttp.OkHttpNetworkFetcherFactory
 import coil3.request.CachePolicy
 import coil3.request.crossfade
-import com.maxrave.common.AppIdentity
-import com.maxrave.data.di.loader.loadAllModules
-import com.maxrave.domain.manager.DataStoreManager
-import com.maxrave.domain.repository.LibrarySyncPhoneRepository
-import com.maxrave.logger.Logger
+import com.magickamy.simplayer.common.AppIdentity
+import com.magickamy.simplayer.data.di.loader.loadAllModules
+import com.magickamy.simplayer.domain.manager.DataStoreManager
+import com.magickamy.simplayer.domain.repository.LibrarySyncPhoneRepository
+import com.magickamy.simplayer.logger.Logger
 import com.magickamy.simplayer.di.viewModelModule
 import com.magickamy.simplayer.service.backup.AutoBackupScheduler
 import com.magickamy.simplayer.service.sync.LibrarySyncScheduler
@@ -50,7 +50,7 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.launch
 import multiplatform.network.cmptoast.AppContext
-import com.maxrave.ktorext.network.applyAppNetwork
+import com.magickamy.simplayer.ktorext.network.applyAppNetwork
 import okhttp3.OkHttpClient
 import okio.FileSystem
 import org.koin.android.ext.koin.androidContext

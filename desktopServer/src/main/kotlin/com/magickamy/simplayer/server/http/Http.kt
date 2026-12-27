@@ -19,8 +19,8 @@
 
 package com.magickamy.simplayer.server.http
 
-import com.maxrave.domain.utils.Resource
-import com.maxrave.logger.Logger
+import com.magickamy.simplayer.domain.utils.Resource
+import com.magickamy.simplayer.logger.Logger
 import io.ktor.http.ContentType
 import io.ktor.http.HttpHeaders
 import io.ktor.http.HttpMethod

@@ -19,7 +19,7 @@
 
 package com.magickamy.simplayer.ui.component
 
-import com.maxrave.logger.Logger
+import com.magickamy.simplayer.logger.Logger
 import com.sun.jna.NativeLibrary
 import com.sun.jna.Pointer
 

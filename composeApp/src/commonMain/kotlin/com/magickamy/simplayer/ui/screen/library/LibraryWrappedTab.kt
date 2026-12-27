@@ -28,8 +28,8 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.navigation.NavController
-import com.maxrave.domain.data.type.MonthlyRecapItem
-import com.maxrave.domain.utils.LocalResource
+import com.magickamy.simplayer.domain.data.type.MonthlyRecapItem
+import com.magickamy.simplayer.domain.utils.LocalResource
 import com.magickamy.simplayer.ui.component.GridLibraryPlaylist
 import com.magickamy.simplayer.ui.component.WrappedEntryCard
 import com.magickamy.simplayer.ui.navigation.destination.home.WrappedDestination

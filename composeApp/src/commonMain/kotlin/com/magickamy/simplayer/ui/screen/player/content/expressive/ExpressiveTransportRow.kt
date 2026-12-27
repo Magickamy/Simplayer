@@ -47,8 +47,8 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.unit.dp
-import com.maxrave.domain.mediaservice.handler.ControlState
-import com.maxrave.domain.mediaservice.handler.RepeatState
+import com.magickamy.simplayer.domain.mediaservice.handler.ControlState
+import com.magickamy.simplayer.domain.mediaservice.handler.RepeatState
 import com.magickamy.simplayer.ui.icon.Pause
 import com.magickamy.simplayer.ui.icon.PlayArrow
 import com.magickamy.simplayer.ui.icon.Repeat

@@ -20,22 +20,22 @@
 package com.magickamy.simplayer.viewModel
 
 import androidx.lifecycle.viewModelScope
-import com.maxrave.common.Config
-import com.maxrave.common.Config.REMOVED_SONG_DATE_TIME
-import com.maxrave.domain.data.entities.ArtistEntity
-import com.maxrave.domain.data.entities.DownloadState
-import com.maxrave.domain.data.entities.SongEntity
-import com.maxrave.domain.extension.now
-import com.maxrave.domain.mediaservice.handler.DownloadHandler
-import com.maxrave.domain.mediaservice.handler.PlaylistType
-import com.maxrave.domain.mediaservice.handler.QueueData
-import com.maxrave.domain.repository.AnalyticsRepository
-import com.maxrave.domain.repository.ArtistRepository
-import com.maxrave.domain.repository.CacheRepository
-import com.maxrave.domain.repository.SongRepository
-import com.maxrave.domain.utils.REPLAY_MIX_PLAYLIST_ID
-import com.maxrave.domain.utils.toArrayListTrack
-import com.maxrave.domain.utils.toTrack
+import com.magickamy.simplayer.common.Config
+import com.magickamy.simplayer.common.Config.REMOVED_SONG_DATE_TIME
+import com.magickamy.simplayer.domain.data.entities.ArtistEntity
+import com.magickamy.simplayer.domain.data.entities.DownloadState
+import com.magickamy.simplayer.domain.data.entities.SongEntity
+import com.magickamy.simplayer.domain.extension.now
+import com.magickamy.simplayer.domain.mediaservice.handler.DownloadHandler
+import com.magickamy.simplayer.domain.mediaservice.handler.PlaylistType
+import com.magickamy.simplayer.domain.mediaservice.handler.QueueData
+import com.magickamy.simplayer.domain.repository.AnalyticsRepository
+import com.magickamy.simplayer.domain.repository.ArtistRepository
+import com.magickamy.simplayer.domain.repository.CacheRepository
+import com.magickamy.simplayer.domain.repository.SongRepository
+import com.magickamy.simplayer.domain.utils.REPLAY_MIX_PLAYLIST_ID
+import com.magickamy.simplayer.domain.utils.toArrayListTrack
+import com.magickamy.simplayer.domain.utils.toTrack
 import com.magickamy.simplayer.ui.screen.home.analytics.monthFullNameResource
 import com.magickamy.simplayer.ui.screen.library.LibraryDynamicPlaylistType
 import com.magickamy.simplayer.viewModel.base.BaseViewModel
@@ -63,7 +63,7 @@ import simplayer.composeapp.generated.resources.playlist
 import simplayer.composeapp.generated.resources.removed_download
 import simplayer.composeapp.generated.resources.wrapped_recap_month
 import simplayer.composeapp.generated.resources.wrapped_recap_month_year
-import com.maxrave.domain.data.entities.PendingDownloadEntity
+import com.magickamy.simplayer.domain.data.entities.PendingDownloadEntity
 import kotlinx.coroutines.flow.combine
 
 class LibraryDynamicPlaylistViewModel(
@@ -224,7 +224,7 @@ class LibraryDynamicPlaylistViewModel(
      * One calendar month's top songs, newest ranking first.
      *
      * Same two steps the Analytics screen's top-tracks list takes — the ranking from
-     * [com.maxrave.domain.repository.AnalyticsRepository], then each row's `videoId` paired with
+     * [com.magickamy.simplayer.domain.repository.AnalyticsRepository], then each row's `videoId` paired with
      * its stored [SongEntity] — so a recap and the Analytics list can never disagree about what
      * was played.
      *

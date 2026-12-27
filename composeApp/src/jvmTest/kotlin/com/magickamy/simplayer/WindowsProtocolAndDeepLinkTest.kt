@@ -19,7 +19,7 @@
 
 package com.magickamy.simplayer
 
-import com.maxrave.domain.data.model.intent.GenericIntent
+import com.magickamy.simplayer.domain.data.model.intent.GenericIntent
 import java.io.File
 import kotlin.io.path.createTempDirectory
 import kotlin.test.AfterTest

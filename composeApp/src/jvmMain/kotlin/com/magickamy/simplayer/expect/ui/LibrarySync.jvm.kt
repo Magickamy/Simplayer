@@ -49,11 +49,11 @@ import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
-import com.maxrave.domain.data.model.librarysync.LibrarySyncPairingState
-import com.maxrave.domain.data.model.librarysync.LibrarySyncProblem
-import com.maxrave.domain.data.model.librarysync.SyncPeer
-import com.maxrave.domain.manager.DataStoreManager
-import com.maxrave.domain.repository.LibrarySyncHostRepository
+import com.magickamy.simplayer.domain.data.model.librarysync.LibrarySyncPairingState
+import com.magickamy.simplayer.domain.data.model.librarysync.LibrarySyncProblem
+import com.magickamy.simplayer.domain.data.model.librarysync.SyncPeer
+import com.magickamy.simplayer.domain.manager.DataStoreManager
+import com.magickamy.simplayer.domain.repository.LibrarySyncHostRepository
 import com.magickamy.simplayer.expect.openUrl
 import com.magickamy.simplayer.ui.component.QrCodeImage
 import com.magickamy.simplayer.ui.theme.AppTheme

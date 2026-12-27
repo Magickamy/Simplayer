@@ -19,12 +19,12 @@
 
 package com.magickamy.simplayer.server.bridge
 
-import com.maxrave.domain.data.player.AudioEffects
-import com.maxrave.domain.data.player.CrossfeedLevel
-import com.maxrave.domain.data.player.DelayEffect
-import com.maxrave.domain.data.player.EightDDirection
-import com.maxrave.domain.data.player.OutputMix
-import com.maxrave.domain.manager.DataStoreManager
+import com.magickamy.simplayer.domain.data.player.AudioEffects
+import com.magickamy.simplayer.domain.data.player.CrossfeedLevel
+import com.magickamy.simplayer.domain.data.player.DelayEffect
+import com.magickamy.simplayer.domain.data.player.EightDDirection
+import com.magickamy.simplayer.domain.data.player.OutputMix
+import com.magickamy.simplayer.domain.manager.DataStoreManager
 import com.magickamy.simplayer.server.http.HttpFailure
 import java.lang.reflect.Proxy
 import kotlinx.coroutines.flow.first

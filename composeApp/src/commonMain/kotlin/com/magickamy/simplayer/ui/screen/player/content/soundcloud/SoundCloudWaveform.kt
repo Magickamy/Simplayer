@@ -61,7 +61,7 @@ import androidx.compose.ui.layout.onSizeChanged
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.unit.IntOffset
 import androidx.compose.ui.unit.dp
-import com.maxrave.domain.mediaservice.player.WAVEFORM_BARS_PER_SECOND
+import com.magickamy.simplayer.domain.mediaservice.player.WAVEFORM_BARS_PER_SECOND
 import com.magickamy.simplayer.extension.formatDuration
 import com.magickamy.simplayer.ui.theme.typo
 import kotlinx.coroutines.launch

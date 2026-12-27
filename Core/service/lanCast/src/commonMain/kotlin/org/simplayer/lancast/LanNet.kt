@@ -19,7 +19,7 @@
 
 package org.simplayer.lancast
 
-import com.maxrave.ktorext.lanHttpEngine
+import com.magickamy.simplayer.ktorext.lanHttpEngine
 import io.ktor.client.HttpClient
 import io.ktor.client.plugins.HttpTimeout
 import io.ktor.client.request.header

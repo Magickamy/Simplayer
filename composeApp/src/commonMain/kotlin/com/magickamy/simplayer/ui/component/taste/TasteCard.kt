@@ -61,8 +61,8 @@ import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.zIndex
 import coil3.compose.AsyncImage
-import com.maxrave.domain.data.model.taste.TasteException
-import com.maxrave.domain.data.model.taste.TasteProfile
+import com.magickamy.simplayer.domain.data.model.taste.TasteException
+import com.magickamy.simplayer.domain.data.model.taste.TasteProfile
 import com.magickamy.simplayer.Platform
 import com.magickamy.simplayer.expect.copyToClipboard
 import com.magickamy.simplayer.getPlatform

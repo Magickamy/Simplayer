@@ -60,11 +60,11 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import coil3.compose.AsyncImage
-import com.maxrave.domain.data.model.blocked.BlockedArtist
-import com.maxrave.domain.data.model.blocked.BlockedSong
-import com.maxrave.domain.data.model.searchResult.songs.Artist
-import com.maxrave.domain.utils.connectArtists
-import com.maxrave.domain.utils.toListName
+import com.magickamy.simplayer.domain.data.model.blocked.BlockedArtist
+import com.magickamy.simplayer.domain.data.model.blocked.BlockedSong
+import com.magickamy.simplayer.domain.data.model.searchResult.songs.Artist
+import com.magickamy.simplayer.domain.utils.connectArtists
+import com.magickamy.simplayer.domain.utils.toListName
 import com.magickamy.simplayer.expect.ui.VerticalScrollBar
 import com.magickamy.simplayer.ui.icon.MusicNote
 import com.magickamy.simplayer.ui.icon.Person

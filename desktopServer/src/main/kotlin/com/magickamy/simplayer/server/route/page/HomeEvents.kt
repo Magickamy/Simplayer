@@ -19,8 +19,8 @@
 
 package com.magickamy.simplayer.server.route.page
 
-import com.maxrave.domain.manager.DataStoreManager
-import com.maxrave.domain.repository.BlockedContentRepository
+import com.magickamy.simplayer.domain.manager.DataStoreManager
+import com.magickamy.simplayer.domain.repository.BlockedContentRepository
 import com.magickamy.simplayer.server.http.ArtistDto
 import com.magickamy.simplayer.server.http.BlockedDto
 import com.magickamy.simplayer.server.http.ContentCountryDto

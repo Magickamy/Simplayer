@@ -47,9 +47,9 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
-import com.maxrave.domain.manager.DataStoreManager
-import com.maxrave.domain.manager.NetworkPrefs
-import com.maxrave.ktorext.network.AppNetwork
+import com.magickamy.simplayer.domain.manager.DataStoreManager
+import com.magickamy.simplayer.domain.manager.NetworkPrefs
+import com.magickamy.simplayer.ktorext.network.AppNetwork
 import com.magickamy.simplayer.ui.icon.CloudOff
 import com.magickamy.simplayer.ui.icon.Download
 import com.magickamy.simplayer.ui.icon.SimpIcons

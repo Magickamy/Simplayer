@@ -19,7 +19,7 @@
 
 package com.magickamy.simplayer.server.bridge
 
-import com.maxrave.domain.manager.DataStoreManager
+import com.magickamy.simplayer.domain.manager.DataStoreManager
 import com.magickamy.simplayer.server.http.AccountChangedDto
 import java.lang.reflect.Proxy
 import kotlinx.coroutines.async

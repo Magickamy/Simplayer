@@ -19,9 +19,9 @@
 
 package com.magickamy.simplayer.server.route.page
 
-import com.maxrave.domain.data.model.radiobuilder.RadioBuilder
-import com.maxrave.domain.data.model.radiobuilder.RadioSeed
-import com.maxrave.domain.repository.HomeRepository
+import com.magickamy.simplayer.domain.data.model.radiobuilder.RadioBuilder
+import com.magickamy.simplayer.domain.data.model.radiobuilder.RadioSeed
+import com.magickamy.simplayer.domain.repository.HomeRepository
 import com.magickamy.simplayer.server.http.requireData
 import com.magickamy.simplayer.server.http.respondJson
 import io.ktor.server.routing.Route

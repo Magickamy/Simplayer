@@ -20,8 +20,8 @@
 package com.magickamy.simplayer.viewModel
 
 import androidx.lifecycle.viewModelScope
-import com.maxrave.domain.data.model.recognition.RecognizedSong
-import com.maxrave.domain.repository.RecognitionHistoryRepository
+import com.magickamy.simplayer.domain.data.model.recognition.RecognizedSong
+import com.magickamy.simplayer.domain.repository.RecognitionHistoryRepository
 import com.magickamy.simplayer.viewModel.base.BaseViewModel
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow

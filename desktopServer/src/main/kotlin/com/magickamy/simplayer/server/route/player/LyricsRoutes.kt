@@ -19,19 +19,19 @@
 
 package com.magickamy.simplayer.server.route.player
 
-import com.maxrave.domain.data.entities.TranslatedLyricsEntity
-import com.maxrave.domain.data.model.lyrics.LyricsSource
-import com.maxrave.domain.data.model.lyrics.RomanizationLanguage
-import com.maxrave.domain.data.model.metadata.Lyrics
-import com.maxrave.domain.manager.DataStoreManager
-import com.maxrave.domain.manager.DataStoreManager.Values.FALSE
-import com.maxrave.domain.manager.DataStoreManager.Values.TRUE
-import com.maxrave.domain.mediaservice.handler.MediaPlayerHandler
-import com.maxrave.domain.repository.LyricsCanvasRepository
-import com.maxrave.domain.repository.LyricsRomanizerRepository
-import com.maxrave.domain.utils.Resource
-import com.maxrave.domain.utils.toLyrics
-import com.maxrave.domain.utils.toLyricsEntity
+import com.magickamy.simplayer.domain.data.entities.TranslatedLyricsEntity
+import com.magickamy.simplayer.domain.data.model.lyrics.LyricsSource
+import com.magickamy.simplayer.domain.data.model.lyrics.RomanizationLanguage
+import com.magickamy.simplayer.domain.data.model.metadata.Lyrics
+import com.magickamy.simplayer.domain.manager.DataStoreManager
+import com.magickamy.simplayer.domain.manager.DataStoreManager.Values.FALSE
+import com.magickamy.simplayer.domain.manager.DataStoreManager.Values.TRUE
+import com.magickamy.simplayer.domain.mediaservice.handler.MediaPlayerHandler
+import com.magickamy.simplayer.domain.repository.LyricsCanvasRepository
+import com.magickamy.simplayer.domain.repository.LyricsRomanizerRepository
+import com.magickamy.simplayer.domain.utils.Resource
+import com.magickamy.simplayer.domain.utils.toLyrics
+import com.magickamy.simplayer.domain.utils.toLyricsEntity
 import com.magickamy.simplayer.server.http.HttpFailure
 import com.magickamy.simplayer.server.http.LyricsSettingsDto
 import com.magickamy.simplayer.server.http.ServerEvent

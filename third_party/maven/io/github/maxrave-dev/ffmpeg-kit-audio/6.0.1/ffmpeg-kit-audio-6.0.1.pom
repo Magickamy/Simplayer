@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd" xmlns="http://maven.apache.org/POM/4.0.0"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <!-- This module was also published with a richer model, Gradle metadata,  -->
+  <!-- which should be used instead. Do not delete the following line which  -->
+  <!-- is to indicate to Gradle or any Gradle module metadata file consumer  -->
+  <!-- that they should prefer consuming it instead. -->
+  <!-- do_not_remove: published-with-gradle-metadata -->
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>io.github.maxrave-dev</groupId>
+  <artifactId>ffmpeg-kit-audio</artifactId>
+  <version>6.0.1</version>
+  <packaging>aar</packaging>
+  <name>FFMPEG Android 16KB</name>
+  <description>FFmpeg Kit Audio for Android.</description>
+  <url>https://github.com/maxrave-dev/ffmpeg-kit-16KB</url>
+  <inceptionYear>2025</inceptionYear>
+  <licenses>
+    <license>
+      <name>GNU LESSER GENERAL PUBLIC LICENSE Version 3</name>
+      <url>https://www.gnu.org/licenses/lgpl-3.0.txt</url>
+      <distribution>repo</distribution>
+    </license>
+  </licenses>
+  <developers>
+    <developer>
+      <id>maxrave-dev</id>
+      <name>Minh Nguyen</name>
+      <url>https://www.simpmusic.org/about</url>
+    </developer>
+  </developers>
+  <scm>
+    <connection>scm:git@github.com:maxrave-dev/ffmpeg-kit-16KB.git</connection>
+    <developerConnection>scm:git@github.com:maxrave-dev/ffmpeg-kit-16KB.git</developerConnection>
+    <url>https://github.com/maxrave-dev/ffmpeg-kit-16KB</url>
+  </scm>
+  <dependencies>
+    <dependency>
+      <groupId>com.arthenica</groupId>
+      <artifactId>smart-exception-java</artifactId>
+      <version>0.2.1</version>
+      <scope>compile</scope>
+    </dependency>
+  </dependencies>
+</project>

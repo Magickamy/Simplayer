@@ -19,7 +19,7 @@
 
 package com.magickamy.simplayer.ui.screen.other
 
-import com.maxrave.ktorext.getEngine
+import com.magickamy.simplayer.ktorext.getEngine
 import androidx.compose.animation.AnimatedContent
 import androidx.compose.animation.Crossfade
 import androidx.compose.animation.animateColorAsState
@@ -72,10 +72,10 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.navigation.NavController
 import com.kmpalette.loader.rememberNetworkLoader
 import com.kmpalette.rememberDominantColorState
-import com.maxrave.domain.data.model.browse.album.Track
-import com.maxrave.domain.data.model.home.Content
-import com.maxrave.domain.utils.toSongEntity
-import com.maxrave.domain.utils.toTrack
+import com.magickamy.simplayer.domain.data.model.browse.album.Track
+import com.magickamy.simplayer.domain.data.model.home.Content
+import com.magickamy.simplayer.domain.utils.toSongEntity
+import com.magickamy.simplayer.domain.utils.toTrack
 import com.magickamy.simplayer.Platform
 import com.magickamy.simplayer.expect.ui.DesktopMiniPlayerClearance
 import com.magickamy.simplayer.expect.ui.VerticalScrollBar

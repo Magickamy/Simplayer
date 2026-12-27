@@ -20,15 +20,15 @@
 package com.magickamy.simplayer.viewModel
 
 import androidx.lifecycle.viewModelScope
-import com.maxrave.common.LOCAL_PLAYLIST_ID
-import com.maxrave.domain.data.model.library.LibraryOverview
-import com.maxrave.domain.manager.DataStoreManager
-import com.maxrave.domain.repository.AlbumRepository
-import com.maxrave.domain.repository.ArtistRepository
-import com.maxrave.domain.repository.CommonRepository
-import com.maxrave.domain.repository.LocalPlaylistRepository
-import com.maxrave.domain.repository.PlaylistRepository
-import com.maxrave.domain.repository.PodcastRepository
+import com.magickamy.simplayer.common.LOCAL_PLAYLIST_ID
+import com.magickamy.simplayer.domain.data.model.library.LibraryOverview
+import com.magickamy.simplayer.domain.manager.DataStoreManager
+import com.magickamy.simplayer.domain.repository.AlbumRepository
+import com.magickamy.simplayer.domain.repository.ArtistRepository
+import com.magickamy.simplayer.domain.repository.CommonRepository
+import com.magickamy.simplayer.domain.repository.LocalPlaylistRepository
+import com.magickamy.simplayer.domain.repository.PlaylistRepository
+import com.magickamy.simplayer.domain.repository.PodcastRepository
 import com.magickamy.simplayer.ui.navigation.destination.list.AlbumDestination
 import com.magickamy.simplayer.ui.navigation.destination.list.ArtistDestination
 import com.magickamy.simplayer.ui.navigation.destination.list.LocalPlaylistDestination

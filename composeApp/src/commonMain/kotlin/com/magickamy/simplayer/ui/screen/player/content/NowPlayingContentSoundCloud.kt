@@ -103,9 +103,9 @@ import coil3.request.CachePolicy
 import coil3.request.ImageRequest
 import coil3.request.crossfade
 import com.kyant.backdrop.highlight.Highlight
-import com.maxrave.common.Config.MAIN_PLAYER
-import com.maxrave.domain.data.model.comments.YouTubeComment
-import com.maxrave.domain.mediaservice.handler.RepeatState
+import com.magickamy.simplayer.common.Config.MAIN_PLAYER
+import com.magickamy.simplayer.domain.data.model.comments.YouTubeComment
+import com.magickamy.simplayer.domain.mediaservice.handler.RepeatState
 import com.magickamy.simplayer.Platform
 import com.magickamy.simplayer.expect.ui.MediaPlayerView
 import com.magickamy.simplayer.expect.ui.MediaPlayerViewWithSubtitle

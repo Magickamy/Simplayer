@@ -86,9 +86,9 @@ import coil3.request.ImageRequest
 import coil3.request.crossfade
 import coil3.toBitmap
 import com.kmpalette.rememberPaletteState
-import com.maxrave.domain.data.model.browse.album.Track
-import com.maxrave.domain.utils.toSongEntity
-import com.maxrave.domain.utils.toTrack
+import com.magickamy.simplayer.domain.data.model.browse.album.Track
+import com.magickamy.simplayer.domain.utils.toSongEntity
+import com.magickamy.simplayer.domain.utils.toTrack
 import com.magickamy.simplayer.extension.angledGradientBackground
 import com.magickamy.simplayer.extension.artworkScrimBrush
 import com.magickamy.simplayer.extension.getColorFromPalette

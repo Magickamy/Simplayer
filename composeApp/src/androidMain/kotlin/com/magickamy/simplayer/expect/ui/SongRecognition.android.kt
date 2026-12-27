@@ -83,7 +83,7 @@ import androidx.core.content.ContextCompat
 import androidx.lifecycle.compose.LifecycleResumeEffect
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import coil3.compose.AsyncImage
-import com.maxrave.domain.utils.Telemetry
+import com.magickamy.simplayer.domain.utils.Telemetry
 import com.magickamy.simplayer.extension.findActivity
 import com.magickamy.simplayer.recognition.Recognition
 import com.magickamy.simplayer.recognition.SongRecognizer

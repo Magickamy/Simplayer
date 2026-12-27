@@ -20,9 +20,9 @@
 package com.magickamy.simplayer.viewModel
 
 import androidx.lifecycle.viewModelScope
-import com.maxrave.domain.data.model.home.BrowsePage
-import com.maxrave.domain.repository.HomeRepository
-import com.maxrave.domain.utils.Resource
+import com.magickamy.simplayer.domain.data.model.home.BrowsePage
+import com.magickamy.simplayer.domain.repository.HomeRepository
+import com.magickamy.simplayer.domain.utils.Resource
 import com.magickamy.simplayer.viewModel.base.BaseViewModel
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow

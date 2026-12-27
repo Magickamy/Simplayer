@@ -19,20 +19,20 @@
 
 package com.magickamy.simplayer.server.route.page
 
-import com.maxrave.common.Config
-import com.maxrave.domain.data.entities.ArtistEntity
-import com.maxrave.domain.data.entities.DownloadState
-import com.maxrave.domain.data.entities.SongEntity
-import com.maxrave.domain.data.model.browse.album.Track
-import com.maxrave.domain.extension.now
-import com.maxrave.domain.manager.DataStoreManager
-import com.maxrave.domain.mediaservice.handler.DownloadHandler
-import com.maxrave.domain.repository.AlbumRepository
-import com.maxrave.domain.repository.AnalyticsRepository
-import com.maxrave.domain.repository.ArtistRepository
-import com.maxrave.domain.repository.SongRepository
-import com.maxrave.domain.utils.Resource
-import com.maxrave.domain.utils.toTrack
+import com.magickamy.simplayer.common.Config
+import com.magickamy.simplayer.domain.data.entities.ArtistEntity
+import com.magickamy.simplayer.domain.data.entities.DownloadState
+import com.magickamy.simplayer.domain.data.entities.SongEntity
+import com.magickamy.simplayer.domain.data.model.browse.album.Track
+import com.magickamy.simplayer.domain.extension.now
+import com.magickamy.simplayer.domain.manager.DataStoreManager
+import com.magickamy.simplayer.domain.mediaservice.handler.DownloadHandler
+import com.magickamy.simplayer.domain.repository.AlbumRepository
+import com.magickamy.simplayer.domain.repository.AnalyticsRepository
+import com.magickamy.simplayer.domain.repository.ArtistRepository
+import com.magickamy.simplayer.domain.repository.SongRepository
+import com.magickamy.simplayer.domain.utils.Resource
+import com.magickamy.simplayer.domain.utils.toTrack
 import com.magickamy.simplayer.server.http.HttpFailure
 import com.magickamy.simplayer.server.http.SongIdsDto
 import com.magickamy.simplayer.server.http.decodeBody

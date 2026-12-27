@@ -21,7 +21,7 @@ package com.magickamy.simplayer.expect.ui
 
 import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.graphics.toComposeImageBitmap
-import com.maxrave.logger.Logger
+import com.magickamy.simplayer.logger.Logger
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import org.jetbrains.skia.Image

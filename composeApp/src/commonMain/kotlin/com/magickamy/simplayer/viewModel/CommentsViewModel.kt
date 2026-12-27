@@ -20,12 +20,12 @@
 package com.magickamy.simplayer.viewModel
 
 import androidx.lifecycle.viewModelScope
-import com.maxrave.domain.data.model.comments.CommentLikeState
-import com.maxrave.domain.data.model.comments.YouTubeComment
-import com.maxrave.domain.data.model.comments.YouTubeCommentsHeader
-import com.maxrave.domain.manager.DataStoreManager
-import com.maxrave.domain.repository.SongRepository
-import com.maxrave.domain.utils.Resource
+import com.magickamy.simplayer.domain.data.model.comments.CommentLikeState
+import com.magickamy.simplayer.domain.data.model.comments.YouTubeComment
+import com.magickamy.simplayer.domain.data.model.comments.YouTubeCommentsHeader
+import com.magickamy.simplayer.domain.manager.DataStoreManager
+import com.magickamy.simplayer.domain.repository.SongRepository
+import com.magickamy.simplayer.domain.utils.Resource
 import com.magickamy.simplayer.viewModel.base.BaseViewModel
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.flow.MutableStateFlow

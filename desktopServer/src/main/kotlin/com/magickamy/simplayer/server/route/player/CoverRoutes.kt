@@ -19,7 +19,7 @@
 
 package com.magickamy.simplayer.server.route.player
 
-import com.maxrave.ktorext.getEngine
+import com.magickamy.simplayer.ktorext.getEngine
 import com.magickamy.simplayer.server.http.HttpFailure
 import io.ktor.client.HttpClient
 import io.ktor.client.request.get

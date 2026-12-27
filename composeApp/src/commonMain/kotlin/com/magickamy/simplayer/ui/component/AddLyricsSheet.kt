@@ -65,7 +65,7 @@ import androidx.compose.ui.text.style.TextDecoration
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.unit.dp
-import com.maxrave.domain.data.model.metadata.Lyrics
+import com.magickamy.simplayer.domain.data.model.metadata.Lyrics
 import com.magickamy.simplayer.ui.icon.Check
 import com.magickamy.simplayer.ui.icon.Close
 import com.magickamy.simplayer.ui.icon.Error

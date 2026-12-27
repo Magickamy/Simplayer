@@ -19,7 +19,7 @@
 
 package com.magickamy.simplayer.utils
 
-import com.maxrave.common.SponsorBlockType
+import com.magickamy.simplayer.common.SponsorBlockType
 import com.magickamy.simplayer.extension.displayRes
 import org.jetbrains.compose.resources.getString
 import simplayer.composeapp.generated.resources.Res

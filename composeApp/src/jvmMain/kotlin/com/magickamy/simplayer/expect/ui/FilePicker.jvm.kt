@@ -23,7 +23,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberUpdatedState
-import com.maxrave.data.io.getHomeFolderPath
+import com.magickamy.simplayer.data.io.getHomeFolderPath
 import java.awt.FileDialog
 import java.awt.Frame
 import java.awt.KeyboardFocusManager

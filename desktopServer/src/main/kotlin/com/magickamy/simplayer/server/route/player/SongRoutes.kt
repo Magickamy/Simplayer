@@ -19,16 +19,16 @@
 
 package com.magickamy.simplayer.server.route.player
 
-import com.maxrave.domain.data.entities.SongEntity
-import com.maxrave.domain.data.model.browse.album.Track
-import com.maxrave.domain.manager.DataStoreManager
-import com.maxrave.domain.manager.DataStoreManager.Values.TRUE
-import com.maxrave.domain.mediaservice.handler.MediaPlayerHandler
-import com.maxrave.domain.mediaservice.handler.addToQueueBlock
-import com.maxrave.domain.repository.AlbumRepository
-import com.maxrave.domain.repository.PlaybackPositionRepository
-import com.maxrave.domain.repository.SongRepository
-import com.maxrave.domain.utils.isLive
+import com.magickamy.simplayer.domain.data.entities.SongEntity
+import com.magickamy.simplayer.domain.data.model.browse.album.Track
+import com.magickamy.simplayer.domain.manager.DataStoreManager
+import com.magickamy.simplayer.domain.manager.DataStoreManager.Values.TRUE
+import com.magickamy.simplayer.domain.mediaservice.handler.MediaPlayerHandler
+import com.magickamy.simplayer.domain.mediaservice.handler.addToQueueBlock
+import com.magickamy.simplayer.domain.repository.AlbumRepository
+import com.magickamy.simplayer.domain.repository.PlaybackPositionRepository
+import com.magickamy.simplayer.domain.repository.SongRepository
+import com.magickamy.simplayer.domain.utils.isLive
 import com.magickamy.simplayer.server.http.AddToQueueDto
 import com.magickamy.simplayer.server.http.HttpFailure
 import com.magickamy.simplayer.server.http.PositionsDto

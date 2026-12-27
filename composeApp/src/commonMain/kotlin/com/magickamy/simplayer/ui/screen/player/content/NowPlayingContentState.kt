@@ -28,11 +28,11 @@ import androidx.compose.runtime.State
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.graphics.vector.ImageVector
-import com.maxrave.domain.data.entities.NewFormatEntity
-import com.maxrave.domain.data.model.browse.album.Track
-import com.maxrave.domain.data.model.streams.TimeLine
-import com.maxrave.domain.data.player.GenericCastState
-import com.maxrave.domain.mediaservice.handler.ControlState
+import com.magickamy.simplayer.domain.data.entities.NewFormatEntity
+import com.magickamy.simplayer.domain.data.model.browse.album.Track
+import com.magickamy.simplayer.domain.data.model.streams.TimeLine
+import com.magickamy.simplayer.domain.data.player.GenericCastState
+import com.magickamy.simplayer.domain.mediaservice.handler.ControlState
 import com.magickamy.simplayer.extension.GradientOffset
 import com.magickamy.simplayer.viewModel.LyricsProvider
 import com.magickamy.simplayer.viewModel.NowPlayingScreenData

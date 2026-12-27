@@ -19,7 +19,7 @@
 
 package com.magickamy.simplayer.expect
 
-import com.maxrave.logger.Logger
+import com.magickamy.simplayer.logger.Logger
 import com.sun.jna.Native
 import com.sun.jna.platform.win32.User32
 import com.sun.jna.platform.win32.WinDef.HWND

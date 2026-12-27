@@ -20,10 +20,10 @@
 package com.magickamy.simplayer.viewModel
 
 import androidx.lifecycle.viewModelScope
-import com.maxrave.domain.data.model.comments.YouTubeComment
-import com.maxrave.domain.repository.SongRepository
-import com.maxrave.domain.utils.Resource
-import com.maxrave.logger.Logger
+import com.magickamy.simplayer.domain.data.model.comments.YouTubeComment
+import com.magickamy.simplayer.domain.repository.SongRepository
+import com.magickamy.simplayer.domain.utils.Resource
+import com.magickamy.simplayer.logger.Logger
 import com.magickamy.simplayer.viewModel.base.BaseViewModel
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Dispatchers

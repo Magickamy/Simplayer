@@ -20,7 +20,7 @@
 package com.magickamy.simplayer.utils
 
 import com.eygraber.uri.Uri
-import com.maxrave.domain.data.model.listentogether.RoomConnection
+import com.magickamy.simplayer.domain.data.model.listentogether.RoomConnection
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.dropWhile
 import kotlinx.coroutines.flow.first

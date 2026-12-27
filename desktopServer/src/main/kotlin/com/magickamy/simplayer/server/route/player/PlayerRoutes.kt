@@ -19,14 +19,14 @@
 
 package com.magickamy.simplayer.server.route.player
 
-import com.maxrave.domain.data.entities.NewFormatEntity
-import com.maxrave.domain.data.entities.SongInfoEntity
-import com.maxrave.domain.data.model.comments.YouTubeComment
-import com.maxrave.domain.data.model.comments.YouTubeCommentsPage
-import com.maxrave.domain.data.model.genre.SongGenre
-import com.maxrave.domain.repository.SongRepository
-import com.maxrave.domain.repository.StreamRepository
-import com.maxrave.domain.utils.Resource
+import com.magickamy.simplayer.domain.data.entities.NewFormatEntity
+import com.magickamy.simplayer.domain.data.entities.SongInfoEntity
+import com.magickamy.simplayer.domain.data.model.comments.YouTubeComment
+import com.magickamy.simplayer.domain.data.model.comments.YouTubeCommentsPage
+import com.magickamy.simplayer.domain.data.model.genre.SongGenre
+import com.magickamy.simplayer.domain.repository.SongRepository
+import com.magickamy.simplayer.domain.repository.StreamRepository
+import com.magickamy.simplayer.domain.utils.Resource
 import com.magickamy.simplayer.server.bridge.PlayerBridge
 import com.magickamy.simplayer.server.bridge.QueueMoveDto
 import com.magickamy.simplayer.server.bridge.QueueRowDto

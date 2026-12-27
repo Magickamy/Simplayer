@@ -1,0 +1,83 @@
+{
+  "formatVersion" : "1.1",
+  "component" : {
+    "group" : "com.github.maxrave-dev",
+    "module" : "PipePipeExtractor",
+    "version" : "78e6f0d162",
+    "attributes" : {
+      "org.gradle.status" : "release"
+    }
+  },
+  "createdBy" : {
+    "gradle" : {
+      "version" : "9.5.1"
+    }
+  },
+  "variants" : [ {
+    "name" : "apiElements",
+    "attributes" : {
+      "org.gradle.category" : "library",
+      "org.gradle.dependency.bundling" : "external",
+      "org.gradle.jvm.version" : "17",
+      "org.gradle.libraryelements" : "jar",
+      "org.gradle.usage" : "java-api"
+    },
+    "files" : [ {
+      "name" : "timeago-parser-78e6f0d162.jar",
+      "url" : "timeago-parser-78e6f0d162.jar",
+      "size" : 78565,
+      "sha512" : "2f05c04616162675524b4159872fdff1a25311810fe7ec1e7732fe48ac31c1ed853f49e5bf5b287db5b20c741faabc2e503a297e84a5607a4b5375699cedc900",
+      "sha256" : "ad0229b6969e4543c573416ae54fef21ebd30429f3cebd1fa023e6ded46f5456",
+      "sha1" : "264f0334ef9fed96fda045182b7a01c477921964",
+      "md5" : "c8cb70ac36fda8b730341b6328b4912f"
+    } ]
+  }, {
+    "name" : "runtimeElements",
+    "attributes" : {
+      "org.gradle.category" : "library",
+      "org.gradle.dependency.bundling" : "external",
+      "org.gradle.jvm.version" : "17",
+      "org.gradle.libraryelements" : "jar",
+      "org.gradle.usage" : "java-runtime"
+    },
+    "dependencies" : [ {
+      "group" : "com.github.TeamNewPipe",
+      "module" : "nanojson",
+      "version" : {
+        "requires" : "1d9e1aea9049fc9f85e68b43ba39fe7be1c1f751"
+      }
+    }, {
+      "group" : "com.github.spotbugs",
+      "module" : "spotbugs-annotations",
+      "version" : {
+        "requires" : "4.10.2"
+      }
+    } ],
+    "files" : [ {
+      "name" : "timeago-parser-78e6f0d162.jar",
+      "url" : "timeago-parser-78e6f0d162.jar",
+      "size" : 78565,
+      "sha512" : "2f05c04616162675524b4159872fdff1a25311810fe7ec1e7732fe48ac31c1ed853f49e5bf5b287db5b20c741faabc2e503a297e84a5607a4b5375699cedc900",
+      "sha256" : "ad0229b6969e4543c573416ae54fef21ebd30429f3cebd1fa023e6ded46f5456",
+      "sha1" : "264f0334ef9fed96fda045182b7a01c477921964",
+      "md5" : "c8cb70ac36fda8b730341b6328b4912f"
+    } ]
+  }, {
+    "name" : "sourcesElements",
+    "attributes" : {
+      "org.gradle.category" : "documentation",
+      "org.gradle.dependency.bundling" : "external",
+      "org.gradle.docstype" : "sources",
+      "org.gradle.usage" : "java-runtime"
+    },
+    "files" : [ {
+      "name" : "timeago-parser-78e6f0d162.jar",
+      "url" : "timeago-parser-78e6f0d162.jar",
+      "size" : 57455,
+      "sha512" : "39ed48976137d4ee383df8e84e87681dfd388d6f14f520f8e36ba92b3b7359e3288c6c0100c543480fbce4883a075e36631c0d4794a299e141935924b7d53743",
+      "sha256" : "87d9e81c5d75266763413973e5d549bb266d969a61970ff1124d25951f7d3cee",
+      "sha1" : "5ae106fdb56055c59294b58987796ed73339c065",
+      "md5" : "d281fa8feb046ae6bb18d8e97c063285"
+    } ]
+  } ]
+}

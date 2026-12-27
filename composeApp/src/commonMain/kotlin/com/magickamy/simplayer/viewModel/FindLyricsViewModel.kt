@@ -20,11 +20,11 @@
 package com.magickamy.simplayer.viewModel
 
 import androidx.lifecycle.viewModelScope
-import com.maxrave.domain.data.model.lyrics.LyricsCandidate
-import com.maxrave.domain.data.model.lyrics.LyricsSource
-import com.maxrave.domain.data.model.lyrics.LyricsSourceAnswer
-import com.maxrave.domain.manager.DataStoreManager
-import com.maxrave.domain.repository.LyricsCanvasRepository
+import com.magickamy.simplayer.domain.data.model.lyrics.LyricsCandidate
+import com.magickamy.simplayer.domain.data.model.lyrics.LyricsSource
+import com.magickamy.simplayer.domain.data.model.lyrics.LyricsSourceAnswer
+import com.magickamy.simplayer.domain.manager.DataStoreManager
+import com.magickamy.simplayer.domain.repository.LyricsCanvasRepository
 import com.magickamy.simplayer.viewModel.base.BaseViewModel
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.flow.MutableStateFlow

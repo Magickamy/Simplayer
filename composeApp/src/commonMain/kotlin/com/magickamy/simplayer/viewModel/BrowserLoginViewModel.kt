@@ -20,14 +20,14 @@
 package com.magickamy.simplayer.viewModel
 
 import androidx.lifecycle.viewModelScope
-import com.maxrave.domain.repository.BrowserCookies
-import com.maxrave.domain.repository.BrowserLoginException
-import com.maxrave.domain.repository.BrowserLoginFailure
-import com.maxrave.domain.repository.BrowserLoginRepository
-import com.maxrave.domain.repository.BrowserLoginTarget
-import com.maxrave.domain.repository.BrowserProfile
-import com.maxrave.domain.repository.BrowserProfileStatus
-import com.maxrave.logger.LogLevel
+import com.magickamy.simplayer.domain.repository.BrowserCookies
+import com.magickamy.simplayer.domain.repository.BrowserLoginException
+import com.magickamy.simplayer.domain.repository.BrowserLoginFailure
+import com.magickamy.simplayer.domain.repository.BrowserLoginRepository
+import com.magickamy.simplayer.domain.repository.BrowserLoginTarget
+import com.magickamy.simplayer.domain.repository.BrowserProfile
+import com.magickamy.simplayer.domain.repository.BrowserProfileStatus
+import com.magickamy.simplayer.logger.LogLevel
 import com.magickamy.simplayer.viewModel.base.BaseViewModel
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Job

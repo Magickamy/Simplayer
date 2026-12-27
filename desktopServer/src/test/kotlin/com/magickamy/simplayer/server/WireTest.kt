@@ -19,8 +19,8 @@
 
 package com.magickamy.simplayer.server
 
-import com.maxrave.domain.data.model.metadata.Lyrics
-import com.maxrave.domain.data.model.mood.Mood
+import com.magickamy.simplayer.domain.data.model.metadata.Lyrics
+import com.magickamy.simplayer.domain.data.model.mood.Mood
 import com.magickamy.simplayer.server.http.ServerEvent
 import java.io.File
 import java.lang.reflect.Modifier

@@ -69,7 +69,7 @@ import coil3.request.error
 import coil3.request.placeholder
 import coil3.toBitmap
 import com.kmpalette.rememberPaletteState
-import com.maxrave.common.Config
+import com.magickamy.simplayer.common.Config
 import com.magickamy.simplayer.MainActivity
 import com.magickamy.simplayer.R
 import com.magickamy.simplayer.extension.getColorFromPalette

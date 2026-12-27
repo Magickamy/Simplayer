@@ -19,11 +19,11 @@
 
 package org.simplayer.lancast
 
-import com.maxrave.domain.mediaservice.player.RemoteKind
-import com.maxrave.domain.mediaservice.player.RemoteMedia
-import com.maxrave.domain.mediaservice.player.RemoteRenderer
-import com.maxrave.domain.mediaservice.player.RemoteStatus
-import com.maxrave.logger.Logger
+import com.magickamy.simplayer.domain.mediaservice.player.RemoteKind
+import com.magickamy.simplayer.domain.mediaservice.player.RemoteMedia
+import com.magickamy.simplayer.domain.mediaservice.player.RemoteRenderer
+import com.magickamy.simplayer.domain.mediaservice.player.RemoteStatus
+import com.magickamy.simplayer.logger.Logger
 import io.ktor.http.Url
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineScope

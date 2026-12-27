@@ -98,7 +98,7 @@ import coil3.compose.LocalPlatformContext
 import coil3.request.CachePolicy
 import coil3.request.ImageRequest
 import com.kyant.backdrop.highlight.Highlight
-import com.maxrave.domain.data.model.library.LibraryCollectionPreview
+import com.magickamy.simplayer.domain.data.model.library.LibraryCollectionPreview
 import com.magickamy.simplayer.expect.ui.DesktopMiniPlayerClearance
 import com.magickamy.simplayer.expect.ui.PlatformBackdrop
 import com.magickamy.simplayer.expect.ui.VerticalScrollBar

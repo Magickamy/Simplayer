@@ -32,11 +32,11 @@ import androidx.compose.ui.graphics.toArgb
 import androidx.core.location.LocationManagerCompat
 import com.materialkolor.PaletteStyle
 import com.materialkolor.dynamicColorScheme
-import com.maxrave.domain.manager.CarPrefs
-import com.maxrave.domain.manager.DataStoreManager
-import com.maxrave.domain.repository.CarLightDevice
-import com.maxrave.domain.repository.CarLightStatus
-import com.maxrave.domain.repository.CarLightsRepository
+import com.magickamy.simplayer.domain.manager.CarPrefs
+import com.magickamy.simplayer.domain.manager.DataStoreManager
+import com.magickamy.simplayer.domain.repository.CarLightDevice
+import com.magickamy.simplayer.domain.repository.CarLightStatus
+import com.magickamy.simplayer.domain.repository.CarLightsRepository
 import com.magickamy.simplayer.ui.theme.parseThemeColorHex
 import com.magickamy.simplayer.ui.theme.seed
 import kotlinx.coroutines.CoroutineScope

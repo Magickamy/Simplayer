@@ -41,7 +41,7 @@ use crate::{
 use gpui_kit::*;
 
 const AUTHOR: &str = "https://github.com/maxrave-dev";
-const X: &str = "https://x.com/maxrave_dev";
+const X: &str = "https://github.com/Magickamy/Simplayer";
 pub const BLOG: &str = "https://www.simpmusic.org/blogs";
 pub const SPONSOR: &str = "https://github.com/sponsors/maxrave-dev";
 

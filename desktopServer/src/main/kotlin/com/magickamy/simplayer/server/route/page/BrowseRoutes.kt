@@ -19,13 +19,13 @@
 
 package com.magickamy.simplayer.server.route.page
 
-import com.maxrave.domain.data.model.browse.album.Track
-import com.maxrave.domain.data.model.mood.MoodItem
-import com.maxrave.domain.data.model.mood.moodmoments.Content
-import com.maxrave.domain.data.model.searchResult.songs.Artist
-import com.maxrave.domain.repository.AlbumRepository
-import com.maxrave.domain.repository.HomeRepository
-import com.maxrave.domain.repository.PlaylistRepository
+import com.magickamy.simplayer.domain.data.model.browse.album.Track
+import com.magickamy.simplayer.domain.data.model.mood.MoodItem
+import com.magickamy.simplayer.domain.data.model.mood.moodmoments.Content
+import com.magickamy.simplayer.domain.data.model.searchResult.songs.Artist
+import com.magickamy.simplayer.domain.repository.AlbumRepository
+import com.magickamy.simplayer.domain.repository.HomeRepository
+import com.magickamy.simplayer.domain.repository.PlaylistRepository
 import com.magickamy.simplayer.server.http.CardDto
 import com.magickamy.simplayer.server.http.HttpFailure
 import com.magickamy.simplayer.server.http.requireData

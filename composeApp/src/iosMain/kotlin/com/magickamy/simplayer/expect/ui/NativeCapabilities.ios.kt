@@ -23,7 +23,7 @@ import androidx.compose.runtime.*
 import androidx.compose.material3.ColorScheme
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
-import com.maxrave.data.player.IosCastHub
+import com.magickamy.simplayer.data.player.IosCastHub
 import com.magickamy.simplayer.expect.photoWritePermission
 import kotlinx.coroutines.launch
 

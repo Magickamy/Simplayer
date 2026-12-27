@@ -21,13 +21,13 @@ package com.magickamy.simplayer.viewModel
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import com.maxrave.data.listentogether.ListenTogetherPlaybackBridge
-import com.maxrave.domain.utils.Telemetry
-import com.maxrave.data.listentogether.ListenTogetherPrefs
-import com.maxrave.domain.data.model.listentogether.ListenTogetherRoom
-import com.maxrave.domain.data.model.listentogether.RoomConnection
-import com.maxrave.domain.repository.ListenTogetherRepository
-import com.maxrave.domain.manager.DataStoreManager
+import com.magickamy.simplayer.data.listentogether.ListenTogetherPlaybackBridge
+import com.magickamy.simplayer.domain.utils.Telemetry
+import com.magickamy.simplayer.data.listentogether.ListenTogetherPrefs
+import com.magickamy.simplayer.domain.data.model.listentogether.ListenTogetherRoom
+import com.magickamy.simplayer.domain.data.model.listentogether.RoomConnection
+import com.magickamy.simplayer.domain.repository.ListenTogetherRepository
+import com.magickamy.simplayer.domain.manager.DataStoreManager
 import com.magickamy.simplayer.utils.ROOM_CODE_LENGTH
 import com.magickamy.simplayer.utils.RoomFormProblem
 import com.magickamy.simplayer.utils.awaitConnected

@@ -19,9 +19,9 @@
 
 package com.simplayer.media_jvm.mpv
 
-import com.maxrave.domain.data.player.EightDDirection
-import com.maxrave.domain.data.player.EightDEffect
-import com.maxrave.domain.data.player.EightDHead
+import com.magickamy.simplayer.domain.data.player.EightDDirection
+import com.magickamy.simplayer.domain.data.player.EightDEffect
+import com.magickamy.simplayer.domain.data.player.EightDHead
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
 import org.junit.Test

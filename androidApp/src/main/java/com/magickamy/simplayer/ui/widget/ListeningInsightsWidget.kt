@@ -69,10 +69,10 @@ import androidx.glance.text.TextAlign
 import androidx.glance.text.TextStyle
 import androidx.glance.unit.ColorProvider
 import com.kmpalette.rememberPaletteState
-import com.maxrave.common.Config
-import com.maxrave.domain.repository.AnalyticsRepository
-import com.maxrave.domain.repository.ArtistRepository
-import com.maxrave.domain.repository.SongRepository
+import com.magickamy.simplayer.common.Config
+import com.magickamy.simplayer.domain.repository.AnalyticsRepository
+import com.magickamy.simplayer.domain.repository.ArtistRepository
+import com.magickamy.simplayer.domain.repository.SongRepository
 import com.magickamy.simplayer.MainActivity
 import com.magickamy.simplayer.R
 import com.magickamy.simplayer.extension.getColorFromPalette

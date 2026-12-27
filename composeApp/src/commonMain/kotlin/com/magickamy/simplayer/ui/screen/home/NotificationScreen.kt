@@ -78,7 +78,7 @@ import coil3.compose.LocalPlatformContext
 import coil3.request.CachePolicy
 import coil3.request.ImageRequest
 import coil3.request.crossfade
-import com.maxrave.domain.data.entities.NotificationEntity
+import com.magickamy.simplayer.domain.data.entities.NotificationEntity
 import com.magickamy.simplayer.expect.ui.DesktopMiniPlayerClearance
 import com.magickamy.simplayer.expect.ui.VerticalScrollBar
 import com.magickamy.simplayer.extension.barBlurStyle

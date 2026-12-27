@@ -58,12 +58,12 @@ import androidx.compose.ui.layout.layout
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.navigation.NavController
-import com.maxrave.domain.data.entities.CarPinSource
-import com.maxrave.domain.data.entities.CarPinnedPlaylistEntity
-import com.maxrave.domain.manager.CarPrefs
-import com.maxrave.domain.repository.CarLightDevice
-import com.maxrave.domain.repository.CarLightStatus
-import com.maxrave.domain.repository.CarRepository
+import com.magickamy.simplayer.domain.data.entities.CarPinSource
+import com.magickamy.simplayer.domain.data.entities.CarPinnedPlaylistEntity
+import com.magickamy.simplayer.domain.manager.CarPrefs
+import com.magickamy.simplayer.domain.repository.CarLightDevice
+import com.magickamy.simplayer.domain.repository.CarLightStatus
+import com.magickamy.simplayer.domain.repository.CarRepository
 import com.magickamy.simplayer.expect.ui.DesktopMiniPlayerClearance
 import com.magickamy.simplayer.expect.ui.VerticalScrollBar
 import com.magickamy.simplayer.expect.ui.rememberBluetoothPermission
@@ -309,7 +309,7 @@ private fun <T> PickerDialog(
 @Composable
 private fun CarLightsGroup(
     viewModel: AndroidAutoViewModel,
-    carLights: com.maxrave.domain.repository.CarLightsRepository,
+    carLights: com.magickamy.simplayer.domain.repository.CarLightsRepository,
 ) {
     val enabled by viewModel.lightsEnabled.collectAsStateWithLifecycle()
     val autoConnect by viewModel.lightsAutoConnect.collectAsStateWithLifecycle()
@@ -324,7 +324,7 @@ private fun CarLightsGroup(
     var zonePicker by rememberSaveable { mutableStateOf<String?>(null) }
     var permissionDenied by remember { mutableStateOf(false) }
     // Plain controllers (MELK-O…) light one zone, driven by the central role.
-    val singleZone = savedLight?.let { com.maxrave.domain.repository.isSingleZoneCarLight(it) } == true
+    val singleZone = savedLight?.let { com.magickamy.simplayer.domain.repository.isSingleZoneCarLight(it) } == true
 
     SettingGroup(title = stringResource(Res.string.car_lights)) {
         SettingItem(

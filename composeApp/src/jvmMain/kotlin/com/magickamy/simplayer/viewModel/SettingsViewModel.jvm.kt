@@ -20,12 +20,12 @@
 package com.magickamy.simplayer.viewModel
 
 import com.eygraber.uri.Uri
-import com.maxrave.common.DB_NAME
-import com.maxrave.common.SETTINGS_FILENAME
-import com.maxrave.data.io.getHomeFolderPath
-import com.maxrave.domain.repository.CacheRepository
-import com.maxrave.domain.repository.CommonRepository
-import com.maxrave.logger.Logger
+import com.magickamy.simplayer.common.DB_NAME
+import com.magickamy.simplayer.common.SETTINGS_FILENAME
+import com.magickamy.simplayer.data.io.getHomeFolderPath
+import com.magickamy.simplayer.domain.repository.CacheRepository
+import com.magickamy.simplayer.domain.repository.CommonRepository
+import com.magickamy.simplayer.logger.Logger
 import com.magickamy.simplayer.extension.zipOutputStream
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay

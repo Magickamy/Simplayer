@@ -21,12 +21,12 @@ package com.magickamy.simplayer.viewModel
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import com.maxrave.common.QUALITY
-import com.maxrave.common.VIDEO_QUALITY
-import com.maxrave.domain.manager.DataStoreManager
-import com.maxrave.domain.manager.DataStoreManager.Values.FALSE
-import com.maxrave.domain.manager.DataStoreManager.Values.TRUE
-import com.maxrave.domain.manager.NetworkPrefs
+import com.magickamy.simplayer.common.QUALITY
+import com.magickamy.simplayer.common.VIDEO_QUALITY
+import com.magickamy.simplayer.domain.manager.DataStoreManager
+import com.magickamy.simplayer.domain.manager.DataStoreManager.Values.FALSE
+import com.magickamy.simplayer.domain.manager.DataStoreManager.Values.TRUE
+import com.magickamy.simplayer.domain.manager.NetworkPrefs
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.launch

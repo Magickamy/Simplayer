@@ -19,13 +19,13 @@
 
 package com.magickamy.simplayer.server.route.player
 
-import com.maxrave.domain.data.model.canvas.CanvasResult
-import com.maxrave.domain.manager.DataStoreManager
-import com.maxrave.domain.manager.DataStoreManager.Values.TRUE
-import com.maxrave.domain.repository.ArtistRepository
-import com.maxrave.domain.repository.LyricsCanvasRepository
-import com.maxrave.domain.repository.SongRepository
-import com.maxrave.domain.utils.Resource
+import com.magickamy.simplayer.domain.data.model.canvas.CanvasResult
+import com.magickamy.simplayer.domain.manager.DataStoreManager
+import com.magickamy.simplayer.domain.manager.DataStoreManager.Values.TRUE
+import com.magickamy.simplayer.domain.repository.ArtistRepository
+import com.magickamy.simplayer.domain.repository.LyricsCanvasRepository
+import com.magickamy.simplayer.domain.repository.SongRepository
+import com.magickamy.simplayer.domain.utils.Resource
 import com.magickamy.simplayer.server.http.HttpFailure
 import com.magickamy.simplayer.server.http.decodeBody
 import com.magickamy.simplayer.server.http.listId

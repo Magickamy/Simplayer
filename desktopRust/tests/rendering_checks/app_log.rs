@@ -101,7 +101,7 @@ fn check(folder: &Path) -> Result<()> {
         text.push_str(&line(second, level, tag, &message));
     }
     append(&app, &text)?;
-    let trace = "java.io.IOException: refused\n\tat com.maxrave.kotlinytmusicscraper.extractor.a.rather.deep.pkg.StreamRepositoryImpl$getStream$2$1.invokeSuspend(StreamRepositoryImpl.kt:512)\n\tat kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:101)\n";
+    let trace = "java.io.IOException: refused\n\tat com.magickamy.simplayer.kotlinytmusicscraper.extractor.a.rather.deep.pkg.StreamRepositoryImpl$getStream$2$1.invokeSuspend(StreamRepositoryImpl.kt:512)\n\tat kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:101)\n";
     append(
         &errors,
         &(line(

@@ -69,9 +69,9 @@ impl RenderOnce for ReviewText {
             (
                 consider,
                 t!(buying_me_a_coffee),
-                "https://buymeacoffee.com/maxrave",
+                "https://github.com/Magickamy/Simplayer",
             ),
-            ("", t!(follow_me_on_x), "https://x.com/maxrave_dev"),
+            ("", t!(follow_me_on_x), "https://github.com/Magickamy/Simplayer"),
         ];
         div()
             .flex()

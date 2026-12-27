@@ -77,7 +77,7 @@ import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.repeatOnLifecycle
-import com.maxrave.domain.data.player.EqualizerSettings
+import com.magickamy.simplayer.domain.data.player.EqualizerSettings
 import com.magickamy.simplayer.Platform
 import com.magickamy.simplayer.extension.LeftToRight
 import com.magickamy.simplayer.getPlatform

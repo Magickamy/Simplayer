@@ -19,11 +19,11 @@
 
 package com.magickamy.simplayer.server.route.settings
 
-import com.maxrave.domain.manager.DataStoreManager
-import com.maxrave.domain.manager.DataStoreManager.Values.TEAL_PENDING_DELETE
-import com.maxrave.domain.manager.DataStoreManager.Values.TEAL_STATUS_CID
-import com.maxrave.domain.manager.TealSessionData
-import com.maxrave.domain.repository.DiscordRepository
+import com.magickamy.simplayer.domain.manager.DataStoreManager
+import com.magickamy.simplayer.domain.manager.DataStoreManager.Values.TEAL_PENDING_DELETE
+import com.magickamy.simplayer.domain.manager.DataStoreManager.Values.TEAL_STATUS_CID
+import com.magickamy.simplayer.domain.manager.TealSessionData
+import com.magickamy.simplayer.domain.repository.DiscordRepository
 import com.magickamy.simplayer.server.bridge.badSetting
 import com.magickamy.simplayer.server.http.SettingSwitchDto
 import com.magickamy.simplayer.server.http.SettingValueDto

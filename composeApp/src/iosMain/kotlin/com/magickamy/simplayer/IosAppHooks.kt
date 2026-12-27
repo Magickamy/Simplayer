@@ -19,12 +19,12 @@
 
 package com.magickamy.simplayer
 
-import com.maxrave.data.player.IosStreamRelay
-import com.maxrave.data.player.handleBackgroundDownloadEvents
-import com.maxrave.domain.data.player.AppOnScreen
-import com.maxrave.domain.utils.Telemetry
-import com.maxrave.domain.utils.TelemetrySink
-import com.maxrave.data.io.migrateIosStorage
+import com.magickamy.simplayer.data.player.IosStreamRelay
+import com.magickamy.simplayer.data.player.handleBackgroundDownloadEvents
+import com.magickamy.simplayer.domain.data.player.AppOnScreen
+import com.magickamy.simplayer.domain.utils.Telemetry
+import com.magickamy.simplayer.domain.utils.TelemetrySink
+import com.magickamy.simplayer.data.io.migrateIosStorage
 import com.magickamy.simplayer.background.IosBackgroundWork
 import org.koin.mp.KoinPlatform
 import platform.WebKit.WKNavigationDelegateProtocol

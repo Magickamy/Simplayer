@@ -19,7 +19,7 @@
 
 package com.magickamy.simplayer.utils
 
-import com.maxrave.domain.data.model.promo.Promo
+import com.magickamy.simplayer.domain.data.model.promo.Promo
 import kotlin.test.Test
 import kotlin.test.assertEquals
 import kotlin.test.assertFalse

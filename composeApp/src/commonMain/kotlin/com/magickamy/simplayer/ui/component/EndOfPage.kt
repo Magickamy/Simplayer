@@ -30,7 +30,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
-import com.maxrave.domain.extension.now
+import com.magickamy.simplayer.domain.extension.now
 import com.magickamy.simplayer.ui.theme.typo
 import com.magickamy.simplayer.utils.VersionManager
 import org.jetbrains.compose.resources.stringResource

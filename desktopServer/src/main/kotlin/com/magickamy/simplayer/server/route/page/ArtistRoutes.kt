@@ -19,21 +19,21 @@
 
 package com.magickamy.simplayer.server.route.page
 
-import com.maxrave.domain.data.entities.ArtistEntity
-import com.maxrave.domain.data.model.browse.album.Track
-import com.maxrave.domain.data.model.browse.artist.ArtistBrowse
-import com.maxrave.domain.data.model.browse.artist.isFresh
-import com.maxrave.domain.data.model.browse.artist.toEntity
-import com.maxrave.domain.data.model.searchResult.songs.Thumbnail
-import com.maxrave.domain.extension.now
-import com.maxrave.domain.manager.DataStoreManager
-import com.maxrave.domain.manager.DataStoreManager.Values.TRUE
-import com.maxrave.domain.repository.AnalyticsRepository
-import com.maxrave.domain.repository.ArtistRepository
-import com.maxrave.domain.repository.LyricsCanvasRepository
-import com.maxrave.domain.repository.SongRepository
-import com.maxrave.domain.utils.Resource
-import com.maxrave.domain.utils.toTrack
+import com.magickamy.simplayer.domain.data.entities.ArtistEntity
+import com.magickamy.simplayer.domain.data.model.browse.album.Track
+import com.magickamy.simplayer.domain.data.model.browse.artist.ArtistBrowse
+import com.magickamy.simplayer.domain.data.model.browse.artist.isFresh
+import com.magickamy.simplayer.domain.data.model.browse.artist.toEntity
+import com.magickamy.simplayer.domain.data.model.searchResult.songs.Thumbnail
+import com.magickamy.simplayer.domain.extension.now
+import com.magickamy.simplayer.domain.manager.DataStoreManager
+import com.magickamy.simplayer.domain.manager.DataStoreManager.Values.TRUE
+import com.magickamy.simplayer.domain.repository.AnalyticsRepository
+import com.magickamy.simplayer.domain.repository.ArtistRepository
+import com.magickamy.simplayer.domain.repository.LyricsCanvasRepository
+import com.magickamy.simplayer.domain.repository.SongRepository
+import com.magickamy.simplayer.domain.utils.Resource
+import com.magickamy.simplayer.domain.utils.toTrack
 import com.magickamy.simplayer.server.http.EndpointDto
 import com.magickamy.simplayer.server.http.HttpFailure
 import com.magickamy.simplayer.server.http.decodeBody

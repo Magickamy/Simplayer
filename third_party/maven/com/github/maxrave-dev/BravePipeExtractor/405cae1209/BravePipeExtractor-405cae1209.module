@@ -1,0 +1,159 @@
+{
+  "formatVersion" : "1.1",
+  "component" : {
+    "group" : "com.github.maxrave-dev",
+    "module" : "BravePipeExtractor",
+    "version" : "405cae1209",
+    "attributes" : {
+      "org.gradle.status" : "release"
+    }
+  },
+  "createdBy" : {
+    "gradle" : {
+      "version" : "9.9.3"
+    }
+  },
+  "variants" : [ {
+    "name" : "apiElements",
+    "attributes" : {
+      "org.gradle.category" : "library",
+      "org.gradle.dependency.bundling" : "external",
+      "org.gradle.jvm.environment" : "standard-jvm",
+      "org.gradle.jvm.version" : "17",
+      "org.gradle.libraryelements" : "jar",
+      "org.gradle.usage" : "java-api",
+      "org.jetbrains.kotlin.platform.type" : "jvm"
+    },
+    "dependencies" : [ {
+      "group" : "com.squareup.wire",
+      "module" : "wire-runtime",
+      "version" : {
+        "requires" : "5.5.0"
+      }
+    }, {
+      "group" : "org.jetbrains.kotlin",
+      "module" : "kotlin-stdlib",
+      "version" : {
+        "requires" : "2.5.0"
+      }
+    } ],
+    "files" : [ {
+      "name" : "BravePipeExtractor-405cae1209.jar",
+      "url" : "BravePipeExtractor-405cae1209.jar",
+      "size" : 1139638,
+      "sha512" : "62faeb1c91411baf4a4dfe629c005d21d7b1afad55c9658f0c2428c43bb75486a5e96428b32f8d5cc462444a116a1e0dcacbead4a9b3e5ee2d8a6c462a06eb87",
+      "sha256" : "aa389b80098c993352ffcfbdb2cad0e27b4329396504ec5d01659760dd438097",
+      "sha1" : "d4d4de7b50062d35f658530ac331dca4a364d571",
+      "md5" : "556f8dc9ed12b12aa7bb7867698dd078"
+    } ]
+  }, {
+    "name" : "runtimeElements",
+    "attributes" : {
+      "org.gradle.category" : "library",
+      "org.gradle.dependency.bundling" : "external",
+      "org.gradle.jvm.environment" : "standard-jvm",
+      "org.gradle.jvm.version" : "17",
+      "org.gradle.libraryelements" : "jar",
+      "org.gradle.usage" : "java-runtime",
+      "org.jetbrains.kotlin.platform.type" : "jvm"
+    },
+    "dependencies" : [ {
+      "group" : "com.github.TeamNewPipe",
+      "module" : "nanojson",
+      "version" : {
+        "requires" : "e9d656ddb49a412a5a0a5d5ef20ca7ef09549996"
+      }
+    }, {
+      "group" : "org.jsoup",
+      "module" : "jsoup",
+      "version" : {
+        "requires" : "1.24.1"
+      }
+    }, {
+      "group" : "com.google.code.findbugs",
+      "module" : "jsr305",
+      "version" : {
+        "requires" : "3.0.2"
+      }
+    }, {
+      "group" : "com.google.protobuf",
+      "module" : "protobuf-javalite",
+      "version" : {
+        "requires" : "4.36.2"
+      }
+    }, {
+      "group" : "org.mozilla",
+      "module" : "rhino",
+      "version" : {
+        "requires" : "1.8.1"
+      }
+    }, {
+      "group" : "org.mozilla",
+      "module" : "rhino-engine",
+      "version" : {
+        "requires" : "1.8.1"
+      }
+    }, {
+      "group" : "com.github.evermind-zz",
+      "module" : "hlsdownloader",
+      "version" : {
+        "requires" : "1.0.0"
+      }
+    }, {
+      "group" : "com.squareup.wire",
+      "module" : "wire-runtime",
+      "version" : {
+        "requires" : "5.5.0"
+      }
+    }, {
+      "group" : "org.jetbrains.kotlin",
+      "module" : "kotlin-stdlib",
+      "version" : {
+        "requires" : "2.5.0"
+      }
+    } ],
+    "files" : [ {
+      "name" : "BravePipeExtractor-405cae1209.jar",
+      "url" : "BravePipeExtractor-405cae1209.jar",
+      "size" : 1139638,
+      "sha512" : "62faeb1c91411baf4a4dfe629c005d21d7b1afad55c9658f0c2428c43bb75486a5e96428b32f8d5cc462444a116a1e0dcacbead4a9b3e5ee2d8a6c462a06eb87",
+      "sha256" : "aa389b80098c993352ffcfbdb2cad0e27b4329396504ec5d01659760dd438097",
+      "sha1" : "d4d4de7b50062d35f658530ac331dca4a364d571",
+      "md5" : "556f8dc9ed12b12aa7bb7867698dd078"
+    } ]
+  }, {
+    "name" : "sourcesElements",
+    "attributes" : {
+      "org.gradle.category" : "documentation",
+      "org.gradle.dependency.bundling" : "external",
+      "org.gradle.docstype" : "sources",
+      "org.gradle.usage" : "java-runtime"
+    },
+    "files" : [ {
+      "name" : "BravePipeExtractor-405cae1209.jar",
+      "url" : "BravePipeExtractor-405cae1209.jar",
+      "size" : 651240,
+      "sha512" : "46a98bb94750bd27b0dfbbf5544a348f68f1d0ed343a3410667fe9bc3b42d586ef2f8f463040516687af066fc181eddf1d414400e1741a984bbb4fee25482db8",
+      "sha256" : "a1c36d85810a424ba3449728e93b3bd4dfe7fbec48ddaff7979f5d5a12e8d186",
+      "sha1" : "f1129c1d8c3470883a3cc27173f96f42d2686bb3",
+      "md5" : "2da1281e08a8635be6a100869b5a1905"
+    } ]
+  }, {
+    "name" : "javadocElements",
+    "attributes" : {
+      "org.gradle.category" : "documentation",
+      "org.gradle.dependency.bundling" : "external",
+      "org.gradle.docstype" : "javadoc",
+      "org.gradle.usage" : "java-runtime"
+    },
+    "files" : [ {
+      "name" : "BravePipeExtractor-405cae1209.jar",
+      "url" : "BravePipeExtractor-405cae1209.jar",
+      "size" : 2079248,
+      "sha512" : "bb272e666d3c2e4c6dd33c0c5f850360cdfde79a1f13d1cb074af3fa6ecc88d9ae5ef68da135bd5f7a1d8ac637f6c6e66d701745b6b082938bdf27678f4cb2ca",
+      "sha256" : "b7b80e37cff7c19b2a8987df9f82a7ca02d3b8c319c2fffdeba84d5690dbddee",
+      "sha1" : "68c4f237af9d794a94b4d401f6b0695ede895fd9",
+      "md5" : "22b5c8c41ac9bccddb3f2ef42a3c6e3b"
+    } ]
+  } ]
+}

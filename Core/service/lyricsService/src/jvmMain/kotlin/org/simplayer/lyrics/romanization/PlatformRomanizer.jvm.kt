@@ -20,7 +20,7 @@
 package org.simplayer.lyrics.romanization
 
 import com.atilika.kuromoji.ipadic.Tokenizer
-import com.maxrave.logger.Logger
+import com.magickamy.simplayer.logger.Logger
 import net.sourceforge.pinyin4j.PinyinHelper
 import net.sourceforge.pinyin4j.format.HanyuPinyinCaseType
 import net.sourceforge.pinyin4j.format.HanyuPinyinOutputFormat

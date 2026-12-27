@@ -19,7 +19,7 @@
 
 package com.magickamy.simplayer.server.bridge
 
-import com.maxrave.common.AppIdentity
+import com.magickamy.simplayer.common.AppIdentity
 import com.magickamy.simplayer.server.http.ServerEvent
 import com.magickamy.simplayer.server.http.decodeBody
 import com.magickamy.simplayer.server.http.serverJson

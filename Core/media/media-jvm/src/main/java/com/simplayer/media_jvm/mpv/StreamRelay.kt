@@ -19,12 +19,12 @@
 
 package com.simplayer.media_jvm.mpv
 
-import com.maxrave.ktorext.network.AppNetwork
-import com.maxrave.ktorext.network.applyAppNetwork
-import com.maxrave.ktorext.network.isHlsPlaylist
-import com.maxrave.ktorext.network.isLocalHost
-import com.maxrave.ktorext.network.rewriteHlsPlaylist
-import com.maxrave.logger.Logger
+import com.magickamy.simplayer.ktorext.network.AppNetwork
+import com.magickamy.simplayer.ktorext.network.applyAppNetwork
+import com.magickamy.simplayer.ktorext.network.isHlsPlaylist
+import com.magickamy.simplayer.ktorext.network.isLocalHost
+import com.magickamy.simplayer.ktorext.network.rewriteHlsPlaylist
+import com.magickamy.simplayer.logger.Logger
 import io.ktor.http.ContentType
 import io.ktor.http.HttpHeaders
 import io.ktor.http.HttpStatusCode

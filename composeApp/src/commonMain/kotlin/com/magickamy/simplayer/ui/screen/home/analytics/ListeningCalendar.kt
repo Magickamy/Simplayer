@@ -61,8 +61,8 @@ import androidx.compose.ui.text.drawText
 import androidx.compose.ui.text.rememberTextMeasurer
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.maxrave.domain.data.model.analytics.ListeningMilestone
-import com.maxrave.domain.data.model.analytics.ListeningYear
+import com.magickamy.simplayer.domain.data.model.analytics.ListeningMilestone
+import com.magickamy.simplayer.domain.data.model.analytics.ListeningYear
 import com.magickamy.simplayer.ui.theme.seed
 import com.magickamy.simplayer.ui.theme.typo
 import kotlinx.datetime.DatePeriod

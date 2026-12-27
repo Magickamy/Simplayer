@@ -48,8 +48,8 @@ import coil3.compose.LocalPlatformContext
 import coil3.request.CachePolicy
 import coil3.request.ImageRequest
 import coil3.request.crossfade
-import com.maxrave.domain.data.model.playback.TrackPosition
-import com.maxrave.domain.data.model.podcast.PodcastBrowse
+import com.magickamy.simplayer.domain.data.model.playback.TrackPosition
+import com.magickamy.simplayer.domain.data.model.podcast.PodcastBrowse
 import com.magickamy.simplayer.extension.titleMarquee
 import com.magickamy.simplayer.ui.icon.MoreVert
 import com.magickamy.simplayer.ui.icon.SimpIcons

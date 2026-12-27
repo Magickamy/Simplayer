@@ -43,9 +43,9 @@ import androidx.compose.ui.layout.layout
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.navigation.NavController
-import com.maxrave.common.ITAG
-import com.maxrave.common.QUALITY
-import com.maxrave.common.VIDEO_QUALITY
+import com.magickamy.simplayer.common.ITAG
+import com.magickamy.simplayer.common.QUALITY
+import com.magickamy.simplayer.common.VIDEO_QUALITY
 import com.magickamy.simplayer.Platform
 import com.magickamy.simplayer.expect.ui.DesktopMiniPlayerClearance
 import com.magickamy.simplayer.expect.ui.VerticalScrollBar

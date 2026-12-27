@@ -19,7 +19,7 @@
 
 package com.magickamy.simplayer
 
-import com.maxrave.ktorext.getEngine
+import com.magickamy.simplayer.ktorext.getEngine
 import androidx.compose.ui.window.ComposeUIViewController
 import androidx.compose.runtime.*
 import androidx.compose.foundation.layout.Box
@@ -28,9 +28,9 @@ import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.ExperimentalComposeUiApi
 import androidx.compose.ui.Modifier
-import com.maxrave.domain.manager.DataStoreManager
-import com.maxrave.kotlinytmusicscraper.YouTube
-import com.maxrave.kotlinytmusicscraper.models.YouTubeLocale
+import com.magickamy.simplayer.domain.manager.DataStoreManager
+import com.magickamy.simplayer.kotlinytmusicscraper.YouTube
+import com.magickamy.simplayer.kotlinytmusicscraper.models.YouTubeLocale
 import kotlinx.coroutines.flow.first
 import org.koin.mp.KoinPlatform.getKoin
 import coil3.ImageLoader
@@ -42,8 +42,8 @@ import com.magickamy.simplayer.utils.NetworkFirstInterceptor
 import okio.Path.Companion.toPath
 import org.simplayer.discord.configDiscord
 import org.simplayer.lastfm.configLastfm
-import com.maxrave.common.SELECTED_LANGUAGE
-import com.maxrave.common.SUPPORTED_LANGUAGE
+import com.magickamy.simplayer.common.SELECTED_LANGUAGE
+import com.magickamy.simplayer.common.SUPPORTED_LANGUAGE
 import platform.Foundation.NSLocale
 import platform.Foundation.preferredLanguages
 import platform.Foundation.NSCachesDirectory
@@ -51,26 +51,26 @@ import platform.Foundation.NSSearchPathForDirectoriesInDomains
 import platform.Foundation.NSUserDomainMask
 import coil3.compose.setSingletonImageLoaderFactory
 import coil3.network.ktor3.KtorNetworkFetcherFactory
-import com.maxrave.common.AppIdentity
-import com.maxrave.data.di.loader.loadAllModules
-import com.maxrave.data.io.fileDir
-import com.maxrave.logger.Logger
+import com.magickamy.simplayer.common.AppIdentity
+import com.magickamy.simplayer.data.di.loader.loadAllModules
+import com.magickamy.simplayer.data.io.fileDir
+import com.magickamy.simplayer.logger.Logger
 import com.magickamy.simplayer.di.viewModelModule
 import com.magickamy.simplayer.utils.VersionManager
 import io.ktor.client.HttpClient
 import io.sentry.kotlin.multiplatform.Scope
 import io.sentry.kotlin.multiplatform.Sentry
-import com.maxrave.domain.data.player.PlayerError
-import com.maxrave.domain.utils.Telemetry
+import com.magickamy.simplayer.domain.data.player.PlayerError
+import com.magickamy.simplayer.domain.utils.Telemetry
 import org.koin.core.context.startKoin
 import org.koin.core.context.stopKoin
 import androidx.lifecycle.ViewModelStore
 import androidx.lifecycle.ViewModelStoreOwner
 import androidx.lifecycle.viewmodel.compose.LocalViewModelStoreOwner
-import com.maxrave.data.dataStore.closeIosDataStores
-import com.maxrave.domain.mediaservice.handler.MediaPlayerHandler
-import com.maxrave.domain.mediaservice.player.MediaPlayerInterface
-import com.maxrave.domain.mediaservice.handler.ToastType
+import com.magickamy.simplayer.data.dataStore.closeIosDataStores
+import com.magickamy.simplayer.domain.mediaservice.handler.MediaPlayerHandler
+import com.magickamy.simplayer.domain.mediaservice.player.MediaPlayerInterface
+import com.magickamy.simplayer.domain.mediaservice.handler.ToastType
 import com.magickamy.simplayer.utils.ComposeResUtils
 import kotlinx.coroutines.MainScope
 import kotlinx.coroutines.launch
@@ -89,7 +89,7 @@ private var initialized = false
 private fun initializeIosApp() {
     if (initialized) return
     // Already done by iosAppDidLaunch on a normal launch; it runs once per process, so this is free.
-    com.maxrave.data.io.migrateIosStorage()
+    com.magickamy.simplayer.data.io.migrateIosStorage()
     com.magickamy.simplayer.viewModel.applyPendingIosRestore()
     Logger.enableFileLogging(fileDir() + "/logs")
     // Crash reporting with iOS's own DSN, empty (off) when local.properties has none.

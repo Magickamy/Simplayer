@@ -19,7 +19,7 @@
 
 package org.simplayer.lyrics.romanization
 
-import com.maxrave.domain.data.model.lyrics.RomanizationLanguage
+import com.magickamy.simplayer.domain.data.model.lyrics.RomanizationLanguage
 import kotlin.test.Test
 import kotlin.test.assertEquals
 import kotlin.test.assertNull

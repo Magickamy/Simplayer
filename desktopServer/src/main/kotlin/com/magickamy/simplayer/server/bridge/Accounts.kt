@@ -19,23 +19,23 @@
 
 package com.magickamy.simplayer.server.bridge
 
-import com.maxrave.common.Config
-import com.maxrave.data.io.fileDir
-import com.maxrave.domain.data.entities.GoogleAccountEntity
-import com.maxrave.domain.data.model.account.AccountInfo
-import com.maxrave.domain.extension.toNetScapeString
-import com.maxrave.domain.manager.DataStoreManager
-import com.maxrave.domain.manager.DataStoreManager.Values.TRUE
-import com.maxrave.domain.repository.AccountRepository
-import com.maxrave.domain.repository.BrowserCookies
-import com.maxrave.domain.repository.BrowserLoginException
-import com.maxrave.domain.repository.BrowserLoginFailure
-import com.maxrave.domain.repository.BrowserLoginRepository
-import com.maxrave.domain.repository.BrowserLoginTarget
-import com.maxrave.domain.repository.BrowserProfile
-import com.maxrave.domain.repository.CommonRepository
-import com.maxrave.domain.utils.Resource
-import com.maxrave.logger.Logger
+import com.magickamy.simplayer.common.Config
+import com.magickamy.simplayer.data.io.fileDir
+import com.magickamy.simplayer.domain.data.entities.GoogleAccountEntity
+import com.magickamy.simplayer.domain.data.model.account.AccountInfo
+import com.magickamy.simplayer.domain.extension.toNetScapeString
+import com.magickamy.simplayer.domain.manager.DataStoreManager
+import com.magickamy.simplayer.domain.manager.DataStoreManager.Values.TRUE
+import com.magickamy.simplayer.domain.repository.AccountRepository
+import com.magickamy.simplayer.domain.repository.BrowserCookies
+import com.magickamy.simplayer.domain.repository.BrowserLoginException
+import com.magickamy.simplayer.domain.repository.BrowserLoginFailure
+import com.magickamy.simplayer.domain.repository.BrowserLoginRepository
+import com.magickamy.simplayer.domain.repository.BrowserLoginTarget
+import com.magickamy.simplayer.domain.repository.BrowserProfile
+import com.magickamy.simplayer.domain.repository.CommonRepository
+import com.magickamy.simplayer.domain.utils.Resource
+import com.magickamy.simplayer.logger.Logger
 import com.magickamy.simplayer.server.http.AccountChangedDto
 import com.magickamy.simplayer.server.http.HttpFailure
 import com.magickamy.simplayer.server.http.ServerEvent
@@ -91,7 +91,7 @@ private fun BrowserProfile.toDto() = BrowserProfileDto(id, browser, name, status
 
 /** Where in the browser readers it was thrown: a native file error's own words can hold private paths. */
 private fun Throwable.browserLoginSite(): String {
-    val site = stackTrace.firstOrNull { it.className.startsWith("com.maxrave.data.browserlogin.") }
+    val site = stackTrace.firstOrNull { it.className.startsWith("com.magickamy.simplayer.data.browserlogin.") }
     return site?.let { "${it.className}.${it.methodName}:${it.lineNumber}" } ?: "unknown"
 }
 

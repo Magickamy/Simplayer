@@ -19,7 +19,7 @@
 
 package com.magickamy.simplayer.server.route.settings
 
-import com.maxrave.domain.data.entities.AutoEqEntryEntity
+import com.magickamy.simplayer.domain.data.entities.AutoEqEntryEntity
 import com.magickamy.simplayer.server.bridge.ReleaseDto
 import com.magickamy.simplayer.server.bridge.SettingLyricsSourceDto
 import kotlinx.serialization.Serializable

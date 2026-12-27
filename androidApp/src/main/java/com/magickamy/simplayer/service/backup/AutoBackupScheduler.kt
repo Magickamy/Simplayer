@@ -25,8 +25,8 @@ import androidx.work.ExistingPeriodicWorkPolicy
 import androidx.work.NetworkType
 import androidx.work.PeriodicWorkRequestBuilder
 import androidx.work.WorkManager
-import com.maxrave.domain.manager.DataStoreManager
-import com.maxrave.logger.Logger
+import com.magickamy.simplayer.domain.manager.DataStoreManager
+import com.magickamy.simplayer.logger.Logger
 import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.distinctUntilChanged
 import java.util.concurrent.TimeUnit

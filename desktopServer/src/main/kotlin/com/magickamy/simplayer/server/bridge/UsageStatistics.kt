@@ -19,16 +19,16 @@
 
 package com.magickamy.simplayer.server.bridge
 
-import com.maxrave.common.AppIdentity
-import com.maxrave.domain.manager.DataStoreManager
-import com.maxrave.domain.manager.DataStoreManager.Values.CROSSFADE_DURATION_AUTO
-import com.maxrave.domain.manager.DataStoreManager.Values.FALSE
-import com.maxrave.domain.manager.DataStoreManager.Values.TRUE
-import com.maxrave.domain.manager.NetworkPrefs
-import com.maxrave.domain.repository.DiscordRepository
-import com.maxrave.domain.repository.LibrarySyncRepository
-import com.maxrave.domain.repository.UsageStatisticsRepository
-import com.maxrave.domain.utils.Telemetry
+import com.magickamy.simplayer.common.AppIdentity
+import com.magickamy.simplayer.domain.manager.DataStoreManager
+import com.magickamy.simplayer.domain.manager.DataStoreManager.Values.CROSSFADE_DURATION_AUTO
+import com.magickamy.simplayer.domain.manager.DataStoreManager.Values.FALSE
+import com.magickamy.simplayer.domain.manager.DataStoreManager.Values.TRUE
+import com.magickamy.simplayer.domain.manager.NetworkPrefs
+import com.magickamy.simplayer.domain.repository.DiscordRepository
+import com.magickamy.simplayer.domain.repository.LibrarySyncRepository
+import com.magickamy.simplayer.domain.repository.UsageStatisticsRepository
+import com.magickamy.simplayer.domain.utils.Telemetry
 import com.magickamy.simplayer.server.platform.releaseName
 import kotlin.math.roundToInt
 import kotlin.time.Duration.Companion.seconds

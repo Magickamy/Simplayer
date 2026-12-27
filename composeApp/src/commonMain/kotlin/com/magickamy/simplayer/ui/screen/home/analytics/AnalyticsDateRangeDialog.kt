@@ -102,7 +102,7 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.IntOffset
 import androidx.compose.ui.unit.IntSize
 import androidx.compose.ui.unit.dp
-import com.maxrave.domain.extension.now
+import com.magickamy.simplayer.domain.extension.now
 import com.magickamy.simplayer.expect.CalendarWeek
 import com.magickamy.simplayer.expect.calendarWeek
 import com.magickamy.simplayer.ui.icon.ArrowDropDown

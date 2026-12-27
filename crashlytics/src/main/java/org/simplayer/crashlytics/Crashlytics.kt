@@ -21,9 +21,9 @@ package org.simplayer.crashlytics
 
 import android.content.Context
 import android.util.Log
-import com.maxrave.domain.data.player.PlayerError
-import com.maxrave.domain.utils.Telemetry
-import com.maxrave.domain.utils.TelemetrySink
+import com.magickamy.simplayer.domain.data.player.PlayerError
+import com.magickamy.simplayer.domain.utils.Telemetry
+import com.magickamy.simplayer.domain.utils.TelemetrySink
 import io.sentry.ScopeCallback
 import io.sentry.Sentry
 import io.sentry.android.core.SentryAndroid
