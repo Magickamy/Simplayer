@@ -53,11 +53,14 @@ import java.util.concurrent.atomic.AtomicInteger
  * connection is made, so the client is built once and still follows every later change.
  */
 fun OkHttpClient.Builder.applyAppNetwork(): OkHttpClient.Builder =
-    connectionPool(AppConnections.newPool())
-        .dns(AppDns)
+    connectionPool(sharedPool)
+        .dns(SteadyDns)
+        // Notices a silently dead HTTP/2 connection instead of waiting for the read to time out.
+        .pingInterval(10, java.util.concurrent.TimeUnit.SECONDS)
         .proxySelector(AppProxySelector)
         .proxyAuthenticator(AppProxyAuthenticator)
         .addInterceptor(OfflineOnlyInterceptor)
+        .addInterceptor(RecoverInterceptor)
         .addInterceptor(RetryOnStaleRouteInterceptor)
         .addNetworkInterceptor(RouteMatchesSettingsInterceptor)
         // Again for every hop: OkHttp follows redirects after the application interceptors, so a
@@ -77,7 +80,7 @@ internal object AppConnections {
     private val generation = AtomicInteger()
     private val firstUsedUnder = WeakHashMap<Connection, Int>()
 
-    fun newPool(): ConnectionPool = ConnectionPool().also { pool -> synchronized(pools) { pools += pool } }
+    fun newPool(pool: ConnectionPool = ConnectionPool()): ConnectionPool = pool.also { pool -> synchronized(pools) { pools += pool } }
 
     fun evictAll() {
         generation.incrementAndGet()
