@@ -462,7 +462,7 @@ internal class CrossfadeExoPlayerAdapter(
         }
     }
     private var precacheEnabled = true
-    private val maxPrecacheCount = 2
+    private val maxPrecacheCount = 1
     private var precacheJob: Job? = null
 
     // ========== Crossfade System ==========
