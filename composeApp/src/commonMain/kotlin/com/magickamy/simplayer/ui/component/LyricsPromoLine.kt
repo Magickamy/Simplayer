@@ -27,8 +27,8 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
-import com.maxrave.domain.manager.DataStoreManager.Values.TRUE
-import com.maxrave.domain.utils.Telemetry
+import com.magickamy.simplayer.domain.manager.DataStoreManager.Values.TRUE
+import com.magickamy.simplayer.domain.utils.Telemetry
 import com.magickamy.simplayer.expect.openUrl
 import com.magickamy.simplayer.expect.ui.PlatformBackdrop
 import com.magickamy.simplayer.getPlatform

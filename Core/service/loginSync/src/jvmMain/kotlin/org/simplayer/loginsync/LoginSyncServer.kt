@@ -19,7 +19,7 @@
 
 package org.simplayer.loginsync
 
-import com.maxrave.logger.Logger
+import com.magickamy.simplayer.logger.Logger
 import io.ktor.http.ContentType
 import io.ktor.http.HttpStatusCode
 import io.ktor.server.application.ApplicationCall

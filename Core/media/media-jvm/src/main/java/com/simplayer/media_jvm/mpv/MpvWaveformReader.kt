@@ -19,12 +19,12 @@
 
 package com.simplayer.media_jvm.mpv
 
-import com.maxrave.domain.mediaservice.automix.TrackStructure
-import com.maxrave.domain.mediaservice.automix.TrackStructureAnalyzer
-import com.maxrave.domain.mediaservice.player.BassEnvelope
-import com.maxrave.domain.mediaservice.player.WAVEFORM_BARS_PER_SECOND
-import com.maxrave.domain.mediaservice.player.WaveformProgress
-import com.maxrave.logger.Logger
+import com.magickamy.simplayer.domain.mediaservice.automix.TrackStructure
+import com.magickamy.simplayer.domain.mediaservice.automix.TrackStructureAnalyzer
+import com.magickamy.simplayer.domain.mediaservice.player.BassEnvelope
+import com.magickamy.simplayer.domain.mediaservice.player.WAVEFORM_BARS_PER_SECOND
+import com.magickamy.simplayer.domain.mediaservice.player.WaveformProgress
+import com.magickamy.simplayer.logger.Logger
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.currentCoroutineContext
 import kotlinx.coroutines.ensureActive

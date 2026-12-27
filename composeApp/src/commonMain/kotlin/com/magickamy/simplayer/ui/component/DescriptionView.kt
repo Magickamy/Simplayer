@@ -32,7 +32,7 @@ import androidx.compose.ui.text.rememberTextMeasurer
 import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.unit.Constraints
 import androidx.compose.ui.unit.dp
-import com.maxrave.logger.Logger
+import com.magickamy.simplayer.logger.Logger
 import com.magickamy.simplayer.ui.theme.typo
 import org.jetbrains.compose.resources.stringResource
 import simplayer.composeapp.generated.resources.Res

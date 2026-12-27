@@ -1,10 +1,10 @@
 package com.magickamy.simplayer.viewModel
 
 import androidx.lifecycle.viewModelScope
-import com.maxrave.domain.data.entities.AutoEqEntryEntity
-import com.maxrave.domain.data.player.EqualizerSettings
-import com.maxrave.domain.repository.AutoEqRepository
-import com.maxrave.domain.repository.EqualizerRepository
+import com.magickamy.simplayer.domain.data.entities.AutoEqEntryEntity
+import com.magickamy.simplayer.domain.data.player.EqualizerSettings
+import com.magickamy.simplayer.domain.repository.AutoEqRepository
+import com.magickamy.simplayer.domain.repository.EqualizerRepository
 import com.magickamy.simplayer.viewModel.base.BaseViewModel
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.MutableStateFlow

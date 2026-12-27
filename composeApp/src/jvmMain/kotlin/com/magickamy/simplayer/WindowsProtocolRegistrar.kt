@@ -1,6 +1,6 @@
 package com.magickamy.simplayer
 
-import com.maxrave.logger.Logger
+import com.magickamy.simplayer.logger.Logger
 
 internal enum class ProtocolRegistrationDecision {
     REGISTER,

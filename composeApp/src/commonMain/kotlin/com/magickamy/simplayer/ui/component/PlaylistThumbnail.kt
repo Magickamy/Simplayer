@@ -31,7 +31,7 @@ import androidx.compose.ui.unit.IntSize
 import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.maxrave.logger.Logger
+import com.magickamy.simplayer.logger.Logger
 import org.jetbrains.compose.resources.painterResource
 import simplayer.composeapp.generated.resources.Res
 import simplayer.composeapp.generated.resources.monochrome

@@ -76,7 +76,7 @@ import coil3.compose.LocalPlatformContext
 import coil3.request.CachePolicy
 import coil3.request.ImageRequest
 import coil3.request.crossfade
-import com.maxrave.common.Config.MAIN_PLAYER
+import com.magickamy.simplayer.common.Config.MAIN_PLAYER
 import com.magickamy.simplayer.Platform
 import com.magickamy.simplayer.expect.ui.MediaPlayerView
 import com.magickamy.simplayer.expect.ui.MediaPlayerViewWithSubtitle

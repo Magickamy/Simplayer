@@ -73,9 +73,9 @@ import com.magickamy.simplayer.expect.ui.VerticalScrollBar
 import com.magickamy.simplayer.extension.barBlurStyle
 import com.magickamy.simplayer.extension.titleMarquee
 import com.magickamy.simplayer.ui.component.DownloadingIndicator
-import com.maxrave.domain.data.entities.DownloadState
-import com.maxrave.domain.data.model.browse.album.Track
-import com.maxrave.domain.utils.toSongEntity
+import com.magickamy.simplayer.domain.data.entities.DownloadState
+import com.magickamy.simplayer.domain.data.model.browse.album.Track
+import com.magickamy.simplayer.domain.utils.toSongEntity
 import com.magickamy.simplayer.expect.ui.layerBackdrop
 import com.magickamy.simplayer.expect.ui.rememberBackdrop
 import com.magickamy.simplayer.expect.ui.toImageBitmap

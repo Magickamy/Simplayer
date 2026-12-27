@@ -66,18 +66,18 @@ import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.TextUnit
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
-import com.maxrave.domain.manager.DataStoreManager
-import com.maxrave.domain.data.model.lyrics.RomanizationDictionaryState
-import com.maxrave.domain.data.model.lyrics.RomanizationLanguage
-import com.maxrave.domain.repository.LyricsRomanizerRepository
+import com.magickamy.simplayer.domain.manager.DataStoreManager
+import com.magickamy.simplayer.domain.data.model.lyrics.RomanizationDictionaryState
+import com.magickamy.simplayer.domain.data.model.lyrics.RomanizationLanguage
+import com.magickamy.simplayer.domain.repository.LyricsRomanizerRepository
 import com.magickamy.simplayer.expect.ui.isLyricsBlurSupported
-import com.maxrave.domain.data.model.metadata.Line
+import com.magickamy.simplayer.domain.data.model.metadata.Line
 import com.magickamy.simplayer.ui.screen.player.content.NowPlayingContentActions
 import com.magickamy.simplayer.ui.screen.player.content.NowPlayingContentState
 import com.magickamy.simplayer.ui.screen.player.content.stripRichSyncTimestamps
 import org.koin.compose.koinInject
 import androidx.navigation.NavController
-import com.maxrave.domain.data.model.streams.TimeLine
+import com.magickamy.simplayer.domain.data.model.streams.TimeLine
 import com.magickamy.simplayer.extension.LyricsStagger
 import com.magickamy.simplayer.extension.ParsedRichSyncLine
 import com.magickamy.simplayer.extension.animateScrollAndAnchorItemTop
@@ -356,8 +356,8 @@ internal fun List<TimedLineIndex>.activeIndexAt(nowMs: Long): Int {
  * Lines with invalid `startTimeMs` on either side are skipped.
  */
 private fun buildSyncedTranslatedWordsByLineIndex(
-    originalLines: List<com.maxrave.domain.data.model.metadata.Line>,
-    translatedLines: List<com.maxrave.domain.data.model.metadata.Line>,
+    originalLines: List<com.magickamy.simplayer.domain.data.model.metadata.Line>,
+    translatedLines: List<com.magickamy.simplayer.domain.data.model.metadata.Line>,
     thresholdMs: Long = 1000L,
 ): Map<Int, String> {
     if (originalLines.isEmpty() || translatedLines.isEmpty()) return emptyMap()

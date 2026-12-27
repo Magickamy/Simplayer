@@ -19,16 +19,16 @@
 
 package com.simplayer.media_jvm.mpv
 
-import com.maxrave.domain.data.player.Crossfeed
-import com.maxrave.domain.data.player.CrossfeedLevel
-import com.maxrave.domain.data.player.DelayTaps
-import com.maxrave.domain.data.player.Distortion
-import com.maxrave.domain.data.player.EightDEffect
-import com.maxrave.domain.data.player.EightDHead
-import com.maxrave.domain.data.player.EightDOrbit
-import com.maxrave.domain.data.player.FlangerSettings
-import com.maxrave.domain.data.player.NightLevel
-import com.maxrave.domain.data.player.OutputMix
+import com.magickamy.simplayer.domain.data.player.Crossfeed
+import com.magickamy.simplayer.domain.data.player.CrossfeedLevel
+import com.magickamy.simplayer.domain.data.player.DelayTaps
+import com.magickamy.simplayer.domain.data.player.Distortion
+import com.magickamy.simplayer.domain.data.player.EightDEffect
+import com.magickamy.simplayer.domain.data.player.EightDHead
+import com.magickamy.simplayer.domain.data.player.EightDOrbit
+import com.magickamy.simplayer.domain.data.player.FlangerSettings
+import com.magickamy.simplayer.domain.data.player.NightLevel
+import com.magickamy.simplayer.domain.data.player.OutputMix
 
 internal enum class EightDTransition { ACTIVE, FADE_IN, FADE_OUT }
 

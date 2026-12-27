@@ -2,9 +2,9 @@ package com.magickamy.simplayer.viewModel
 
 import androidx.lifecycle.viewModelScope
 import com.eygraber.uri.Uri
-import com.maxrave.domain.repository.ImportProgress
-import com.maxrave.domain.repository.ImportRepository
-import com.maxrave.logger.LogLevel
+import com.magickamy.simplayer.domain.repository.ImportProgress
+import com.magickamy.simplayer.domain.repository.ImportRepository
+import com.magickamy.simplayer.logger.LogLevel
 import com.magickamy.simplayer.viewModel.base.BaseViewModel
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.IO

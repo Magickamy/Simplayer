@@ -1,6 +1,6 @@
 package com.magickamy.simplayer.ui.screen.library
 
-import com.maxrave.ktorext.getEngine
+import com.magickamy.simplayer.ktorext.getEngine
 import androidx.compose.animation.AnimatedContent
 import androidx.compose.animation.animateColorAsState
 import androidx.compose.animation.core.tween

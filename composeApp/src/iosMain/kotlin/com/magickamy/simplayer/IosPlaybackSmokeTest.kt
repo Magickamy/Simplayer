@@ -3,14 +3,14 @@ package com.magickamy.simplayer
 import platform.AVFoundation.*
 import platform.MediaPlayer.*
 
-import com.maxrave.data.mediaservice.SharedMediaPlayerHandler
-import com.maxrave.domain.mediaservice.player.MediaPlayerListener
-import com.maxrave.domain.mediaservice.handler.MediaPlayerHandler
-import com.maxrave.data.io.fileDir
-import com.maxrave.data.player.AvPlayerAdapter
-import com.maxrave.domain.data.player.GenericMediaItem
-import com.maxrave.domain.data.player.GenericMediaMetadata
-import com.maxrave.domain.data.player.PlayerConstants
+import com.magickamy.simplayer.data.mediaservice.SharedMediaPlayerHandler
+import com.magickamy.simplayer.domain.mediaservice.player.MediaPlayerListener
+import com.magickamy.simplayer.domain.mediaservice.handler.MediaPlayerHandler
+import com.magickamy.simplayer.data.io.fileDir
+import com.magickamy.simplayer.data.player.AvPlayerAdapter
+import com.magickamy.simplayer.domain.data.player.GenericMediaItem
+import com.magickamy.simplayer.domain.data.player.GenericMediaMetadata
+import com.magickamy.simplayer.domain.data.player.PlayerConstants
 import kotlinx.coroutines.*
 import okio.FileSystem
 import okio.Path.Companion.toPath

@@ -1,14 +1,14 @@
 package com.magickamy.simplayer.viewModel
 
 import androidx.lifecycle.viewModelScope
-import com.maxrave.domain.data.model.radiobuilder.RadioBuilder
-import com.maxrave.domain.data.model.radiobuilder.RadioChipGroup
-import com.maxrave.domain.data.model.radiobuilder.RadioSeed
-import com.maxrave.domain.data.model.radiobuilder.RadioSeedKind
-import com.maxrave.domain.repository.AnalyticsRepository
-import com.maxrave.domain.repository.HomeRepository
-import com.maxrave.domain.repository.SongRepository
-import com.maxrave.domain.utils.Resource
+import com.magickamy.simplayer.domain.data.model.radiobuilder.RadioBuilder
+import com.magickamy.simplayer.domain.data.model.radiobuilder.RadioChipGroup
+import com.magickamy.simplayer.domain.data.model.radiobuilder.RadioSeed
+import com.magickamy.simplayer.domain.data.model.radiobuilder.RadioSeedKind
+import com.magickamy.simplayer.domain.repository.AnalyticsRepository
+import com.magickamy.simplayer.domain.repository.HomeRepository
+import com.magickamy.simplayer.domain.repository.SongRepository
+import com.magickamy.simplayer.domain.utils.Resource
 import com.magickamy.simplayer.viewModel.base.BaseViewModel
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow

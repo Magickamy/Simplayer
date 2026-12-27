@@ -1,7 +1,7 @@
 package com.magickamy.simplayer.utils
 
-import com.maxrave.domain.data.model.metadata.Line
-import com.maxrave.domain.data.model.metadata.Lyrics
+import com.magickamy.simplayer.domain.data.model.metadata.Line
+import com.magickamy.simplayer.domain.data.model.metadata.Lyrics
 
 /**
  * What [checkUserLrc] made of lyrics typed into Add lyrics.

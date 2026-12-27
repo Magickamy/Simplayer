@@ -1,6 +1,6 @@
 package com.magickamy.simplayer.extension
 
-import com.maxrave.domain.extension.decodeHtmlEntities
+import com.magickamy.simplayer.domain.extension.decodeHtmlEntities
 
 /**
  * Represents a single word with its timing information for rich sync lyrics

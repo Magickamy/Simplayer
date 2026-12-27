@@ -1,6 +1,6 @@
 package com.magickamy.simplayer.expect
 
-import com.maxrave.data.io.documentsDirectory
+import com.magickamy.simplayer.data.io.documentsDirectory
 import kotlinx.cinterop.ExperimentalForeignApi
 import platform.Foundation.NSFileManager
 

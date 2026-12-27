@@ -26,18 +26,18 @@ import androidx.work.NetworkType
 import androidx.work.PeriodicWorkRequestBuilder
 import androidx.work.WorkManager
 import com.eygraber.uri.toKmpUriOrNull
-import com.maxrave.common.FIRST_TIME_MIGRATION
-import com.maxrave.common.SELECTED_LANGUAGE
-import com.maxrave.common.STATUS_DONE
-import com.maxrave.common.SUPPORTED_LANGUAGE
-import com.maxrave.common.SUPPORTED_LOCATION
-import com.maxrave.domain.data.model.intent.GenericIntent
-import com.maxrave.domain.manager.DataStoreManager
-import com.maxrave.domain.mediaservice.handler.MediaPlayerHandler
-import com.maxrave.domain.mediaservice.handler.ToastType
-import com.maxrave.domain.repository.LibrarySyncPhoneRepository
-import com.maxrave.logger.Logger
-import com.maxrave.media3.di.setServiceActivitySession
+import com.magickamy.simplayer.common.FIRST_TIME_MIGRATION
+import com.magickamy.simplayer.common.SELECTED_LANGUAGE
+import com.magickamy.simplayer.common.STATUS_DONE
+import com.magickamy.simplayer.common.SUPPORTED_LANGUAGE
+import com.magickamy.simplayer.common.SUPPORTED_LOCATION
+import com.magickamy.simplayer.domain.data.model.intent.GenericIntent
+import com.magickamy.simplayer.domain.manager.DataStoreManager
+import com.magickamy.simplayer.domain.mediaservice.handler.MediaPlayerHandler
+import com.magickamy.simplayer.domain.mediaservice.handler.ToastType
+import com.magickamy.simplayer.domain.repository.LibrarySyncPhoneRepository
+import com.magickamy.simplayer.logger.Logger
+import com.magickamy.simplayer.media3.di.setServiceActivitySession
 import com.magickamy.simplayer.service.rss.RssFeedNotifyWork
 import com.magickamy.simplayer.service.test.notification.NotifyWork
 import com.magickamy.simplayer.utils.ComposeResUtils
@@ -301,7 +301,7 @@ class MainActivity : AppCompatActivity() {
 
     private fun startMusicService() {
 //        mediaPlayerHandler.startMediaService(this, serviceConnection)
-        com.maxrave.media3.di
+        com.magickamy.simplayer.media3.di
             .startService(this@MainActivity, serviceConnection)
         mediaPlayerHandler.pushPlayerError = { it ->
             pushPlayerError(it)

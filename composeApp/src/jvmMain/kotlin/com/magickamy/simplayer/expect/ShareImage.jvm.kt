@@ -1,6 +1,6 @@
 package com.magickamy.simplayer.expect
 
-import com.maxrave.logger.Logger
+import com.magickamy.simplayer.logger.Logger
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import java.awt.Desktop

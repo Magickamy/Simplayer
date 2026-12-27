@@ -7,10 +7,10 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.text.TextStyle
-import com.maxrave.domain.data.model.metadata.Lyrics
-import com.maxrave.domain.data.model.streams.TimeLine
-import com.maxrave.media3.ui.MediaPlayerView
-import com.maxrave.media3.ui.MediaPlayerViewWithSubtitle
+import com.magickamy.simplayer.domain.data.model.metadata.Lyrics
+import com.magickamy.simplayer.domain.data.model.streams.TimeLine
+import com.magickamy.simplayer.media3.ui.MediaPlayerView
+import com.magickamy.simplayer.media3.ui.MediaPlayerViewWithSubtitle
 import com.magickamy.simplayer.extension.findActivity
 import com.magickamy.simplayer.extension.getScreenSizeInfo
 import com.magickamy.simplayer.ui.theme.typo
@@ -35,7 +35,7 @@ actual fun MediaPlayerView(
 
 // Fully qualified: the media3-ui helper shares this function's name and signature.
 @Composable
-actual fun rememberVideoAspectRatio(playerName: String): Float? = com.maxrave.media3.ui.rememberVideoAspectRatio(playerName)
+actual fun rememberVideoAspectRatio(playerName: String): Float? = com.magickamy.simplayer.media3.ui.rememberVideoAspectRatio(playerName)
 
 @Composable
 actual fun MediaPlayerViewWithSubtitle(

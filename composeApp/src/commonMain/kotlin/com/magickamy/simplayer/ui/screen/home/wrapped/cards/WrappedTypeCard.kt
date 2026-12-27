@@ -35,7 +35,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.em
 import androidx.compose.ui.unit.min
 import androidx.compose.ui.unit.sp
-import com.maxrave.domain.data.model.analytics.ListeningFingerprint
+import com.magickamy.simplayer.domain.data.model.analytics.ListeningFingerprint
 import com.magickamy.simplayer.ui.screen.home.wrapped.WrappedTokens
 import com.magickamy.simplayer.ui.screen.home.wrapped.formatCount
 import com.magickamy.simplayer.ui.screen.home.wrapped.formatPercent

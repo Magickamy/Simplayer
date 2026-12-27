@@ -1,20 +1,20 @@
 package com.magickamy.simplayer.viewModel
 
 import androidx.lifecycle.viewModelScope
-import com.maxrave.common.SELECTED_LANGUAGE
-import com.maxrave.common.SUPPORTED_LANGUAGE
-import com.maxrave.domain.data.entities.SongEntity
-import com.maxrave.domain.data.model.blocked.withoutBlocked
-import com.maxrave.domain.data.model.home.HomeDataCombine
-import com.maxrave.domain.data.model.home.HomeItem
-import com.maxrave.domain.data.model.home.chart.Chart
-import com.maxrave.domain.data.model.mood.Mood
-import com.maxrave.domain.manager.DataStoreManager
-import com.maxrave.domain.manager.DataStoreManager.Values.TRUE
-import com.maxrave.domain.repository.BlockedContentRepository
-import com.maxrave.domain.repository.HomeRepository
-import com.maxrave.domain.utils.Resource
-import com.maxrave.logger.Logger
+import com.magickamy.simplayer.common.SELECTED_LANGUAGE
+import com.magickamy.simplayer.common.SUPPORTED_LANGUAGE
+import com.magickamy.simplayer.domain.data.entities.SongEntity
+import com.magickamy.simplayer.domain.data.model.blocked.withoutBlocked
+import com.magickamy.simplayer.domain.data.model.home.HomeDataCombine
+import com.magickamy.simplayer.domain.data.model.home.HomeItem
+import com.magickamy.simplayer.domain.data.model.home.chart.Chart
+import com.magickamy.simplayer.domain.data.model.mood.Mood
+import com.magickamy.simplayer.domain.manager.DataStoreManager
+import com.magickamy.simplayer.domain.manager.DataStoreManager.Values.TRUE
+import com.magickamy.simplayer.domain.repository.BlockedContentRepository
+import com.magickamy.simplayer.domain.repository.HomeRepository
+import com.magickamy.simplayer.domain.utils.Resource
+import com.magickamy.simplayer.logger.Logger
 import com.magickamy.simplayer.viewModel.base.BaseViewModel
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.delay
@@ -35,10 +35,10 @@ import simplayer.composeapp.generated.resources.music_video
 import simplayer.composeapp.generated.resources.new_release
 import simplayer.composeapp.generated.resources.song
 import simplayer.composeapp.generated.resources.view_count
-import com.maxrave.domain.manager.NetworkPrefs
-import com.maxrave.ktorext.network.AppNetwork
+import com.magickamy.simplayer.domain.manager.NetworkPrefs
+import com.magickamy.simplayer.ktorext.network.AppNetwork
 import kotlinx.coroutines.flow.map
-import com.maxrave.domain.manager.DataStoreManager.Values.FALSE
+import com.magickamy.simplayer.domain.manager.DataStoreManager.Values.FALSE
 
 class HomeViewModel(
     private val dataStoreManager: DataStoreManager,

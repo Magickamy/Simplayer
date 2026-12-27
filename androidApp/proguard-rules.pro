@@ -61,7 +61,7 @@
 -keep class com.magickamy.simplayer.data.model.** { *; }
 -keep class com.magickamy.simplayer.extension.AllExtKt { *; }
 -keep class com.magickamy.simplayer.extension.AllExtKt$* { *; }
--keep class com.maxrave.kotlinytmusicscraper.extension.MapExtKt$* { *; }
+-keep class com.magickamy.simplayer.kotlinytmusicscraper.extension.MapExtKt$* { *; }
 
 ## Removes all Logs as they cause perfomance issues in prod
 #-assumenosideeffects class android.util.Log {
@@ -148,7 +148,7 @@
 -keep class com.liskovsoft.** { *; }
 -keep interface com.liskovsoft.** { *; }
 -keep class com.eclipsesource.v8.** { *; }
--keep class com.maxrave.kotlinytmusicscraper.** { *; }
+-keep class com.magickamy.simplayer.kotlinytmusicscraper.** { *; }
 
 -dontwarn javax.script.AbstractScriptEngine
 -dontwarn javax.script.Bindings
@@ -200,15 +200,15 @@
 -dontwarn java.beans.Introspector
 -dontwarn java.beans.PropertyDescriptor
 
--dontwarn com.maxrave.data.di.loader.LoaderKt
--dontwarn com.maxrave.media3.ui.MediaPlayerViewKt
+-dontwarn com.magickamy.simplayer.data.di.loader.LoaderKt
+-dontwarn com.magickamy.simplayer.media3.ui.MediaPlayerViewKt
 
--keep class com.maxrave.data.di.loader.LoaderKt { *; }
--keep class com.maxrave.data.mapping.MappingKt { *; }
--keep class com.maxrave.data.extension.** { *; }
--keep class com.maxrave.data.di.** { *; }
+-keep class com.magickamy.simplayer.data.di.loader.LoaderKt { *; }
+-keep class com.magickamy.simplayer.data.mapping.MappingKt { *; }
+-keep class com.magickamy.simplayer.data.extension.** { *; }
+-keep class com.magickamy.simplayer.data.di.** { *; }
 
--keep class com.maxrave.kotlinytmusicscraper.** { *; }
+-keep class com.magickamy.simplayer.kotlinytmusicscraper.** { *; }
 
 -keep class org.simplayer.lyrics.parser.** { *; }
 -keep class org.simplayer.lyrics.models.** { *; }

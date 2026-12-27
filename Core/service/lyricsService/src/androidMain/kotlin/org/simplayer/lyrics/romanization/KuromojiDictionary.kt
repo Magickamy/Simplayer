@@ -27,8 +27,8 @@ import com.atilika.kuromoji.dict.UnknownDictionary
 import com.atilika.kuromoji.ipadic.Tokenizer
 import com.atilika.kuromoji.trie.DoubleArrayTrie
 import com.atilika.kuromoji.util.ResourceResolver
-import com.maxrave.ktorext.getEngine
-import com.maxrave.logger.Logger
+import com.magickamy.simplayer.ktorext.getEngine
+import com.magickamy.simplayer.logger.Logger
 import io.ktor.client.HttpClient
 import io.ktor.client.request.prepareGet
 import io.ktor.client.statement.bodyAsChannel

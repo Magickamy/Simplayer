@@ -42,8 +42,8 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
-import com.maxrave.domain.data.model.lyrics.LyricsSource
-import com.maxrave.domain.data.model.lyrics.LyricsSourceSetting
+import com.magickamy.simplayer.domain.data.model.lyrics.LyricsSource
+import com.magickamy.simplayer.domain.data.model.lyrics.LyricsSourceSetting
 import com.magickamy.simplayer.expect.ui.VerticalScrollBar
 import com.magickamy.simplayer.ui.icon.Close
 import com.magickamy.simplayer.ui.icon.DragHandle

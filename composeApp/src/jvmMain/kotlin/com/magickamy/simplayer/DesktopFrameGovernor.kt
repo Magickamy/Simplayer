@@ -5,8 +5,8 @@ import androidx.compose.ui.awt.ComposeWindow
 import androidx.compose.ui.platform.InfiniteAnimationPolicy
 import androidx.compose.ui.window.ApplicationScope
 import androidx.compose.ui.window.awaitApplication
-import com.maxrave.domain.data.player.AppOnScreen
-import com.maxrave.logger.Logger
+import com.magickamy.simplayer.domain.data.player.AppOnScreen
+import com.magickamy.simplayer.logger.Logger
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.filterIsInstance

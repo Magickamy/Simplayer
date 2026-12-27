@@ -38,11 +38,11 @@ import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
-import com.maxrave.domain.data.player.AudioOutput
-import com.maxrave.domain.data.player.AudioOutputKind
-import com.maxrave.domain.data.player.OutputRef
-import com.maxrave.domain.data.player.GenericCastState
-import com.maxrave.domain.mediaservice.handler.MediaPlayerHandler
+import com.magickamy.simplayer.domain.data.player.AudioOutput
+import com.magickamy.simplayer.domain.data.player.AudioOutputKind
+import com.magickamy.simplayer.domain.data.player.OutputRef
+import com.magickamy.simplayer.domain.data.player.GenericCastState
+import com.magickamy.simplayer.domain.mediaservice.handler.MediaPlayerHandler
 import com.magickamy.simplayer.Platform
 import com.magickamy.simplayer.expect.ui.DeviceVolumeController
 import com.magickamy.simplayer.expect.ui.rememberCastReceivers

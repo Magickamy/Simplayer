@@ -19,7 +19,7 @@
 
 package org.simplayer.lyrics.parser
 
-import com.maxrave.domain.extension.decodeHtmlEntities
+import com.magickamy.simplayer.domain.extension.decodeHtmlEntities
 import org.simplayer.lyrics.domain.Lyrics
 
 fun parseSyncedLyrics(data: String): Lyrics {

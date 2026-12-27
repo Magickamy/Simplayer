@@ -22,7 +22,7 @@ import androidx.compose.ui.layout.onSizeChanged
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.IntSize
-import com.maxrave.logger.Logger
+import com.magickamy.simplayer.logger.Logger
 import com.magickamy.simplayer.expect.ui.imageBitmapOf
 import com.magickamy.simplayer.expect.ui.toReadableBitmap
 import kotlinx.coroutines.Dispatchers

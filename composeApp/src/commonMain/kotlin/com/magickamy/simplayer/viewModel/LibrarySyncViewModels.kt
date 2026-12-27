@@ -2,16 +2,16 @@ package com.magickamy.simplayer.viewModel
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import com.maxrave.domain.data.model.librarysync.LibrarySyncException
-import com.maxrave.domain.data.model.librarysync.LibrarySyncPairingState
-import com.maxrave.domain.data.model.librarysync.LibrarySyncProblem
-import com.maxrave.domain.data.model.librarysync.LibrarySyncState
-import com.maxrave.domain.data.model.librarysync.PendingSettings
-import com.maxrave.domain.utils.Telemetry
-import com.maxrave.domain.data.model.loginsync.DesktopInfo
-import com.maxrave.domain.data.model.loginsync.NetAddress
-import com.maxrave.domain.repository.LibrarySyncHostRepository
-import com.maxrave.domain.repository.LibrarySyncPhoneRepository
+import com.magickamy.simplayer.domain.data.model.librarysync.LibrarySyncException
+import com.magickamy.simplayer.domain.data.model.librarysync.LibrarySyncPairingState
+import com.magickamy.simplayer.domain.data.model.librarysync.LibrarySyncProblem
+import com.magickamy.simplayer.domain.data.model.librarysync.LibrarySyncState
+import com.magickamy.simplayer.domain.data.model.librarysync.PendingSettings
+import com.magickamy.simplayer.domain.utils.Telemetry
+import com.magickamy.simplayer.domain.data.model.loginsync.DesktopInfo
+import com.magickamy.simplayer.domain.data.model.loginsync.NetAddress
+import com.magickamy.simplayer.domain.repository.LibrarySyncHostRepository
+import com.magickamy.simplayer.domain.repository.LibrarySyncPhoneRepository
 import kotlinx.coroutines.NonCancellable
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow

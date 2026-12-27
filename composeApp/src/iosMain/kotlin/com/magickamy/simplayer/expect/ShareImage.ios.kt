@@ -1,7 +1,7 @@
 @file:OptIn(kotlinx.cinterop.ExperimentalForeignApi::class)
 package com.magickamy.simplayer.expect
 
-import com.maxrave.data.io.fileSystem
+import com.magickamy.simplayer.data.io.fileSystem
 import kotlinx.cinterop.*
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.IO

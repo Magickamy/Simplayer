@@ -2,14 +2,14 @@ package com.magickamy.simplayer.viewModel
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import com.maxrave.domain.data.model.librarysync.LibrarySyncException
-import com.maxrave.domain.data.model.librarysync.LibrarySyncProblem
-import com.maxrave.domain.data.model.loginsync.DesktopInfo
-import com.maxrave.domain.data.model.loginsync.LoginSyncException
-import com.maxrave.domain.data.model.loginsync.LoginSyncService
-import com.maxrave.domain.repository.LibrarySyncPhoneRepository
-import com.maxrave.domain.repository.LoginSyncSenderRepository
-import com.maxrave.domain.utils.Telemetry
+import com.magickamy.simplayer.domain.data.model.librarysync.LibrarySyncException
+import com.magickamy.simplayer.domain.data.model.librarysync.LibrarySyncProblem
+import com.magickamy.simplayer.domain.data.model.loginsync.DesktopInfo
+import com.magickamy.simplayer.domain.data.model.loginsync.LoginSyncException
+import com.magickamy.simplayer.domain.data.model.loginsync.LoginSyncService
+import com.magickamy.simplayer.domain.repository.LibrarySyncPhoneRepository
+import com.magickamy.simplayer.domain.repository.LoginSyncSenderRepository
+import com.magickamy.simplayer.domain.utils.Telemetry
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow

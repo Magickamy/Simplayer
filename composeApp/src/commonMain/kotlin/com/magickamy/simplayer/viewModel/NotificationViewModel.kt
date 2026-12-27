@@ -1,8 +1,8 @@
 package com.magickamy.simplayer.viewModel
 
 import androidx.lifecycle.viewModelScope
-import com.maxrave.domain.data.entities.NotificationEntity
-import com.maxrave.domain.repository.CommonRepository
+import com.magickamy.simplayer.domain.data.entities.NotificationEntity
+import com.magickamy.simplayer.domain.repository.CommonRepository
 import com.magickamy.simplayer.viewModel.base.BaseViewModel
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow

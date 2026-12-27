@@ -35,8 +35,8 @@ import coil3.compose.AsyncImage
 import coil3.compose.LocalPlatformContext
 import coil3.request.ImageRequest
 import coil3.request.crossfade
-import com.maxrave.domain.data.model.library.LibraryCollectionPreview
-import com.maxrave.domain.data.model.library.LibraryOverview
+import com.magickamy.simplayer.domain.data.model.library.LibraryCollectionPreview
+import com.magickamy.simplayer.domain.data.model.library.LibraryOverview
 import com.magickamy.simplayer.Platform
 import com.magickamy.simplayer.getPlatform
 import com.magickamy.simplayer.ui.component.taste.libraryCardColor

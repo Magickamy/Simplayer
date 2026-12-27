@@ -19,10 +19,10 @@
 
 package org.simplayer.lancast
 
-import com.maxrave.domain.mediaservice.player.RemoteMedia
-import com.maxrave.domain.mediaservice.player.RemoteRenderer
-import com.maxrave.domain.mediaservice.player.RemoteStatus
-import com.maxrave.logger.Logger
+import com.magickamy.simplayer.domain.mediaservice.player.RemoteMedia
+import com.magickamy.simplayer.domain.mediaservice.player.RemoteRenderer
+import com.magickamy.simplayer.domain.mediaservice.player.RemoteStatus
+import com.magickamy.simplayer.logger.Logger
 import io.ktor.network.selector.SelectorManager
 import io.ktor.network.sockets.Socket
 import io.ktor.network.sockets.aSocket

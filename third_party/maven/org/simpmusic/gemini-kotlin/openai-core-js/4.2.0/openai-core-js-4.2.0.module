@@ -1,0 +1,158 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../openai-core/4.2.0/openai-core-4.2.0.module",
+    "group": "org.simpmusic.gemini-kotlin",
+    "module": "openai-core",
+    "version": "4.2.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.10.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "jsApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.js.compiler": "ir",
+        "org.jetbrains.kotlin.platform.type": "js"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-dom-api-compat",
+          "version": {
+            "requires": "2.0.20"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-io-core",
+          "version": {
+            "requires": "0.5.4"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.7.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "openai-core-js.klib",
+          "url": "openai-core-js-4.2.0.klib",
+          "size": 2592027,
+          "sha512": "6ffebe30ec6ec8b2ec703df758e90e288164ea2695f62df8cfaa10d90d04caaf4c9fcbe682445d4ef740858c8c9e8cd82d64fe0e47d7327c81723c76fa94500b",
+          "sha256": "688df48fe4109561f30ee9c714a9e2758e42eab66823409d6650ee3321c4c6ea",
+          "sha1": "eb7ad8f86610d91897b3ab75f64d36917c6333ff",
+          "md5": "c1506520fe1d447c502a8e44a5a9fe8b"
+        }
+      ]
+    },
+    {
+      "name": "jsRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.js.compiler": "ir",
+        "org.jetbrains.kotlin.platform.type": "js"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-dom-api-compat",
+          "version": {
+            "requires": "2.0.20"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-io-core",
+          "version": {
+            "requires": "0.5.4"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.7.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.20"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-core",
+          "version": {
+            "requires": "1.7.3"
+          }
+        },
+        {
+          "group": "org.kotlincrypto.macs",
+          "module": "hmac-sha2",
+          "version": {
+            "requires": "0.5.3"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "openai-core-js.klib",
+          "url": "openai-core-js-4.2.0.klib",
+          "size": 2592027,
+          "sha512": "6ffebe30ec6ec8b2ec703df758e90e288164ea2695f62df8cfaa10d90d04caaf4c9fcbe682445d4ef740858c8c9e8cd82d64fe0e47d7327c81723c76fa94500b",
+          "sha256": "688df48fe4109561f30ee9c714a9e2758e42eab66823409d6650ee3321c4c6ea",
+          "sha1": "eb7ad8f86610d91897b3ab75f64d36917c6333ff",
+          "md5": "c1506520fe1d447c502a8e44a5a9fe8b"
+        }
+      ]
+    },
+    {
+      "name": "jsSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.js.compiler": "ir",
+        "org.jetbrains.kotlin.platform.type": "js"
+      },
+      "files": [
+        {
+          "name": "openai-core-js-sources.jar",
+          "url": "openai-core-js-4.2.0-sources.jar",
+          "size": 224504,
+          "sha512": "6575380bc12773c94dbe50a7cf83059708bfcbfcc06eb440a75e123701dc9cb5f4e29d55c8649ffbca0861026fe6edfb2c0155b3f45e6c2a2e7a4985b7fcfa48",
+          "sha256": "26bc566156f957d7c86a9a67022a17898ff43d92b0330ab69a597c5eb7625fb0",
+          "sha1": "097aa19074d3fc1514aa28d2fc9d0fdd0c0a3f49",
+          "md5": "5ff1f87c2739ffea57e5986dd3e83bfa"
+        }
+      ]
+    }
+  ]
+}

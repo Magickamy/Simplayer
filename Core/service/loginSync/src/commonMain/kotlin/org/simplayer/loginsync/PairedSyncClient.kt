@@ -19,7 +19,7 @@
 
 package org.simplayer.loginsync
 
-import com.maxrave.logger.Logger
+import com.magickamy.simplayer.logger.Logger
 import io.ktor.client.HttpClient
 import io.ktor.client.plugins.HttpTimeout
 import io.ktor.client.plugins.timeout

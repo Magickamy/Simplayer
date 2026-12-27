@@ -19,7 +19,7 @@
 
 package com.simplayer.media_jvm.mpv
 
-import com.maxrave.logger.Logger
+import com.magickamy.simplayer.logger.Logger
 import com.sun.jna.Memory
 import com.sun.jna.Pointer
 import com.sun.jna.ptr.PointerByReference

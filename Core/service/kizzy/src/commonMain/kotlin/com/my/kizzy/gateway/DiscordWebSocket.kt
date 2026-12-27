@@ -1,7 +1,7 @@
 package com.my.kizzy.gateway
 
-import com.maxrave.ktorext.getEngine
-import com.maxrave.logger.Logger
+import com.magickamy.simplayer.ktorext.getEngine
+import com.magickamy.simplayer.logger.Logger
 import com.my.kizzy.gateway.entities.Heartbeat
 import com.my.kizzy.gateway.entities.Identify.Companion.toIdentifyPayload
 import com.my.kizzy.gateway.entities.Payload

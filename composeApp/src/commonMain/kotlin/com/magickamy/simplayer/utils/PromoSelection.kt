@@ -1,6 +1,6 @@
 package com.magickamy.simplayer.utils
 
-import com.maxrave.domain.data.model.promo.Promo
+import com.magickamy.simplayer.domain.data.model.promo.Promo
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.json.Json
 import kotlinx.serialization.json.jsonArray

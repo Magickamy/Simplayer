@@ -19,8 +19,8 @@
 
 package org.simplayer.lancast
 
-import com.maxrave.domain.mediaservice.player.RemoteKind
-import com.maxrave.logger.Logger
+import com.magickamy.simplayer.domain.mediaservice.player.RemoteKind
+import com.magickamy.simplayer.logger.Logger
 import io.ktor.http.Url
 import io.ktor.network.selector.SelectorManager
 import io.ktor.network.sockets.BoundDatagramSocket

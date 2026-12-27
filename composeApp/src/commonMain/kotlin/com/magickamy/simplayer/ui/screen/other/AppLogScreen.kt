@@ -53,7 +53,7 @@ import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.navigation.NavController
-import com.maxrave.logger.Logger
+import com.magickamy.simplayer.logger.Logger
 import com.magickamy.simplayer.Platform
 import com.magickamy.simplayer.expect.copyToClipboard
 import com.magickamy.simplayer.expect.ui.DesktopMiniPlayerClearance

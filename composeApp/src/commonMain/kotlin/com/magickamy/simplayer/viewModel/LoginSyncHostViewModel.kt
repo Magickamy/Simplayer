@@ -2,9 +2,9 @@ package com.magickamy.simplayer.viewModel
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import com.maxrave.domain.data.model.loginsync.LoginSyncHostState
-import com.maxrave.domain.data.model.loginsync.NetAddress
-import com.maxrave.domain.repository.LoginSyncHostRepository
+import com.magickamy.simplayer.domain.data.model.loginsync.LoginSyncHostState
+import com.magickamy.simplayer.domain.data.model.loginsync.NetAddress
+import com.magickamy.simplayer.domain.repository.LoginSyncHostRepository
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.StateFlow

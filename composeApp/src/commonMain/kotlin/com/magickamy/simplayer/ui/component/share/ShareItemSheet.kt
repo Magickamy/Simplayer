@@ -6,7 +6,7 @@ import androidx.compose.ui.graphics.ImageBitmap
 import kotlin.coroutines.cancellation.CancellationException
 import com.magickamy.simplayer.ui.theme.typo
 import com.magickamy.simplayer.ui.component.painterPlaylistThumbnail
-import com.maxrave.logger.Logger
+import com.magickamy.simplayer.logger.Logger
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Spacer

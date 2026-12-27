@@ -5,7 +5,7 @@ import androidx.compose.foundation.layout.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.interop.UIKitView
-import com.maxrave.ktorext.network.applyAppProxyToWebKit
+import com.magickamy.simplayer.ktorext.network.applyAppProxyToWebKit
 import com.magickamy.simplayer.webViewLinkBridge
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.isActive

@@ -27,7 +27,7 @@ import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
-import com.maxrave.domain.data.model.loginsync.LoginSyncHostState
+import com.magickamy.simplayer.domain.data.model.loginsync.LoginSyncHostState
 import com.magickamy.simplayer.ui.component.QrCodeImage
 import com.magickamy.simplayer.ui.theme.typo
 import com.magickamy.simplayer.viewModel.LoginSyncHostViewModel

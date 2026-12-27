@@ -34,8 +34,8 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.compose.LifecycleEventEffect
 import androidx.navigation.NavController
-import com.maxrave.common.Config
-import com.maxrave.domain.repository.BrowserLoginTarget
+import com.magickamy.simplayer.common.Config
+import com.magickamy.simplayer.domain.repository.BrowserLoginTarget
 import com.magickamy.simplayer.Platform
 import com.magickamy.simplayer.getPlatform
 import com.magickamy.simplayer.expect.openUrl

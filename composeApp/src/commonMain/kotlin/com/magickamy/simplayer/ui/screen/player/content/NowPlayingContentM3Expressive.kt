@@ -77,7 +77,7 @@ import coil3.request.crossfade
 import com.materialkolor.PaletteStyle
 import com.materialkolor.ktx.themeColorOrNull
 import com.materialkolor.rememberDynamicColorScheme
-import com.maxrave.domain.mediaservice.handler.RepeatState
+import com.magickamy.simplayer.domain.mediaservice.handler.RepeatState
 import com.magickamy.simplayer.Platform
 import com.magickamy.simplayer.expect.ui.toReadableBitmap
 import com.magickamy.simplayer.extension.LeftToRight

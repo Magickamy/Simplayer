@@ -19,7 +19,7 @@
 
 package org.simplayer.listentogether
 
-import com.maxrave.logger.Logger
+import com.magickamy.simplayer.logger.Logger
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job

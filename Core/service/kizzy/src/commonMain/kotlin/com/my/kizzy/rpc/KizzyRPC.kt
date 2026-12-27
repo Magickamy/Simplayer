@@ -12,7 +12,7 @@
 
 package com.my.kizzy.rpc
 
-import com.maxrave.ktorext.getEngine
+import com.magickamy.simplayer.ktorext.getEngine
 import com.my.kizzy.gateway.DiscordWebSocket
 import com.my.kizzy.gateway.entities.MeResponse
 import com.my.kizzy.gateway.entities.presence.Activity

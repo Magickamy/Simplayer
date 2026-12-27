@@ -19,10 +19,10 @@
 
 package org.simplayer.listenbrainz
 
-import com.maxrave.ktorext.getEngine
-import com.maxrave.ktorext.lanHttpEngine
-import com.maxrave.ktorext.network.isLocalHost
-import com.maxrave.logger.Logger
+import com.magickamy.simplayer.ktorext.getEngine
+import com.magickamy.simplayer.ktorext.lanHttpEngine
+import com.magickamy.simplayer.ktorext.network.isLocalHost
+import com.magickamy.simplayer.logger.Logger
 import io.ktor.client.HttpClient
 import io.ktor.client.plugins.HttpTimeout
 import io.ktor.client.request.get

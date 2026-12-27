@@ -19,16 +19,16 @@
 
 package com.simplayer.media_jvm.download
 
-import com.maxrave.common.MERGING_DATA_TYPE
-import com.maxrave.domain.data.entities.DownloadState
-import com.maxrave.domain.manager.DataStoreManager
-import com.maxrave.domain.mediaservice.handler.DownloadHandler
-import com.maxrave.domain.notification.DesktopNotificationManager
-import com.maxrave.domain.repository.SongRepository
-import com.maxrave.domain.repository.StreamRepository
-import com.maxrave.domain.utils.isLive
-import com.maxrave.domain.utils.toTrack
-import com.maxrave.logger.Logger
+import com.magickamy.simplayer.common.MERGING_DATA_TYPE
+import com.magickamy.simplayer.domain.data.entities.DownloadState
+import com.magickamy.simplayer.domain.manager.DataStoreManager
+import com.magickamy.simplayer.domain.mediaservice.handler.DownloadHandler
+import com.magickamy.simplayer.domain.notification.DesktopNotificationManager
+import com.magickamy.simplayer.domain.repository.SongRepository
+import com.magickamy.simplayer.domain.repository.StreamRepository
+import com.magickamy.simplayer.domain.utils.isLive
+import com.magickamy.simplayer.domain.utils.toTrack
+import com.magickamy.simplayer.logger.Logger
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
@@ -39,7 +39,7 @@ import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.lastOrNull
 import kotlinx.coroutines.launch
 import java.io.File
-import com.maxrave.domain.data.entities.PendingDownloadEntity
+import com.magickamy.simplayer.domain.data.entities.PendingDownloadEntity
 import kotlinx.coroutines.CoroutineStart
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.cancelAndJoin

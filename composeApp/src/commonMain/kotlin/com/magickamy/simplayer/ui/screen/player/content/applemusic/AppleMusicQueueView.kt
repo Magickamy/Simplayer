@@ -52,10 +52,10 @@ import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
-import com.maxrave.domain.manager.DataStoreManager
-import com.maxrave.domain.mediaservice.handler.MediaPlayerHandler
-import com.maxrave.domain.mediaservice.handler.QueueData
-import com.maxrave.domain.mediaservice.handler.RepeatState
+import com.magickamy.simplayer.domain.manager.DataStoreManager
+import com.magickamy.simplayer.domain.mediaservice.handler.MediaPlayerHandler
+import com.magickamy.simplayer.domain.mediaservice.handler.QueueData
+import com.magickamy.simplayer.domain.mediaservice.handler.RepeatState
 import com.magickamy.simplayer.expect.ui.DeviceVolumeController
 import com.magickamy.simplayer.expect.ui.VerticalScrollBar
 import com.magickamy.simplayer.ui.component.DraggableItem

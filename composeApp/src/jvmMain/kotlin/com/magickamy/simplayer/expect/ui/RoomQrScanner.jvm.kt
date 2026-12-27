@@ -11,7 +11,7 @@ import com.google.zxing.RGBLuminanceSource
 import com.google.zxing.ReaderException
 import com.google.zxing.common.HybridBinarizer
 import com.google.zxing.qrcode.QRCodeReader
-import com.maxrave.logger.Logger
+import com.magickamy.simplayer.logger.Logger
 import com.magickamy.simplayer.utils.roomCodeFromText
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch

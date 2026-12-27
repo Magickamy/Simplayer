@@ -1,0 +1,123 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.simpmusic",
+    "module": "nowplayingcenter",
+    "version": "0.0.3",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.2.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "nowplayingcenter-0.0.3.jar",
+          "url": "nowplayingcenter-0.0.3.jar",
+          "size": 26965,
+          "sha512": "1e5ed11d92e4f2a33f01a8c73db3802c70ae9488f781fab7dc32c02dc700bbc73e59608b47bd8d7a474bbf41c12d48f040520ff4c33d9dd989815635021900a3",
+          "sha256": "117c9ca4e333b91d1a8e6f4ca8337cbda988e7ca56c5aca8901817cc6bbeddea",
+          "sha1": "0e856b7d20e5481f10f643d41ad4a47241502846",
+          "md5": "d0fcddefa0cb8822c58e57023ffd7819"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.simpmusic",
+          "module": "jmtc",
+          "version": {
+            "requires": "0.0.3"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-core",
+          "version": {
+            "requires": "3.3.2"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-cio",
+          "version": {
+            "requires": "3.3.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "nowplayingcenter-0.0.3.jar",
+          "url": "nowplayingcenter-0.0.3.jar",
+          "size": 26965,
+          "sha512": "1e5ed11d92e4f2a33f01a8c73db3802c70ae9488f781fab7dc32c02dc700bbc73e59608b47bd8d7a474bbf41c12d48f040520ff4c33d9dd989815635021900a3",
+          "sha256": "117c9ca4e333b91d1a8e6f4ca8337cbda988e7ca56c5aca8901817cc6bbeddea",
+          "sha1": "0e856b7d20e5481f10f643d41ad4a47241502846",
+          "md5": "d0fcddefa0cb8822c58e57023ffd7819"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "nowplayingcenter-0.0.3-sources.jar",
+          "url": "nowplayingcenter-0.0.3-sources.jar",
+          "size": 5163,
+          "sha512": "1bba081ab15e03748754fc385b6516fafaa5315a7b02b096af52815f3b78d66fd1a14d9a424cd2f2bb9f7cd74830bd401eeed4c067e8cab00b4474bd2a4cbe81",
+          "sha256": "21510c95a395823c9850aca62f0caf89b351e99afde50a79186bf414bcc490cb",
+          "sha1": "66c8bdc1f11a2a8b9df0104fe00dd10697d19440",
+          "md5": "a261fc7932369976764226560156a4bc"
+        }
+      ]
+    }
+  ]
+}

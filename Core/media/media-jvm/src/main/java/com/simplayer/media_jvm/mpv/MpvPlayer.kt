@@ -19,10 +19,10 @@
 
 package com.simplayer.media_jvm.mpv
 
-import com.maxrave.domain.data.player.AudioEffects
-import com.maxrave.domain.data.player.EightDEffect
-import com.maxrave.domain.data.player.EightDOrbit
-import com.maxrave.logger.Logger
+import com.magickamy.simplayer.domain.data.player.AudioEffects
+import com.magickamy.simplayer.domain.data.player.EightDEffect
+import com.magickamy.simplayer.domain.data.player.EightDOrbit
+import com.magickamy.simplayer.logger.Logger
 import com.sun.jna.Memory
 import com.sun.jna.Pointer
 import java.util.Locale

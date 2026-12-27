@@ -1,14 +1,14 @@
 package com.magickamy.simplayer.extension
 
 import androidx.compose.runtime.Composable
-import com.maxrave.common.SponsorBlockType
-import com.maxrave.domain.data.model.browse.artist.ArtistBrowse
-import com.maxrave.domain.data.model.streams.TimeLine
-import com.maxrave.domain.extension.now
-import com.maxrave.domain.utils.FilterState
-import com.maxrave.domain.utils.toTrack
+import com.magickamy.simplayer.common.SponsorBlockType
+import com.magickamy.simplayer.domain.data.model.browse.artist.ArtistBrowse
+import com.magickamy.simplayer.domain.data.model.streams.TimeLine
+import com.magickamy.simplayer.domain.extension.now
+import com.magickamy.simplayer.domain.utils.FilterState
+import com.magickamy.simplayer.domain.utils.toTrack
 import kotlin.math.roundToLong
-import com.maxrave.logger.Logger
+import com.magickamy.simplayer.logger.Logger
 import com.magickamy.simplayer.viewModel.ArtistScreenData
 import kotlinx.datetime.LocalDate
 import kotlinx.datetime.LocalDateTime

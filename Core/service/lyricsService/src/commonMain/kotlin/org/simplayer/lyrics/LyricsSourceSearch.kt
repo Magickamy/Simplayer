@@ -19,7 +19,7 @@
 
 package org.simplayer.lyrics
 
-import com.maxrave.domain.utils.trackMatchScore
+import com.magickamy.simplayer.domain.utils.trackMatchScore
 import io.ktor.client.call.body
 import io.ktor.client.statement.HttpResponse
 import io.ktor.client.statement.bodyAsText

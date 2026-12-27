@@ -57,9 +57,9 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import coil3.compose.AsyncImage
-import com.maxrave.domain.data.model.streams.TimeLine
-import com.maxrave.domain.manager.DataStoreManager
-import com.maxrave.domain.mediaservice.handler.ControlState
+import com.magickamy.simplayer.domain.data.model.streams.TimeLine
+import com.magickamy.simplayer.domain.manager.DataStoreManager
+import com.magickamy.simplayer.domain.mediaservice.handler.ControlState
 import com.magickamy.simplayer.extension.LeftToRight
 import com.magickamy.simplayer.extension.titleMarquee
 import com.magickamy.simplayer.ui.component.rememberHolderPainter

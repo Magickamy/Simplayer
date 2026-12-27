@@ -1,8 +1,8 @@
 package com.magickamy.simplayer.ui.screen.other
 
-import com.maxrave.domain.extension.epochMillisToLocalDateTime
-import com.maxrave.domain.extension.now
-import com.maxrave.logger.Logger
+import com.magickamy.simplayer.domain.extension.epochMillisToLocalDateTime
+import com.magickamy.simplayer.domain.extension.now
+import com.magickamy.simplayer.logger.Logger
 import com.magickamy.simplayer.expect.shareImage
 import com.magickamy.simplayer.getPlatform
 import com.magickamy.simplayer.utils.VersionManager

@@ -1,6 +1,6 @@
 package com.magickamy.simplayer.ui.screen.home.wrapped
 
-import com.maxrave.ktorext.getEngine
+import com.magickamy.simplayer.ktorext.getEngine
 import androidx.compose.animation.animateColorAsState
 import androidx.compose.animation.core.tween
 import androidx.compose.animation.core.withInfiniteAnimationFrameMillis
@@ -55,7 +55,7 @@ import com.kmpalette.rememberDominantColorState
 import com.kyant.backdrop.highlight.Highlight
 import com.materialkolor.PaletteStyle
 import com.materialkolor.rememberDynamicColorScheme
-import com.maxrave.domain.utils.Telemetry
+import com.magickamy.simplayer.domain.utils.Telemetry
 import com.magickamy.simplayer.Platform
 import com.magickamy.simplayer.expect.saveImageToDevice
 import com.magickamy.simplayer.expect.shareImage

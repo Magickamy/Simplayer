@@ -78,7 +78,7 @@ import coil3.request.CachePolicy
 import coil3.request.ImageRequest
 import coil3.request.crossfade
 import com.kyant.backdrop.highlight.Highlight
-import com.maxrave.domain.manager.DataStoreManager
+import com.magickamy.simplayer.domain.manager.DataStoreManager
 import com.magickamy.simplayer.Platform
 import com.magickamy.simplayer.expect.toggleMiniPlayer
 import com.magickamy.simplayer.expect.ui.PlatformBackdrop

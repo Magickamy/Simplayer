@@ -31,7 +31,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.navigation.NavController
-import com.maxrave.logger.Logger
+import com.magickamy.simplayer.logger.Logger
 import com.magickamy.simplayer.expect.ui.DesktopMiniPlayerClearance
 import com.magickamy.simplayer.expect.ui.VerticalScrollBar
 import com.magickamy.simplayer.extension.titleMarquee

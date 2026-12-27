@@ -1,6 +1,6 @@
 package com.magickamy.simplayer.ui.screen.other
 
-import com.maxrave.data.io.fileSystem
+import com.magickamy.simplayer.data.io.fileSystem
 import okio.Path.Companion.toPath
 import okio.buffer
 import okio.use

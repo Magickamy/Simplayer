@@ -19,11 +19,11 @@
 
 package com.simplayer.media_jvm.di
 
-import com.maxrave.common.Config.SERVICE_SCOPE
-import com.maxrave.domain.mediaservice.handler.DownloadHandler
-import com.maxrave.domain.mediaservice.player.MediaPlayerInterface
-import com.maxrave.domain.notification.DesktopNotificationManager
-import com.maxrave.domain.repository.CacheRepository
+import com.magickamy.simplayer.common.Config.SERVICE_SCOPE
+import com.magickamy.simplayer.domain.mediaservice.handler.DownloadHandler
+import com.magickamy.simplayer.domain.mediaservice.player.MediaPlayerInterface
+import com.magickamy.simplayer.domain.notification.DesktopNotificationManager
+import com.magickamy.simplayer.domain.repository.CacheRepository
 import com.simplayer.media_jvm.download.DownloadUtils
 import com.simplayer.media_jvm.mpv.MpvPlayerAdapter
 import com.simplayer.media_jvm.notification.NucleusDesktopNotificationManager

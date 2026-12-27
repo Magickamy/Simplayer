@@ -1,0 +1,116 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.maxrave-dev",
+    "module": "ffmpeg-kit-audio",
+    "version": "6.0.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.9"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.arthenica",
+          "module": "smart-exception-java",
+          "version": {
+            "requires": "0.2.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "ffmpeg-kit-audio-6.0.1.aar",
+          "url": "ffmpeg-kit-audio-6.0.1.aar",
+          "size": 37261319,
+          "sha512": "85656504572011d35a588f87326990752530c8926c6577e593c7a42b1b423ebbe9d1069f99c86099514b62a389a27a8a63e5084b8400b002f776378ab31ced44",
+          "sha256": "9d87c166e5738fdfedad884e878494943e63f8a0c8232d9369e4c2ea1a5a3487",
+          "sha1": "58538b0339f436ac62f0b23b1701960b082281b7",
+          "md5": "d0fd56f53ae3541b304b23176f29b993"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.arthenica",
+          "module": "smart-exception-java",
+          "version": {
+            "requires": "0.2.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "ffmpeg-kit-audio-6.0.1.aar",
+          "url": "ffmpeg-kit-audio-6.0.1.aar",
+          "size": 37261319,
+          "sha512": "85656504572011d35a588f87326990752530c8926c6577e593c7a42b1b423ebbe9d1069f99c86099514b62a389a27a8a63e5084b8400b002f776378ab31ced44",
+          "sha256": "9d87c166e5738fdfedad884e878494943e63f8a0c8232d9369e4c2ea1a5a3487",
+          "sha1": "58538b0339f436ac62f0b23b1701960b082281b7",
+          "md5": "d0fd56f53ae3541b304b23176f29b993"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "ffmpeg-kit-audio-6.0.1-sources.jar",
+          "url": "ffmpeg-kit-audio-6.0.1-sources.jar",
+          "size": 52828,
+          "sha512": "4ee1a519c019084948da2b59fd126d0a485d6bb46d6f3d7c2c62b6df3c78cb7fe8ea617f82b81b456dcaa6846bf96f9dc6dfbc2a6bdb3eedcc1adba5a66c7344",
+          "sha256": "1cdc7a1300f3e7523b7d2f5a4de0ec2e101bc4663b052ae8a49abe7b877998a7",
+          "sha1": "4b99a525ca89d3a7c604341be99a3ca7742c6bbd",
+          "md5": "423124ac5ee01fc9c2e88111a3efecf3"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "ffmpeg-kit-audio-6.0.1-javadoc.jar",
+          "url": "ffmpeg-kit-audio-6.0.1-javadoc.jar",
+          "size": 414901,
+          "sha512": "0ddd395e69ab69e851625c6a137300cfcab7db93d0163e93ab800aeb02e820299cffaa761df38e0b8e8d1f16d61311e5e43e9ad29a988dcb0162ba98cfc91588",
+          "sha256": "ab659d6e7cf622b4c3288931c0a24b69ff024dffadbba57cbb59b50ab0e0d00f",
+          "sha1": "973c89e2f02cfd979b11f4a12819bc7208fc6272",
+          "md5": "e1b396d2b57775a6e2e01050dafa0d1d"
+        }
+      ]
+    }
+  ]
+}

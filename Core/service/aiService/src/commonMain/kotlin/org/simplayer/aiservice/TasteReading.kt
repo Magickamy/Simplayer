@@ -19,8 +19,8 @@
 
 package org.simplayer.aiservice
 
-import com.maxrave.domain.data.model.taste.TasteInput
-import com.maxrave.domain.data.model.taste.TasteReading
+import com.magickamy.simplayer.domain.data.model.taste.TasteInput
+import com.magickamy.simplayer.domain.data.model.taste.TasteReading
 import kotlinx.serialization.json.Json
 import kotlinx.serialization.json.JsonObject
 import kotlinx.serialization.json.JsonPrimitive

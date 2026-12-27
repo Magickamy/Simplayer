@@ -1,0 +1,103 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.simpmusic",
+    "module": "jmtc",
+    "version": "0.0.3",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.2.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "jmtc-0.0.3.jar",
+          "url": "jmtc-0.0.3.jar",
+          "size": 101160,
+          "sha512": "c75ffe6c56bab22c3009df8cb68adc5a7258a8b345c4a7aaa35fe9cf18a446e3f4586eaa90d706dee692395dd6d7163d17016f37fb8a9115ed1dd240b2e26594",
+          "sha256": "b320bc388d8f4ce9faa177135d2670451b5fd3039bb712096526b5d25726f558",
+          "sha1": "7fe3fab285cdcdbae9ced0eac45d839bc4152deb",
+          "md5": "4199ff0cba823c9970b23354dafdf865"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "net.java.dev.jna",
+          "module": "jna",
+          "version": {
+            "requires": "5.14.0"
+          }
+        },
+        {
+          "group": "com.github.hypfvieh",
+          "module": "dbus-java-core",
+          "version": {
+            "requires": "5.0.0"
+          }
+        },
+        {
+          "group": "com.github.hypfvieh",
+          "module": "dbus-java-transport-native-unixsocket",
+          "version": {
+            "requires": "5.0.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "jmtc-0.0.3.jar",
+          "url": "jmtc-0.0.3.jar",
+          "size": 101160,
+          "sha512": "c75ffe6c56bab22c3009df8cb68adc5a7258a8b345c4a7aaa35fe9cf18a446e3f4586eaa90d706dee692395dd6d7163d17016f37fb8a9115ed1dd240b2e26594",
+          "sha256": "b320bc388d8f4ce9faa177135d2670451b5fd3039bb712096526b5d25726f558",
+          "sha1": "7fe3fab285cdcdbae9ced0eac45d839bc4152deb",
+          "md5": "4199ff0cba823c9970b23354dafdf865"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "jmtc-0.0.3-sources.jar",
+          "url": "jmtc-0.0.3-sources.jar",
+          "size": 85710,
+          "sha512": "949c537c90479517fc6fd38e99b3d0516fafa5a72c7541bc1a737f763ae232cae3c6320a5854659d73636a048f1b8c1f70e8af792f4c2f3e3be556a0f193570a",
+          "sha256": "7a702da74462ce1653c85d91f4eb53fbd287192f9c7e7ceec45679cc9134d297",
+          "sha1": "a4f84e8c4ec43641b7c6fc86b303d6d85b95fab5",
+          "md5": "c9df2cbccd84471943b1da81e21defc0"
+        }
+      ]
+    }
+  ]
+}

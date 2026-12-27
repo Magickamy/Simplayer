@@ -26,65 +26,65 @@ import androidx.room.RawQuery
 import androidx.room.RoomRawQuery
 import androidx.room.Transaction
 import androidx.room.Update
-import com.maxrave.domain.data.entities.AlbumEntity
-import com.maxrave.domain.data.entities.ArtistEntity
-import com.maxrave.domain.data.entities.ArtistMotionEntity
-import com.maxrave.domain.data.entities.AutoEqCurveEntity
-import com.maxrave.domain.data.entities.AutoEqEntryEntity
-import com.maxrave.domain.data.entities.AutoEqIndexMetaEntity
-import com.maxrave.domain.data.entities.BlockedArtistEntity
-import com.maxrave.domain.data.entities.BlockedSongEntity
-import com.maxrave.domain.data.entities.DeletedLyricsEntity
-import com.maxrave.domain.data.entities.EpisodeEntity
-import com.maxrave.domain.data.entities.EqualizerOutputEntity
-import com.maxrave.domain.data.entities.EqualizerPresetEntity
-import com.maxrave.domain.data.entities.FollowedArtistSingleAndAlbum
-import com.maxrave.domain.data.entities.GoogleAccountEntity
-import com.maxrave.domain.data.entities.LocalPlaylistEntity
-import com.maxrave.domain.data.entities.LyricsEntity
-import com.maxrave.domain.data.entities.NewFormatEntity
-import com.maxrave.domain.data.entities.NotificationEntity
-import com.maxrave.domain.data.entities.PairSongLocalPlaylist
-import com.maxrave.domain.data.entities.PlaybackPositionEntity
-import com.maxrave.domain.data.entities.PlaylistEntity
-import com.maxrave.domain.data.entities.PodcastWithEpisodes
-import com.maxrave.domain.data.entities.PodcastsEntity
-import com.maxrave.domain.data.entities.QueueEntity
-import com.maxrave.domain.data.entities.CarPinnedPlaylistEntity
-import com.maxrave.domain.data.entities.RecognizedSongEntity
-import com.maxrave.domain.data.entities.SearchHistory
-import com.maxrave.domain.data.entities.SetVideoIdEntity
-import com.maxrave.domain.data.entities.SongEntity
-import com.maxrave.domain.data.entities.SongInfoEntity
-import com.maxrave.domain.data.entities.TranslatedLyricsEntity
-import com.maxrave.domain.data.entities.YourYouTubePlaylistList
-import com.maxrave.domain.data.entities.analytics.EventArtistEntity
-import com.maxrave.domain.data.entities.analytics.PlaybackEventEntity
-import com.maxrave.domain.data.entities.analytics.query.ArtistFirstPlay
-import com.maxrave.domain.data.entities.analytics.query.ArtistListening
-import com.maxrave.domain.data.entities.analytics.query.SongPlaysGenres
-import com.maxrave.domain.data.entities.analytics.query.DecadeCount
-import com.maxrave.domain.data.entities.analytics.query.PlaybackSample
-import com.maxrave.domain.data.entities.analytics.query.SongPlaySample
-import com.maxrave.domain.data.entities.analytics.query.TopPlayedAlbum
-import com.maxrave.domain.data.entities.analytics.query.TopPlayedArtist
-import com.maxrave.domain.data.entities.analytics.query.TopPlayedArtistTime
-import com.maxrave.domain.data.entities.analytics.query.TopPlayedTracks
-import com.maxrave.domain.data.model.blocked.BlockedArtist
-import com.maxrave.domain.data.model.genre.SongGenre
-import com.maxrave.domain.data.model.blocked.BlockedContent
-import com.maxrave.domain.data.type.PlaylistType
-import com.maxrave.domain.data.type.RecentlyType
-import com.maxrave.domain.extension.now
-import com.maxrave.domain.utils.LIVE_RESULT_TYPE
+import com.magickamy.simplayer.domain.data.entities.AlbumEntity
+import com.magickamy.simplayer.domain.data.entities.ArtistEntity
+import com.magickamy.simplayer.domain.data.entities.ArtistMotionEntity
+import com.magickamy.simplayer.domain.data.entities.AutoEqCurveEntity
+import com.magickamy.simplayer.domain.data.entities.AutoEqEntryEntity
+import com.magickamy.simplayer.domain.data.entities.AutoEqIndexMetaEntity
+import com.magickamy.simplayer.domain.data.entities.BlockedArtistEntity
+import com.magickamy.simplayer.domain.data.entities.BlockedSongEntity
+import com.magickamy.simplayer.domain.data.entities.DeletedLyricsEntity
+import com.magickamy.simplayer.domain.data.entities.EpisodeEntity
+import com.magickamy.simplayer.domain.data.entities.EqualizerOutputEntity
+import com.magickamy.simplayer.domain.data.entities.EqualizerPresetEntity
+import com.magickamy.simplayer.domain.data.entities.FollowedArtistSingleAndAlbum
+import com.magickamy.simplayer.domain.data.entities.GoogleAccountEntity
+import com.magickamy.simplayer.domain.data.entities.LocalPlaylistEntity
+import com.magickamy.simplayer.domain.data.entities.LyricsEntity
+import com.magickamy.simplayer.domain.data.entities.NewFormatEntity
+import com.magickamy.simplayer.domain.data.entities.NotificationEntity
+import com.magickamy.simplayer.domain.data.entities.PairSongLocalPlaylist
+import com.magickamy.simplayer.domain.data.entities.PlaybackPositionEntity
+import com.magickamy.simplayer.domain.data.entities.PlaylistEntity
+import com.magickamy.simplayer.domain.data.entities.PodcastWithEpisodes
+import com.magickamy.simplayer.domain.data.entities.PodcastsEntity
+import com.magickamy.simplayer.domain.data.entities.QueueEntity
+import com.magickamy.simplayer.domain.data.entities.CarPinnedPlaylistEntity
+import com.magickamy.simplayer.domain.data.entities.RecognizedSongEntity
+import com.magickamy.simplayer.domain.data.entities.SearchHistory
+import com.magickamy.simplayer.domain.data.entities.SetVideoIdEntity
+import com.magickamy.simplayer.domain.data.entities.SongEntity
+import com.magickamy.simplayer.domain.data.entities.SongInfoEntity
+import com.magickamy.simplayer.domain.data.entities.TranslatedLyricsEntity
+import com.magickamy.simplayer.domain.data.entities.YourYouTubePlaylistList
+import com.magickamy.simplayer.domain.data.entities.analytics.EventArtistEntity
+import com.magickamy.simplayer.domain.data.entities.analytics.PlaybackEventEntity
+import com.magickamy.simplayer.domain.data.entities.analytics.query.ArtistFirstPlay
+import com.magickamy.simplayer.domain.data.entities.analytics.query.ArtistListening
+import com.magickamy.simplayer.domain.data.entities.analytics.query.SongPlaysGenres
+import com.magickamy.simplayer.domain.data.entities.analytics.query.DecadeCount
+import com.magickamy.simplayer.domain.data.entities.analytics.query.PlaybackSample
+import com.magickamy.simplayer.domain.data.entities.analytics.query.SongPlaySample
+import com.magickamy.simplayer.domain.data.entities.analytics.query.TopPlayedAlbum
+import com.magickamy.simplayer.domain.data.entities.analytics.query.TopPlayedArtist
+import com.magickamy.simplayer.domain.data.entities.analytics.query.TopPlayedArtistTime
+import com.magickamy.simplayer.domain.data.entities.analytics.query.TopPlayedTracks
+import com.magickamy.simplayer.domain.data.model.blocked.BlockedArtist
+import com.magickamy.simplayer.domain.data.model.genre.SongGenre
+import com.magickamy.simplayer.domain.data.model.blocked.BlockedContent
+import com.magickamy.simplayer.domain.data.type.PlaylistType
+import com.magickamy.simplayer.domain.data.type.RecentlyType
+import com.magickamy.simplayer.domain.extension.now
+import com.magickamy.simplayer.domain.utils.LIVE_RESULT_TYPE
 import kotlinx.coroutines.flow.Flow
 import kotlinx.datetime.LocalDateTime
-import com.maxrave.domain.data.entities.PendingDownloadEntity
+import com.magickamy.simplayer.domain.data.entities.PendingDownloadEntity
 
 /**
  * The album name older builds stored when they could not find a real one.
  *
- * Kept in step with the copy in [com.maxrave.data.db.datasource.LocalDataSource] and with the
+ * Kept in step with the copy in [com.magickamy.simplayer.data.db.datasource.LocalDataSource] and with the
  * literal baked into [DatabaseDao.refreshAlbumIfPlaceholder]'s WHERE clause.
  */
 private const val PLACEHOLDER_ALBUM_NAME = "Album"
@@ -318,7 +318,7 @@ interface DatabaseDao {
      * Stores a batch of tracks in one transaction.
      *
      * Every other path inserts one song at a time through
-     * [com.maxrave.data.db.datasource.LocalDataSource.insertSong], which is right when a track
+     * [com.magickamy.simplayer.data.db.datasource.LocalDataSource.insertSong], which is right when a track
      * arrives on its own but costs a commit each time. An import writes thousands in a row, so the
      * batch collapses them into a handful of commits instead.
      *

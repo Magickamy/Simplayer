@@ -1,8 +1,8 @@
 package com.magickamy.simplayer.viewModel
 
-import com.maxrave.domain.repository.BrowserLoginFailure
-import com.maxrave.domain.repository.BrowserProfile
-import com.maxrave.domain.repository.BrowserProfileStatus
+import com.magickamy.simplayer.domain.repository.BrowserLoginFailure
+import com.magickamy.simplayer.domain.repository.BrowserProfile
+import com.magickamy.simplayer.domain.repository.BrowserProfileStatus
 import kotlin.test.Test
 import kotlin.test.assertFalse
 import kotlin.test.assertTrue

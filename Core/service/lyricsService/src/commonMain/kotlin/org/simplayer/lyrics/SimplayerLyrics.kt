@@ -19,11 +19,11 @@
 
 package org.simplayer.lyrics
 
-import com.maxrave.ktorext.curl.CurlLogger
-import com.maxrave.ktorext.encoding.brotli
-import com.maxrave.ktorext.getEngine
-import com.maxrave.ktorext.network.RecentCacheStorage
-import com.maxrave.logger.Logger
+import com.magickamy.simplayer.ktorext.curl.CurlLogger
+import com.magickamy.simplayer.ktorext.encoding.brotli
+import com.magickamy.simplayer.ktorext.getEngine
+import com.magickamy.simplayer.ktorext.network.RecentCacheStorage
+import com.magickamy.simplayer.logger.Logger
 import io.ktor.client.HttpClient
 import io.ktor.client.engine.ProxyConfig
 import io.ktor.client.plugins.HttpSend

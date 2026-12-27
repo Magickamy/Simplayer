@@ -41,8 +41,8 @@ import androidx.compose.ui.unit.IntOffset
 import androidx.compose.ui.unit.IntSize
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.maxrave.domain.data.entities.SongEntity
-import com.maxrave.domain.extension.now
+import com.magickamy.simplayer.domain.data.entities.SongEntity
+import com.magickamy.simplayer.domain.extension.now
 import com.magickamy.simplayer.ui.component.EntryCard
 import com.magickamy.simplayer.ui.component.ShareImageSheet
 import com.magickamy.simplayer.ui.component.lyrics.ShareLyricsCardMaxWidth

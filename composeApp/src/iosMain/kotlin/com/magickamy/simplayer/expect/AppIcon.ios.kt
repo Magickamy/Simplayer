@@ -1,6 +1,6 @@
 package com.magickamy.simplayer.expect
 
-import com.maxrave.logger.Logger
+import com.magickamy.simplayer.logger.Logger
 import platform.Foundation.NSBundle
 import platform.UIKit.UIApplication
 import platform.UIKit.alternateIconName

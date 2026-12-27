@@ -78,11 +78,11 @@ import androidx.compose.ui.unit.sp
 import androidx.compose.ui.window.Dialog
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.navigation.NavController
-import com.maxrave.domain.data.model.listentogether.ListenTogetherRoom
-import com.maxrave.domain.data.model.listentogether.RoomConnection
-import com.maxrave.domain.data.model.listentogether.RoomJoinRequest
-import com.maxrave.domain.data.model.listentogether.RoomMember
-import com.maxrave.domain.data.model.listentogether.RoomSuggestion
+import com.magickamy.simplayer.domain.data.model.listentogether.ListenTogetherRoom
+import com.magickamy.simplayer.domain.data.model.listentogether.RoomConnection
+import com.magickamy.simplayer.domain.data.model.listentogether.RoomJoinRequest
+import com.magickamy.simplayer.domain.data.model.listentogether.RoomMember
+import com.magickamy.simplayer.domain.data.model.listentogether.RoomSuggestion
 import com.magickamy.simplayer.Platform
 import com.magickamy.simplayer.expect.shareUrl
 import com.magickamy.simplayer.expect.ui.DesktopMiniPlayerClearance

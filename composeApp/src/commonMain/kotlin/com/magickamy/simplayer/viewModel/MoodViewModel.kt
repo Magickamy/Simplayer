@@ -1,12 +1,12 @@
 package com.magickamy.simplayer.viewModel
 
 import androidx.lifecycle.viewModelScope
-import com.maxrave.common.SELECTED_LANGUAGE
-import com.maxrave.domain.data.model.mood.moodmoments.MoodsMomentObject
-import com.maxrave.domain.manager.DataStoreManager
-import com.maxrave.domain.repository.HomeRepository
-import com.maxrave.domain.utils.Resource
-import com.maxrave.logger.Logger
+import com.magickamy.simplayer.common.SELECTED_LANGUAGE
+import com.magickamy.simplayer.domain.data.model.mood.moodmoments.MoodsMomentObject
+import com.magickamy.simplayer.domain.manager.DataStoreManager
+import com.magickamy.simplayer.domain.repository.HomeRepository
+import com.magickamy.simplayer.domain.utils.Resource
+import com.magickamy.simplayer.logger.Logger
 import com.magickamy.simplayer.viewModel.base.BaseViewModel
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.MutableStateFlow

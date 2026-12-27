@@ -3,7 +3,7 @@ package com.magickamy.simplayer.service.sync
 import android.content.Context
 import androidx.work.CoroutineWorker
 import androidx.work.WorkerParameters
-import com.maxrave.domain.repository.LibrarySyncPhoneRepository
+import com.magickamy.simplayer.domain.repository.LibrarySyncPhoneRepository
 import org.koin.core.component.KoinComponent
 import org.koin.core.component.inject
 

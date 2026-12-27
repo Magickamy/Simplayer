@@ -45,8 +45,8 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.LifecycleResumeEffect
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
-import com.maxrave.domain.data.model.librarysync.LibrarySyncProblem
-import com.maxrave.domain.data.model.librarysync.LibrarySyncState
+import com.magickamy.simplayer.domain.data.model.librarysync.LibrarySyncProblem
+import com.magickamy.simplayer.domain.data.model.librarysync.LibrarySyncState
 import com.magickamy.simplayer.ui.component.rememberSurfaceDarkColors
 import com.magickamy.simplayer.ui.icon.Close
 import com.magickamy.simplayer.ui.icon.SimpIcons

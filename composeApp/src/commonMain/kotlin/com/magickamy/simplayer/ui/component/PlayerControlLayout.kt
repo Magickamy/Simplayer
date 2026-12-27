@@ -20,8 +20,8 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
-import com.maxrave.domain.mediaservice.handler.ControlState
-import com.maxrave.domain.mediaservice.handler.RepeatState
+import com.magickamy.simplayer.domain.mediaservice.handler.ControlState
+import com.magickamy.simplayer.domain.mediaservice.handler.RepeatState
 import com.magickamy.simplayer.extension.LeftToRight
 import com.magickamy.simplayer.ui.icon.Pause
 import com.magickamy.simplayer.ui.icon.PauseCircle

@@ -78,35 +78,35 @@ import coil3.compose.LocalPlatformContext
 import coil3.request.CachePolicy
 import coil3.request.ImageRequest
 import coil3.request.crossfade
-import com.maxrave.common.Config
-import com.maxrave.domain.data.entities.AlbumEntity
-import com.maxrave.domain.data.entities.LocalPlaylistEntity
-import com.maxrave.domain.data.entities.PlaylistEntity
-import com.maxrave.domain.data.entities.PodcastsEntity
-import com.maxrave.domain.data.model.browse.album.Track
-import com.maxrave.domain.data.model.browse.artist.ResultAlbum
-import com.maxrave.domain.data.model.browse.artist.ResultPlaylist
-import com.maxrave.domain.data.model.browse.artist.ResultSingle
-import com.maxrave.domain.data.model.home.Content
-import com.maxrave.domain.data.model.home.HomeItem
-import com.maxrave.domain.data.model.home.HomeItem.MoreEndpoint
-import com.maxrave.domain.data.model.home.chart.ItemArtist
-import com.maxrave.domain.data.model.home.chart.ItemVideo
-import com.maxrave.domain.data.model.mood.genre.ItemsPlaylist
-import com.maxrave.domain.data.model.mood.moodmoments.Item
-import com.maxrave.domain.data.model.searchResult.albums.AlbumsResult
-import com.maxrave.domain.data.model.searchResult.playlists.PlaylistsResult
-import com.maxrave.domain.data.model.searchResult.songs.Artist
-import com.maxrave.domain.data.model.streams.YouTubeWatchEndpoint
-import com.maxrave.domain.data.type.ChartItem
-import com.maxrave.domain.data.type.HomeContentType
-import com.maxrave.domain.data.type.MonthlyRecapItem
-import com.maxrave.domain.mediaservice.handler.PlaylistType
-import com.maxrave.domain.mediaservice.handler.QueueData
-import com.maxrave.domain.utils.connectArtists
-import com.maxrave.domain.utils.toListName
-import com.maxrave.domain.utils.toSongEntity
-import com.maxrave.domain.utils.toTrack
+import com.magickamy.simplayer.common.Config
+import com.magickamy.simplayer.domain.data.entities.AlbumEntity
+import com.magickamy.simplayer.domain.data.entities.LocalPlaylistEntity
+import com.magickamy.simplayer.domain.data.entities.PlaylistEntity
+import com.magickamy.simplayer.domain.data.entities.PodcastsEntity
+import com.magickamy.simplayer.domain.data.model.browse.album.Track
+import com.magickamy.simplayer.domain.data.model.browse.artist.ResultAlbum
+import com.magickamy.simplayer.domain.data.model.browse.artist.ResultPlaylist
+import com.magickamy.simplayer.domain.data.model.browse.artist.ResultSingle
+import com.magickamy.simplayer.domain.data.model.home.Content
+import com.magickamy.simplayer.domain.data.model.home.HomeItem
+import com.magickamy.simplayer.domain.data.model.home.HomeItem.MoreEndpoint
+import com.magickamy.simplayer.domain.data.model.home.chart.ItemArtist
+import com.magickamy.simplayer.domain.data.model.home.chart.ItemVideo
+import com.magickamy.simplayer.domain.data.model.mood.genre.ItemsPlaylist
+import com.magickamy.simplayer.domain.data.model.mood.moodmoments.Item
+import com.magickamy.simplayer.domain.data.model.searchResult.albums.AlbumsResult
+import com.magickamy.simplayer.domain.data.model.searchResult.playlists.PlaylistsResult
+import com.magickamy.simplayer.domain.data.model.searchResult.songs.Artist
+import com.magickamy.simplayer.domain.data.model.streams.YouTubeWatchEndpoint
+import com.magickamy.simplayer.domain.data.type.ChartItem
+import com.magickamy.simplayer.domain.data.type.HomeContentType
+import com.magickamy.simplayer.domain.data.type.MonthlyRecapItem
+import com.magickamy.simplayer.domain.mediaservice.handler.PlaylistType
+import com.magickamy.simplayer.domain.mediaservice.handler.QueueData
+import com.magickamy.simplayer.domain.utils.connectArtists
+import com.magickamy.simplayer.domain.utils.toListName
+import com.magickamy.simplayer.domain.utils.toSongEntity
+import com.magickamy.simplayer.domain.utils.toTrack
 import com.magickamy.simplayer.Platform
 import com.magickamy.simplayer.expect.ui.HorizontalScrollBar
 import com.magickamy.simplayer.extension.getStringBlocking
@@ -650,8 +650,8 @@ fun HomeItemContentPlaylist(
             val thumb =
                 when (data) {
                     is Content -> data.thumbnails.lastOrNull()?.url
-                    is com.maxrave.domain.data.model.mood.genre.Content -> data.thumbnail?.lastOrNull()?.url
-                    is com.maxrave.domain.data.model.mood.moodmoments.Content -> data.thumbnails?.lastOrNull()?.url
+                    is com.magickamy.simplayer.domain.data.model.mood.genre.Content -> data.thumbnail?.lastOrNull()?.url
+                    is com.magickamy.simplayer.domain.data.model.mood.moodmoments.Content -> data.thumbnails?.lastOrNull()?.url
                     is LocalPlaylistEntity -> data.thumbnail
                     is ChartItem -> null
                     is PlaylistsResult -> data.thumbnails.lastOrNull()?.url
@@ -761,8 +761,8 @@ fun HomeItemContentPlaylist(
                 text =
                     when (data) {
                         is Content -> data.title
-                        is com.maxrave.domain.data.model.mood.genre.Content -> data.title.title
-                        is com.maxrave.domain.data.model.mood.moodmoments.Content -> data.title
+                        is com.magickamy.simplayer.domain.data.model.mood.genre.Content -> data.title.title
+                        is com.magickamy.simplayer.domain.data.model.mood.moodmoments.Content -> data.title
                         is LocalPlaylistEntity -> data.title
                         is ChartItem -> data.name
                         is PlaylistsResult -> data.title
@@ -805,11 +805,11 @@ fun HomeItemContentPlaylist(
                                 }
                         }
 
-                        is com.maxrave.domain.data.model.mood.genre.Content -> {
+                        is com.magickamy.simplayer.domain.data.model.mood.genre.Content -> {
                             data.title.subtitle
                         }
 
-                        is com.maxrave.domain.data.model.mood.moodmoments.Content -> {
+                        is com.magickamy.simplayer.domain.data.model.mood.moodmoments.Content -> {
                             data.subtitle
                         }
 
@@ -1707,7 +1707,7 @@ fun MoodAndGenresContentItem(
                 HomeItemContentPlaylist(onClick = {
                     // The "Songs" shelf mixes tracks into a list that is otherwise all playlists,
                     // so route by videoId: a track starts its radio, everything else opens a page.
-                    val moodSong = item as? com.maxrave.domain.data.model.mood.moodmoments.Content
+                    val moodSong = item as? com.magickamy.simplayer.domain.data.model.mood.moodmoments.Content
                     val songVideoId = moodSong?.videoId
                     if (moodSong != null && songVideoId != null) {
                         val track =
@@ -1742,10 +1742,10 @@ fun MoodAndGenresContentItem(
                         navController.navigate(
                             PlaylistDestination(
                                 playlistId =
-                                    if (item is com.maxrave.domain.data.model.mood.genre.Content) {
+                                    if (item is com.magickamy.simplayer.domain.data.model.mood.genre.Content) {
                                         item.playlistBrowseId
                                     } else {
-                                        (item as com.maxrave.domain.data.model.mood.moodmoments.Content).playlistBrowseId
+                                        (item as com.magickamy.simplayer.domain.data.model.mood.moodmoments.Content).playlistBrowseId
                                     },
                             ),
                         )

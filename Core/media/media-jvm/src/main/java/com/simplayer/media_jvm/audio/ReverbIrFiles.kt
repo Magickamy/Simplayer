@@ -19,9 +19,9 @@
 
 package com.simplayer.media_jvm.audio
 
-import com.maxrave.domain.data.player.ReverbImpulseResponse
-import com.maxrave.domain.data.player.ReverbPreset
-import com.maxrave.logger.Logger
+import com.magickamy.simplayer.domain.data.player.ReverbImpulseResponse
+import com.magickamy.simplayer.domain.data.player.ReverbPreset
+import com.magickamy.simplayer.logger.Logger
 import java.io.File
 import java.nio.ByteBuffer
 import java.nio.ByteOrder

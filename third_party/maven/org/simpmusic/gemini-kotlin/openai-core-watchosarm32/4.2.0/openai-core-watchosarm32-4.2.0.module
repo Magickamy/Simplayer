@@ -1,0 +1,160 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../openai-core/4.2.0/openai-core-4.2.0.module",
+    "group": "org.simpmusic.gemini-kotlin",
+    "module": "openai-core",
+    "version": "4.2.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.10.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "watchosArm32ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "watchos_arm32",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-io-core",
+          "version": {
+            "requires": "0.5.4"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.7.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.20"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-core",
+          "version": {
+            "requires": "1.7.3"
+          }
+        },
+        {
+          "group": "org.kotlincrypto.macs",
+          "module": "hmac-sha2",
+          "version": {
+            "requires": "0.5.3"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "openai-core.klib",
+          "url": "openai-core-watchosarm32-4.2.0.klib",
+          "size": 2578921,
+          "sha512": "c8b1538653c04f153a99a65d935b7a57fde55a4c9545654ff0fb16a4087a9b7d2945020b8a85be96658b67978fe55112b97e5394e6e50271e8294693b1703436",
+          "sha256": "28412bd7476e35242dc2bd74bd0dd7acd1a22ee86eca09b250962c1176cbcff2",
+          "sha1": "4b95a17a05ee596ebcd07a8a21ec3564e33a0b78",
+          "md5": "df90c7b975fcd0197b2e38fe70b962a3"
+        }
+      ]
+    },
+    {
+      "name": "watchosArm32SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "watchos_arm32",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "openai-core-watchosarm32-sources.jar",
+          "url": "openai-core-watchosarm32-4.2.0-sources.jar",
+          "size": 224504,
+          "sha512": "6575380bc12773c94dbe50a7cf83059708bfcbfcc06eb440a75e123701dc9cb5f4e29d55c8649ffbca0861026fe6edfb2c0155b3f45e6c2a2e7a4985b7fcfa48",
+          "sha256": "26bc566156f957d7c86a9a67022a17898ff43d92b0330ab69a597c5eb7625fb0",
+          "sha1": "097aa19074d3fc1514aa28d2fc9d0fdd0c0a3f49",
+          "md5": "5ff1f87c2739ffea57e5986dd3e83bfa"
+        }
+      ]
+    },
+    {
+      "name": "watchosArm32MetadataElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "watchos_arm32",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-io-core",
+          "version": {
+            "requires": "0.5.4"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.7.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.20"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-core",
+          "version": {
+            "requires": "1.7.3"
+          }
+        },
+        {
+          "group": "org.kotlincrypto.macs",
+          "module": "hmac-sha2",
+          "version": {
+            "requires": "0.5.3"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "openai-core-watchosarm32-metadata.jar",
+          "url": "openai-core-watchosarm32-4.2.0-metadata.jar",
+          "size": 261,
+          "sha512": "ba7cf5e1a4dc38d064efb6c504c92aefbaae5b9ad83ad339c3a98b97ce248874577d154a53dca0120fd15122a8d35f9c3db93c0aa013c4f2a9e794e7c878e742",
+          "sha256": "2e36ab78ca48e46ebcac19b637fdad0d3577178447b5b17e117da74a92ba1f46",
+          "sha1": "221b40f4cffa13ce5b24237014e56e2582673491",
+          "md5": "1e0297ba11ccd961bdf5c86da7e28c7e"
+        }
+      ]
+    }
+  ]
+}

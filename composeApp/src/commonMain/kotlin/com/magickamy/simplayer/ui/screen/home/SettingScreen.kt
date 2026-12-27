@@ -99,21 +99,21 @@ import coil3.compose.LocalPlatformContext
 import coil3.request.ImageRequest
 import coil3.request.crossfade
 import com.eygraber.uri.toKmpUri
-import com.maxrave.common.ITAG
-import com.maxrave.common.LIMIT_CACHE_SIZE
-import com.maxrave.common.QUALITY
-import com.maxrave.common.SUPPORTED_LANGUAGE
-import com.maxrave.common.SUPPORTED_LOCATION
-import com.maxrave.common.SponsorBlockType
-import com.maxrave.domain.extension.now
-import com.maxrave.domain.data.model.lyrics.RomanizationDictionaryState
-import com.maxrave.domain.data.model.lyrics.RomanizationLanguage
-import com.maxrave.domain.data.model.librarysync.LibrarySyncProblem
-import com.maxrave.domain.manager.DataStoreManager
-import com.maxrave.domain.manager.DataStoreManager.Values.TRUE
-import com.maxrave.domain.repository.ImportProgress
-import com.maxrave.domain.utils.LocalResource
-import com.maxrave.logger.Logger
+import com.magickamy.simplayer.common.ITAG
+import com.magickamy.simplayer.common.LIMIT_CACHE_SIZE
+import com.magickamy.simplayer.common.QUALITY
+import com.magickamy.simplayer.common.SUPPORTED_LANGUAGE
+import com.magickamy.simplayer.common.SUPPORTED_LOCATION
+import com.magickamy.simplayer.common.SponsorBlockType
+import com.magickamy.simplayer.domain.extension.now
+import com.magickamy.simplayer.domain.data.model.lyrics.RomanizationDictionaryState
+import com.magickamy.simplayer.domain.data.model.lyrics.RomanizationLanguage
+import com.magickamy.simplayer.domain.data.model.librarysync.LibrarySyncProblem
+import com.magickamy.simplayer.domain.manager.DataStoreManager
+import com.magickamy.simplayer.domain.manager.DataStoreManager.Values.TRUE
+import com.magickamy.simplayer.domain.repository.ImportProgress
+import com.magickamy.simplayer.domain.utils.LocalResource
+import com.magickamy.simplayer.logger.Logger
 import com.magickamy.simplayer.Platform
 import com.magickamy.simplayer.expect.AppIconStyle
 import com.magickamy.simplayer.expect.currentAppIcon
@@ -313,7 +313,7 @@ import simplayer.composeapp.generated.resources.text_size_large
 import simplayer.composeapp.generated.resources.text_size_small
 import simplayer.composeapp.generated.resources.usage_statistics
 import simplayer.composeapp.generated.resources.usage_statistics_description
-import com.maxrave.domain.utils.Telemetry
+import com.magickamy.simplayer.domain.utils.Telemetry
 import simplayer.composeapp.generated.resources.auto_download_liked_songs
 import simplayer.composeapp.generated.resources.auto_download_liked_songs_description
 import simplayer.composeapp.generated.resources.backup
@@ -585,9 +585,9 @@ import androidx.compose.foundation.verticalScroll
 import androidx.compose.runtime.mutableStateMapOf
 import kotlinx.coroutines.coroutineScope
 import kotlinx.coroutines.delay
-import com.maxrave.ktorext.network.DohProbeFailure
-import com.maxrave.ktorext.network.DohProbeResult
-import com.maxrave.ktorext.network.DohProvider
+import com.magickamy.simplayer.ktorext.network.DohProbeFailure
+import com.magickamy.simplayer.ktorext.network.DohProbeResult
+import com.magickamy.simplayer.ktorext.network.DohProvider
 import androidx.compose.material3.LocalContentColor
 import org.jetbrains.compose.resources.StringResource
 import simplayer.composeapp.generated.resources.secure_dns
@@ -3253,7 +3253,7 @@ fun SettingScreen(
                         title = stringResource(Res.string.follow_me_on_x),
                         subtitle = "@maxrave_dev",
                         onClick = {
-                            uriHandler.openUri("https://x.com/maxrave_dev")
+                            uriHandler.openUri("https://github.com/Magickamy/Simplayer")
                         },
                     )
                     SettingItem(

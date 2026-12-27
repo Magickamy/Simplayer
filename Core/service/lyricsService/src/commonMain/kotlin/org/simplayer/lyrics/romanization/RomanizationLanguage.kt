@@ -19,7 +19,7 @@
 
 package org.simplayer.lyrics.romanization
 
-import com.maxrave.domain.data.model.lyrics.RomanizationLanguage
+import com.magickamy.simplayer.domain.data.model.lyrics.RomanizationLanguage
 
 /**
  * What a single line is written in. Detected per LINE rather than per song, because a lyric sheet

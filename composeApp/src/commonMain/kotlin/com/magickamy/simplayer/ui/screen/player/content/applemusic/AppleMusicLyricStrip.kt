@@ -44,7 +44,7 @@ import androidx.compose.ui.text.TextLayoutResult
 import androidx.compose.ui.text.style.ResolvedTextDirection
 import androidx.compose.ui.text.style.TextDirection
 import androidx.compose.ui.unit.dp
-import com.maxrave.domain.data.model.metadata.Line
+import com.magickamy.simplayer.domain.data.model.metadata.Line
 import com.magickamy.simplayer.extension.ParsedRichSyncLine
 import com.magickamy.simplayer.extension.parseRichSyncWords
 import com.magickamy.simplayer.extension.titleMarquee

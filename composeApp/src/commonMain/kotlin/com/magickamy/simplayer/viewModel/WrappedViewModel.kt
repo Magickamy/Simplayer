@@ -1,15 +1,15 @@
 package com.magickamy.simplayer.viewModel
 
 import androidx.lifecycle.viewModelScope
-import com.maxrave.domain.data.entities.ArtistEntity
-import com.maxrave.domain.data.model.analytics.AnalyticsPeriodStats
-import com.maxrave.domain.data.model.analytics.ListeningFingerprint
-import com.maxrave.domain.extension.now
-import com.maxrave.domain.repository.AlbumRepository
-import com.maxrave.domain.repository.AnalyticsRepository
-import com.maxrave.domain.repository.ArtistRepository
-import com.maxrave.domain.repository.SongRepository
-import com.maxrave.domain.utils.Resource
+import com.magickamy.simplayer.domain.data.entities.ArtistEntity
+import com.magickamy.simplayer.domain.data.model.analytics.AnalyticsPeriodStats
+import com.magickamy.simplayer.domain.data.model.analytics.ListeningFingerprint
+import com.magickamy.simplayer.domain.extension.now
+import com.magickamy.simplayer.domain.repository.AlbumRepository
+import com.magickamy.simplayer.domain.repository.AnalyticsRepository
+import com.magickamy.simplayer.domain.repository.ArtistRepository
+import com.magickamy.simplayer.domain.repository.SongRepository
+import com.magickamy.simplayer.domain.utils.Resource
 import com.magickamy.simplayer.viewModel.base.BaseViewModel
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow

@@ -20,10 +20,10 @@
 package org.simplayer.aiservice
 
 import com.aallam.openai.api.exception.OpenAIAPIException
-import com.maxrave.domain.data.model.metadata.Lyrics
-import com.maxrave.domain.data.model.taste.TasteException
-import com.maxrave.domain.data.model.taste.TasteInput
-import com.maxrave.domain.data.model.taste.TasteReading
+import com.magickamy.simplayer.domain.data.model.metadata.Lyrics
+import com.magickamy.simplayer.domain.data.model.taste.TasteException
+import com.magickamy.simplayer.domain.data.model.taste.TasteInput
+import com.magickamy.simplayer.domain.data.model.taste.TasteReading
 import kotlinx.coroutines.withTimeoutOrNull
 import kotlin.coroutines.cancellation.CancellationException
 import kotlin.time.Duration.Companion.seconds

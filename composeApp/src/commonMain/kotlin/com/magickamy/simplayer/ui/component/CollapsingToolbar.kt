@@ -64,7 +64,7 @@ import coil3.request.ImageRequest
 import coil3.request.crossfade
 import coil3.toBitmap
 import com.kmpalette.rememberPaletteState
-import com.maxrave.logger.Logger
+import com.magickamy.simplayer.logger.Logger
 import com.magickamy.simplayer.expect.ui.toImageBitmap
 import com.magickamy.simplayer.extension.getColorFromPalette
 import com.magickamy.simplayer.extension.getScreenSizeInfo

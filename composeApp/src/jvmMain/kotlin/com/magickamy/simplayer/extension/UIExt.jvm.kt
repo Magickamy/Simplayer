@@ -3,7 +3,7 @@ package com.magickamy.simplayer.extension
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalWindowInfo
-import com.maxrave.domain.data.model.ui.ScreenSizeInfo
+import com.magickamy.simplayer.domain.data.model.ui.ScreenSizeInfo
 import kotlin.math.roundToInt
 
 @Composable

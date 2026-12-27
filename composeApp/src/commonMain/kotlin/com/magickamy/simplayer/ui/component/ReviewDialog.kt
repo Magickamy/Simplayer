@@ -106,13 +106,13 @@ fun ReviewDialog(
                         append("\n")
                         withLink(
                             LinkAnnotation.Url(
-                                "https://x.com/maxrave_dev",
+                                "https://github.com/Magickamy/Simplayer",
                                 TextLinkStyles(style = SpanStyle(textDecoration = TextDecoration.Underline, color = seed)),
                             ) {
                                 onDoneReview.invoke()
                                 onDismissRequest.invoke()
                                 // openUrl rather than the uri handler, which throws where no browser answers.
-                                runCatching { openUrl("https://x.com/maxrave_dev") }
+                                runCatching { openUrl("https://github.com/Magickamy/Simplayer") }
                             },
                         ) {
                             append(stringResource(Res.string.follow_me_on_x))

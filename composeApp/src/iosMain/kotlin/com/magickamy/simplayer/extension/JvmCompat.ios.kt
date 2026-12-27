@@ -1,6 +1,6 @@
 package com.magickamy.simplayer.extension
 
-import com.maxrave.data.io.fileSystem
+import com.magickamy.simplayer.data.io.fileSystem
 import okio.Path.Companion.toPath
 import kotlin.time.Clock
 import kotlin.uuid.ExperimentalUuidApi

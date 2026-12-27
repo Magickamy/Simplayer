@@ -5,7 +5,7 @@ import coil3.request.CachePolicy
 import coil3.request.ImageResult
 import coil3.request.SuccessResult
 import coil3.size.Dimension
-import com.maxrave.data.network.isOnMeteredNetwork
+import com.magickamy.simplayer.data.network.isOnMeteredNetwork
 import kotlin.concurrent.Volatile
 
 /** "Smaller artwork on mobile data" (Media quality page), kept current from the setting. */

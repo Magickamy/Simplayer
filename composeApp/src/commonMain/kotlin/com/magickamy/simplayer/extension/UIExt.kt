@@ -79,8 +79,8 @@ import androidx.compose.ui.unit.IntSize
 import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import com.kmpalette.palette.graphics.Palette
-import com.maxrave.domain.data.model.ui.ScreenSizeInfo
-import com.maxrave.logger.Logger
+import com.magickamy.simplayer.domain.data.model.ui.ScreenSizeInfo
+import com.magickamy.simplayer.logger.Logger
 import com.magickamy.simplayer.Platform
 import com.magickamy.simplayer.getPlatform
 import com.magickamy.simplayer.ui.theme.LocalAppColors

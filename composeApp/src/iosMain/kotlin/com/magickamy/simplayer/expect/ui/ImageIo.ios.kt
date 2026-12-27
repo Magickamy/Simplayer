@@ -2,8 +2,8 @@ package com.magickamy.simplayer.expect.ui
 
 import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.graphics.toComposeImageBitmap
-import com.maxrave.data.io.fileDir
-import com.maxrave.data.io.fileSystem
+import com.magickamy.simplayer.data.io.fileDir
+import com.magickamy.simplayer.data.io.fileSystem
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.IO
 import kotlinx.coroutines.withContext

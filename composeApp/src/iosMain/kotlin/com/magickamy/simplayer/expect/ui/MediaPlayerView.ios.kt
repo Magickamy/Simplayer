@@ -5,7 +5,7 @@ import kotlinx.cinterop.useContents
 import androidx.compose.foundation.layout.*
 import androidx.compose.ui.layout.ContentScale
 import coil3.compose.AsyncImage
-import com.maxrave.domain.mediaservice.handler.MediaPlayerHandler
+import com.magickamy.simplayer.domain.mediaservice.handler.MediaPlayerHandler
 import androidx.compose.material3.Text
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
@@ -14,11 +14,11 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.interop.UIKitViewController
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.unit.dp
-import com.maxrave.data.player.AvPlayerAdapter
-import com.maxrave.data.player.IosStreamRelay
-import com.maxrave.domain.data.model.metadata.Lyrics
-import com.maxrave.domain.data.model.streams.TimeLine
-import com.maxrave.domain.manager.DataStoreManager
+import com.magickamy.simplayer.data.player.AvPlayerAdapter
+import com.magickamy.simplayer.data.player.IosStreamRelay
+import com.magickamy.simplayer.domain.data.model.metadata.Lyrics
+import com.magickamy.simplayer.domain.data.model.streams.TimeLine
+import com.magickamy.simplayer.domain.manager.DataStoreManager
 import kotlinx.coroutines.awaitCancellation
 import kotlinx.coroutines.delay
 import org.koin.compose.koinInject
