@@ -927,13 +927,13 @@ class Ytmusic {
         }
 
     suspend fun checkForFdroidUpdate() =
-        httpClient.get("https://f-droid.org/api/v1/packages/com.maxrave.simpmusic") {
+        httpClient.get("https://disabled.invalid/fdroid") {
             contentType(ContentType.Application.Json)
         }
 
     suspend fun fdroidMetadata() =
         httpClient.get(
-            "https://raw.githubusercontent.com/f-droid/fdroiddata/master/metadata/com.maxrave.simpmusic.yml",
+            "https://disabled.invalid/fdroid",
         )
 
     /** AiSList's high-confidence list of AI channels, one `@handle` per line (CC BY-NC 4.0). */

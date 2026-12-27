@@ -51,7 +51,7 @@ import simplayer.composeapp.generated.resources.help_report_bug_description
 object HelpLinks {
     const val DISCORD = "https://discord.gg/Rq5tWVM9Hg"
     const val GITHUB_ISSUES = "https://github.com/Magickamy/Simplayer/issues"
-    const val REDDIT = "https://www.reddit.com/r/simpmusic_app/"
+    const val REDDIT = "https://github.com/Magickamy/Simplayer"
 }
 
 /** Help & feedback from the Home avatar menu, shaped like the Create sheet. Each row opens its link. */
