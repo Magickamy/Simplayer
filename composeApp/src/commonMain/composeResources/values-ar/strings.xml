@@ -549,8 +549,8 @@
     <string name="other_version">إصدار آخر</string>
     <string name="later">لاحقًا</string>
     <string name="give_a_star">امنح نجمة</string>
-    <string name="enjoying_simpmusic">هل يعجبك Simplayer</string>
-    <string name="if_you_enjoy_using_simpmusic_star_simpmusic_on_github_or_leave_a_review_on">إذا كنت تستمتع باستخدام Simplayer، فامنحه نجمة على GitHub أو اترك تقييمًا على</string>
+    <string name="enjoying_simplayer">هل يعجبك Simplayer</string>
+    <string name="if_you_enjoy_using_simplayer_star_simplayer_on_github_or_leave_a_review_on">إذا كنت تستمتع باستخدام Simplayer، فامنحه نجمة على GitHub أو اترك تقييمًا على</string>
     <string name="if_you_love_my_work_consider">"إذا أعجبك عملي، ففكّر في "</string>
     <string name="buying_me_a_coffee">شراء قهوة لي.</string>
     <string name="footguns_promo_title">كل فخ وقعت فيه</string>
@@ -627,8 +627,8 @@
     <string name="contributor_name">اسم المساهم</string>
     <string name="contributor_email">بريد المساهم الإلكتروني</string>
     <string name="anonymous">مجهول</string>
-    <string name="simpmusic_lyrics">Simplayer Lyrics</string>
-    <string name="lyrics_provider_simpmusic">الكلمات مقدمة من Simplayer Lyrics</string>
+    <string name="simplayer_lyrics">Simplayer Lyrics</string>
+    <string name="lyrics_provider_simplayer">الكلمات مقدمة من Simplayer Lyrics</string>
     <string name="backup_in_progress">جارٍ النسخ الاحتياطي</string>
     <string name="restore_in_progress">جارٍ الاستعادة</string>
     <string name="backup_downloaded">نسخ البيانات المنزّلة احتياطيًا</string>
@@ -792,7 +792,7 @@
     <string name="local_tracking_description">تسجيل سجل استماعك في قاعدة البيانات المحلية</string>
     <string name="blog_notification_title">إشعارات التدوينات</string>
     <string name="blog_notification_description">تلقَّ إشعارًا عند نشر تدوينة جديدة</string>
-    <string name="simpmusic_charts">قوائم Simplayer</string>
+    <string name="simplayer_charts">قوائم Simplayer</string>
     <string name="crossfading">تلاشٍ متداخل</string>
     <string name="your_320kbps_url">رابط 320kbps الخاص بك</string>
     <string name="your_320kbps_url_description">اتركه فارغًا لاختيار رابط يعمل تلقائيًا من مراقب التشغيل.</string>

@@ -66,7 +66,7 @@ fun ReviewDialog(
         },
         title = {
             Text(
-                stringResource(Res.string.enjoying_simpmusic),
+                stringResource(Res.string.enjoying_simplayer),
                 style = typo().labelSmall,
             )
         },
@@ -74,7 +74,7 @@ fun ReviewDialog(
             Column(horizontalAlignment = Alignment.CenterHorizontally) {
                 Text(
                     buildAnnotatedString {
-                        append(stringResource(Res.string.if_you_enjoy_using_simpmusic_star_simpmusic_on_github_or_leave_a_review_on))
+                        append(stringResource(Res.string.if_you_enjoy_using_simplayer_star_simplayer_on_github_or_leave_a_review_on))
                         withLink(
                             LinkAnnotation.Url(
                                 "https://www.producthunt.com/products/simpmusic",

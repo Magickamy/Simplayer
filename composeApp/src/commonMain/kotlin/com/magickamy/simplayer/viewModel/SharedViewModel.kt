@@ -124,7 +124,7 @@ import kotlinx.coroutines.withContext
 import kotlinx.coroutines.withTimeoutOrNull
 import org.jetbrains.compose.resources.getString
 import org.koin.core.component.inject
-import org.simpmusic.lastfm.completeLogin
+import org.simplayer.lastfm.completeLogin
 import simplayer.composeapp.generated.resources.Res
 import simplayer.composeapp.generated.resources.added_local_playlist
 import simplayer.composeapp.generated.resources.added_to_queue
@@ -1266,7 +1266,7 @@ class SharedViewModel(
             resetLyricsVoteState()
             _nowPlayingScreenData.update { it.copy(lyricsData = null, lyricsNotFound = true) }
         }
-        val translatedId = shown.translatedLyrics?.takeIf { it.second == LyricsProvider.SIMPMUSIC }?.first?.simpMusicLyrics?.id
+        val translatedId = shown.translatedLyrics?.takeIf { it.second == LyricsProvider.SIMPLAYER }?.first?.simplayerLyrics?.id
         viewModelScope.launch {
             // A provider's copy is remembered by its id, and so is a SimpMusic translation, which would otherwise
             // come back under other lyrics; the offline copy only has to go from the cache.
@@ -1276,16 +1276,16 @@ class SharedViewModel(
                     shown.lyrics.id
                         ?.takeIf { shown.lyricsProvider != LyricsProvider.OFFLINE }
                         ?.let { shown.lyricsProvider.name to it },
-                    translatedId?.let { LyricsProvider.SIMPMUSIC.name to it },
+                    translatedId?.let { LyricsProvider.SIMPLAYER.name to it },
                 ),
             )
         }
-        val lyricsId = shown.lyrics.simpMusicLyrics?.id ?: shown.lyrics.id
-        if (shown.lyricsProvider == LyricsProvider.SIMPMUSIC && lyricsId != null) {
-            viewModelScope.launch { removeFromSimpMusic(lyricsId, translated = false) }
+        val lyricsId = shown.lyrics.simplayerLyrics?.id ?: shown.lyrics.id
+        if (shown.lyricsProvider == LyricsProvider.SIMPLAYER && lyricsId != null) {
+            viewModelScope.launch { removeFromSimplayer(lyricsId, translated = false) }
         }
         if (translatedId != null) {
-            viewModelScope.launch { removeFromSimpMusic(translatedId, translated = true) }
+            viewModelScope.launch { removeFromSimplayer(translatedId, translated = true) }
         }
     }
 
@@ -1294,7 +1294,7 @@ class SharedViewModel(
      * checks against the one it was contributed with. Without an email, or when the server refuses (someone
      * else's), it is voted down instead.
      */
-    private suspend fun removeFromSimpMusic(
+    private suspend fun removeFromSimplayer(
         id: String,
         translated: Boolean,
     ) {
@@ -1303,16 +1303,16 @@ class SharedViewModel(
             email.isNotEmpty() &&
                 (
                     if (translated) {
-                        lyricsCanvasRepository.deleteSimpMusicTranslatedLyrics(id, email)
+                        lyricsCanvasRepository.deleteSimplayerTranslatedLyrics(id, email)
                     } else {
-                        lyricsCanvasRepository.deleteSimpMusicLyrics(id, email)
+                        lyricsCanvasRepository.deleteSimplayerLyrics(id, email)
                     }
                 ).first() is Resource.Success
         if (!deleted) {
             if (translated) {
-                lyricsCanvasRepository.voteSimpMusicTranslatedLyrics(id, false).first()
+                lyricsCanvasRepository.voteSimplayerTranslatedLyrics(id, false).first()
             } else {
-                lyricsCanvasRepository.voteSimpMusicLyrics(id, false).first()
+                lyricsCanvasRepository.voteSimplayerLyrics(id, false).first()
             }
         }
     }
@@ -1754,7 +1754,7 @@ class SharedViewModel(
         duration: Int, // 0 if translated lyrics
         inputLyrics: Lyrics?,
         isTranslatedLyrics: Boolean,
-        lyricsProvider: LyricsProvider = LyricsProvider.SIMPMUSIC,
+        lyricsProvider: LyricsProvider = LyricsProvider.SIMPLAYER,
         isPicked: Boolean = false, // the user chose them in Find other lyrics
         contribute: Boolean = true, // false while better ones may still come, and for a pick already contributed
     ) {
@@ -1852,21 +1852,21 @@ class SharedViewModel(
                             dataStoreManager.translationLanguage.first(),
                         )
                         log("Removed out-of-sync translated lyrics for $videoId")
-                        val simpMusicLyricsId = lyrics.simpMusicLyrics?.id
-                        if (lyricsProvider == LyricsProvider.SIMPMUSIC && !simpMusicLyricsId.isNullOrEmpty()) {
+                        val simplayerLyricsId = lyrics.simplayerLyrics?.id
+                        if (lyricsProvider == LyricsProvider.SIMPLAYER && !simplayerLyricsId.isNullOrEmpty()) {
                             viewModelScope.launch {
                                 lyricsCanvasRepository
-                                    .voteSimpMusicTranslatedLyrics(
-                                        translatedLyricsId = simpMusicLyricsId,
+                                    .voteSimplayerTranslatedLyrics(
+                                        translatedLyricsId = simplayerLyricsId,
                                         false,
                                     ).collectLatest {
                                         when (it) {
                                             is Resource.Error -> {
-                                                Logger.w(tag, "Vote SimpMusic Translated Lyrics Error ${it.message}")
+                                                Logger.w(tag, "Vote Simplayer Translated Lyrics Error ${it.message}")
                                             }
 
                                             is Resource.Success -> {
-                                                Logger.d(tag, "Vote SimpMusic Translated Lyrics Success")
+                                                Logger.d(tag, "Vote Simplayer Translated Lyrics Success")
                                             }
                                         }
                                     }
@@ -1880,21 +1880,21 @@ class SharedViewModel(
             }
         }
 
-        val shouldSendLyricsToSimpMusic =
+        val shouldSendLyricsToSimplayer =
             runBlocking {
                 dataStoreManager.helpBuildLyricsDatabase.first() == TRUE
             } &&
                 contribute &&
-                lyricsProvider != LyricsProvider.SIMPMUSIC
+                lyricsProvider != LyricsProvider.SIMPLAYER
         if (_nowPlayingState.value?.songEntity?.videoId == videoId) {
             val track = _nowPlayingState.value?.track
             when (isTranslatedLyrics) {
                 true -> {
-                    if (lyricsProvider == LyricsProvider.SIMPMUSIC) {
+                    if (lyricsProvider == LyricsProvider.SIMPLAYER) {
                         _translatedVoteState.value =
                             VoteData(
-                                id = lyrics.simpMusicLyrics?.id ?: "",
-                                vote = lyrics.simpMusicLyrics?.vote ?: 0,
+                                id = lyrics.simplayerLyrics?.id ?: "",
+                                vote = lyrics.simplayerLyrics?.vote ?: 0,
                                 state = VoteState.Idle,
                             )
                     }
@@ -1906,10 +1906,10 @@ class SharedViewModel(
                                 ),
                         )
                     }
-                    if (shouldSendLyricsToSimpMusic && track != null) {
+                    if (shouldSendLyricsToSimplayer && track != null) {
                         viewModelScope.launch {
                             lyricsCanvasRepository
-                                .insertSimpMusicTranslatedLyrics(
+                                .insertSimplayerTranslatedLyrics(
                                     dataStoreManager,
                                     track,
                                     lyrics,
@@ -1917,11 +1917,11 @@ class SharedViewModel(
                                 ).collect {
                                     when (it) {
                                         is Resource.Error -> {
-                                            log("Insert SimpMusic Translated Lyrics Error ${it.message}", LogLevel.WARN)
+                                            log("Insert Simplayer Translated Lyrics Error ${it.message}", LogLevel.WARN)
                                         }
 
                                         is Resource.Success -> {
-                                            log("Insert SimpMusic Translated Lyrics Success")
+                                            log("Insert Simplayer Translated Lyrics Success")
                                         }
                                     }
                                 }
@@ -1930,11 +1930,11 @@ class SharedViewModel(
                 }
 
                 false -> {
-                    if (lyricsProvider == LyricsProvider.SIMPMUSIC) {
+                    if (lyricsProvider == LyricsProvider.SIMPLAYER) {
                         _lyricsVoteState.value =
                             VoteData(
-                                id = lyrics.simpMusicLyrics?.id ?: "",
-                                vote = lyrics.simpMusicLyrics?.vote ?: 0,
+                                id = lyrics.simplayerLyrics?.id ?: "",
+                                vote = lyrics.simplayerLyrics?.vote ?: 0,
                                 state = VoteState.Idle,
                             )
                     }
@@ -1960,10 +1960,10 @@ class SharedViewModel(
                             ),
                         )
                     }
-                    if (shouldSendLyricsToSimpMusic && track != null) {
+                    if (shouldSendLyricsToSimplayer && track != null) {
                         viewModelScope.launch {
                             lyricsCanvasRepository
-                                .insertSimpMusicLyrics(
+                                .insertSimplayerLyrics(
                                     dataStoreManager,
                                     track,
                                     duration,
@@ -1971,11 +1971,11 @@ class SharedViewModel(
                                 ).collect {
                                     when (it) {
                                         is Resource.Error -> {
-                                            Logger.w(tag, "Insert SimpMusic Lyrics Error ${it.message}")
+                                            Logger.w(tag, "Insert Simplayer Lyrics Error ${it.message}")
                                         }
 
                                         is Resource.Success -> {
-                                            Logger.d(tag, "Insert SimpMusic Lyrics Success")
+                                            Logger.d(tag, "Insert Simplayer Lyrics Success")
                                         }
                                     }
                                 }
@@ -2118,7 +2118,7 @@ class SharedViewModel(
         duration: Int,
     ): Flow<Resource<Lyrics>> =
         when (source) {
-            LyricsSource.SIMPMUSIC -> lyricsCanvasRepository.getSimpMusicLyrics(song.videoId)
+            LyricsSource.SIMPLAYER -> lyricsCanvasRepository.getSimplayerLyrics(song.videoId)
 
             LyricsSource.SPOTIFY ->
                 lyricsCanvasRepository.getSpotifyLyrics(
@@ -2163,8 +2163,8 @@ class SharedViewModel(
         lyricsTranslations.values.removeAll { it.isCompleted }
         lyricsTranslations[videoId] =
             viewModelScope.launch {
-                if (provider == LyricsProvider.SIMPMUSIC) {
-                    getSimpMusicTranslatedLyrics(videoId, lyrics)
+                if (provider == LyricsProvider.SIMPLAYER) {
+                    getSimplayerTranslatedLyrics(videoId, lyrics)
                 } else {
                     getAITranslationLyrics(videoId, lyrics)
                 }
@@ -2177,25 +2177,25 @@ class SharedViewModel(
         provider: LyricsProvider,
     ): Boolean = id?.let { lyricsCanvasRepository.isLyricsDeleted(videoId, provider.name, it) } == true
 
-    private suspend fun getSimpMusicTranslatedLyrics(
+    private suspend fun getSimplayerTranslatedLyrics(
         videoId: String,
         lyrics: Lyrics,
     ) {
         val translationLanguage =
             dataStoreManager.translationLanguage.first()
-        lyricsCanvasRepository.getSimpMusicTranslatedLyrics(videoId, translationLanguage).collectLatest { response ->
+        lyricsCanvasRepository.getSimplayerTranslatedLyrics(videoId, translationLanguage).collectLatest { response ->
             val data = response.data
             when (response) {
-                is Resource.Success if (data != null && !data.isDeleted(videoId, LyricsProvider.SIMPMUSIC)) -> {
+                is Resource.Success if (data != null && !data.isDeleted(videoId, LyricsProvider.SIMPLAYER)) -> {
                     // If SimpMusic translated lyrics are RICH_SYNCED (word-by-word),
                     // convert to LINE_SYNCED, downvote, and fallback to AI translation
                     if (data.syncType == "RICH_SYNCED") {
-                        Logger.w(tag, "SimpMusic translated lyrics are RICH_SYNCED, downvoting and falling back to AI")
-                        val simpMusicLyricsId = data.simpMusicLyrics?.id
-                        if (!simpMusicLyricsId.isNullOrEmpty()) {
+                        Logger.w(tag, "Simplayer translated lyrics are RICH_SYNCED, downvoting and falling back to AI")
+                        val simplayerLyricsId = data.simplayerLyrics?.id
+                        if (!simplayerLyricsId.isNullOrEmpty()) {
                             viewModelScope.launch {
                                 lyricsCanvasRepository
-                                    .voteSimpMusicTranslatedLyrics(simpMusicLyricsId, false)
+                                    .voteSimplayerTranslatedLyrics(simplayerLyricsId, false)
                                     .collectLatest { voteResult ->
                                         when (voteResult) {
                                             is Resource.Error -> Logger.w(tag, "Downvote RICH_SYNCED translated lyrics error: ${voteResult.message}")
@@ -2207,19 +2207,19 @@ class SharedViewModel(
                         // Fallback to AI translation
                         getAITranslationLyrics(videoId, lyrics)
                     } else {
-                        Logger.d(tag, "Get SimpMusic Translated Lyrics Success")
+                        Logger.d(tag, "Get Simplayer Translated Lyrics Success")
                         updateLyrics(
                             videoId,
                             0,
                             data,
                             true,
-                            LyricsProvider.SIMPMUSIC,
+                            LyricsProvider.SIMPLAYER,
                         )
                     }
                 }
 
                 else -> {
-                    Logger.d(tag, "Get SimpMusic Translated Lyrics Error: ${response.message}")
+                    Logger.d(tag, "Get Simplayer Translated Lyrics Error: ${response.message}")
                     getAITranslationLyrics(
                         videoId,
                         lyrics,
@@ -2582,10 +2582,10 @@ class SharedViewModel(
     fun voteLyrics(upvote: Boolean) {
         val lyricsData = _nowPlayingScreenData.value.lyricsData
         val lyricsProvider = lyricsData?.lyricsProvider
-        val simpMusicLyricsId = lyricsData?.lyrics?.simpMusicLyrics?.id ?: return
+        val simplayerLyricsId = lyricsData?.lyrics?.simplayerLyrics?.id ?: return
 
-        if (lyricsProvider != LyricsProvider.SIMPMUSIC || simpMusicLyricsId.isEmpty()) {
-            Logger.w(tag, "Cannot vote: not a SimpMusic lyrics or missing ID")
+        if (lyricsProvider != LyricsProvider.SIMPLAYER || simplayerLyricsId.isEmpty()) {
+            Logger.w(tag, "Cannot vote: not a Simplayer lyrics or missing ID")
             return
         }
 
@@ -2596,13 +2596,13 @@ class SharedViewModel(
                 )
             }
             lyricsCanvasRepository
-                .voteSimpMusicLyrics(
-                    lyricsId = simpMusicLyricsId,
+                .voteSimplayerLyrics(
+                    lyricsId = simplayerLyricsId,
                     upvote = upvote,
                 ).collectLatest { result ->
                     when (result) {
                         is Resource.Error -> {
-                            Logger.w(tag, "Vote SimpMusic Lyrics Error ${result.message}")
+                            Logger.w(tag, "Vote Simplayer Lyrics Error ${result.message}")
                             _lyricsVoteState.update {
                                 it?.copy(
                                     state = VoteState.Error(result.message ?: "Unknown error"),
@@ -2611,7 +2611,7 @@ class SharedViewModel(
                         }
 
                         is Resource.Success -> {
-                            Logger.d(tag, "Vote SimpMusic Lyrics Success")
+                            Logger.d(tag, "Vote Simplayer Lyrics Success")
                             _lyricsVoteState.update {
                                 it?.copy(
                                     state = VoteState.Success(upvote),
@@ -2637,10 +2637,10 @@ class SharedViewModel(
     fun voteTranslatedLyrics(upvote: Boolean) {
         val translatedLyrics = _nowPlayingScreenData.value.lyricsData?.translatedLyrics
         val lyricsProvider = translatedLyrics?.second
-        val simpMusicLyricsId = translatedLyrics?.first?.simpMusicLyrics?.id ?: return
+        val simplayerLyricsId = translatedLyrics?.first?.simplayerLyrics?.id ?: return
 
-        if (lyricsProvider != LyricsProvider.SIMPMUSIC || simpMusicLyricsId.isEmpty()) {
-            Logger.w(tag, "Cannot vote: not a SimpMusic translated lyrics or missing ID")
+        if (lyricsProvider != LyricsProvider.SIMPLAYER || simplayerLyricsId.isEmpty()) {
+            Logger.w(tag, "Cannot vote: not a Simplayer translated lyrics or missing ID")
             return
         }
 
@@ -2651,13 +2651,13 @@ class SharedViewModel(
                 )
             }
             lyricsCanvasRepository
-                .voteSimpMusicTranslatedLyrics(
-                    translatedLyricsId = simpMusicLyricsId,
+                .voteSimplayerTranslatedLyrics(
+                    translatedLyricsId = simplayerLyricsId,
                     upvote = upvote,
                 ).collectLatest { result ->
                     when (result) {
                         is Resource.Error -> {
-                            Logger.w(tag, "Vote SimpMusic Translated Lyrics Error ${result.message}")
+                            Logger.w(tag, "Vote Simplayer Translated Lyrics Error ${result.message}")
                             _translatedVoteState.update {
                                 it?.copy(
                                     state = VoteState.Error(result.message ?: "Unknown error"),
@@ -2666,7 +2666,7 @@ class SharedViewModel(
                         }
 
                         is Resource.Success -> {
-                            Logger.d(tag, "Vote SimpMusic Translated Lyrics Success")
+                            Logger.d(tag, "Vote Simplayer Translated Lyrics Success")
                             _translatedVoteState.update {
                                 it?.copy(
                                     state = VoteState.Success(upvote),
@@ -2727,7 +2727,7 @@ sealed class UIEvent {
 }
 
 enum class LyricsProvider {
-    SIMPMUSIC,
+    SIMPLAYER,
     YOUTUBE,
     SPOTIFY,
     LRCLIB,
@@ -2742,7 +2742,7 @@ enum class LyricsProvider {
 val LyricsSource.provider: LyricsProvider
     get() =
         when (this) {
-            LyricsSource.SIMPMUSIC -> LyricsProvider.SIMPMUSIC
+            LyricsSource.SIMPLAYER -> LyricsProvider.SIMPLAYER
             LyricsSource.SPOTIFY -> LyricsProvider.SPOTIFY
             LyricsSource.LRCLIB -> LyricsProvider.LRCLIB
             LyricsSource.BETTER_LYRICS -> LyricsProvider.BETTER_LYRICS

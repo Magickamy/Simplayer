@@ -8,7 +8,7 @@ plugins {
 
 kotlin {
     android {
-        namespace = "org.simpmusic.autoeq"
+        namespace = "org.simplayer.autoeq"
         compileSdk {
             version = release(37) { minorApiLevel = 2 }
         }

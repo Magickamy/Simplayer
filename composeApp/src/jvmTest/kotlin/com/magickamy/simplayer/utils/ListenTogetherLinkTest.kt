@@ -30,7 +30,7 @@ class ListenTogetherLinkTest {
 
     @Test
     fun findsTheLinkInsideTheShareMessage() {
-        val message = "Join my SimpMusic room with code ABCD1234\n${listenTogetherLink("ABCD1234")}"
+        val message = "Join my Simplayer room with code ABCD1234\n${listenTogetherLink("ABCD1234")}"
         assertEquals("ABCD1234", roomCodeFromText(message))
     }
 
@@ -40,7 +40,7 @@ class ListenTogetherLinkTest {
         assertNull(roomCodeFromText("https://evil.example/listen?code=ABCD1234"))
         assertNull(roomCodeFromText("https://music.youtube.com/watch?code=ABCD1234"))
         assertNull(roomCodeFromText("http://metrolist.cc/listen?code=ABCD1234"))
-        assertNull(roomCodeFromText("simpmusic://watch?code=ABCD1234"))
+        assertNull(roomCodeFromText("simplayer://watch?code=ABCD1234"))
         assertNull(roomCodeFromText("wordbyword://listen-together?code=ABCD1234"))
     }
 
@@ -50,9 +50,9 @@ class ListenTogetherLinkTest {
         assertNull(roomCodeFromText("ABC123"))
         assertNull(roomCodeFromText("ABCD12345"))
         assertNull(roomCodeFromText("ABCD-123"))
-        assertNull(roomCodeFromText("simpmusic://listen-together"))
-        assertNull(roomCodeFromText("simpmusic://listen-together?code=ABC"))
-        assertNull(roomCodeFromText("simpmusic://listen-together?code=ABCD%201234"))
+        assertNull(roomCodeFromText("simplayer://listen-together"))
+        assertNull(roomCodeFromText("simplayer://listen-together?code=ABC"))
+        assertNull(roomCodeFromText("simplayer://listen-together?code=ABCD%201234"))
         assertNull(roomCodeFromText("not a uri :// at all"))
     }
 

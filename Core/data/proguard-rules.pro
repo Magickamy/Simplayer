@@ -132,9 +132,9 @@
 -keep class com.maxrave.kotlinytmusicscraper.pages.** { *; }
 -keep class com.maxrave.kotlinytmusicscraper.utils.** { *; }
 
--keep class org.simpmusic.lyrics.parser.** { *; }
--keep class org.simpmusic.lyrics.models.** { *; }
--keep class com.simpmusic.lyrics.parser.** { *; }
+-keep class org.simplayer.lyrics.parser.** { *; }
+-keep class org.simplayer.lyrics.models.** { *; }
+-keep class com.simplayer.lyrics.parser.** { *; }
 
 -dontwarn com.maxrave.kotlinytmusicscraper.YouTube$SearchFilter$Companion
 -dontwarn com.maxrave.kotlinytmusicscraper.YouTube$SearchFilter
@@ -159,12 +159,12 @@
 -dontwarn com.maxrave.spotify.model.response.spotify.search.SpotifySearchResponse$Data$Search
 -dontwarn com.maxrave.spotify.model.response.spotify.search.SpotifySearchResponse$Data
 -dontwarn com.maxrave.spotify.model.response.spotify.search.SpotifySearchResponse
--dontwarn org.simpmusic.aiservice.AIHost
--dontwarn org.simpmusic.aiservice.AiClient
--dontwarn org.simpmusic.lyrics.SimpMusicLyricsClient
--dontwarn org.simpmusic.lyrics.domain.Lyrics$LyricsX$Line
--dontwarn org.simpmusic.lyrics.domain.Lyrics$LyricsX
--dontwarn org.simpmusic.lyrics.domain.Lyrics
+-dontwarn org.simplayer.aiservice.AIHost
+-dontwarn org.simplayer.aiservice.AiClient
+-dontwarn org.simplayer.lyrics.SimplayerLyricsClient
+-dontwarn org.simplayer.lyrics.domain.Lyrics$LyricsX$Line
+-dontwarn org.simplayer.lyrics.domain.Lyrics$LyricsX
+-dontwarn org.simplayer.lyrics.domain.Lyrics
 
 -keep class org.apache.commons.io.** { *; }
 

@@ -145,7 +145,7 @@
     <string name="developer_blog">Tərtibatçı bloqu</string>
     <string name="developer_blog_tagline">Tərtibat qeydləri, təlimatlar &amp; pərdəarxası</string>
     <string name="blog_promo_title">Tərtibatçıdan yenilik</string>
-    <string name="blog_promo_message">Simplayer bloqunu simpmusic.org-da yenicə açdım — Simplayer-in yaranma hekayəsini, musiqi texnologiyaları haqqında dərin yazıları və mühəndislik qeydlərini paylaşıram. Maraqlıdırsa, oxu ✨</string>
+    <string name="blog_promo_message">Simplayer bloqunu simplayer.org-da yenicə açdım — Simplayer-in yaranma hekayəsini, musiqi texnologiyaları haqqında dərin yazıları və mühəndislik qeydlərini paylaşıram. Maraqlıdırsa, oxu ✨</string>
     <string name="visit_blog">Bloqa keç</string>
     <string name="paypal">PayPal</string>
     <string name="title">Başlıq</string>
@@ -537,8 +537,8 @@
     <string name="other_version">Digər versiya</string>
     <string name="later">Sonra</string>
     <string name="give_a_star">Ulduz ver</string>
-    <string name="enjoying_simpmusic">Simplayer xoşuna gəlir</string>
-    <string name="if_you_enjoy_using_simpmusic_star_simpmusic_on_github_or_leave_a_review_on">Simplayer xoşuna gəlirsə, GitHub-da Simplayer-ə ulduz ver və ya rəy yaz:</string>
+    <string name="enjoying_simplayer">Simplayer xoşuna gəlir</string>
+    <string name="if_you_enjoy_using_simplayer_star_simplayer_on_github_or_leave_a_review_on">Simplayer xoşuna gəlirsə, GitHub-da Simplayer-ə ulduz ver və ya rəy yaz:</string>
     <string name="if_you_love_my_work_consider">"İşimi bəyənirsənsə, "</string>
     <string name="buying_me_a_coffee">mənə bir qəhvə al.</string>
     <string name="footguns_promo_title">Düşdüyüm bütün tələlər</string>
@@ -615,8 +615,8 @@
     <string name="contributor_name">Töhfəçinin adı</string>
     <string name="contributor_email">Töhfəçinin e-poçtu</string>
     <string name="anonymous">Anonim</string>
-    <string name="simpmusic_lyrics">Simplayer Lyrics</string>
-    <string name="lyrics_provider_simpmusic">Lirika Simplayer Lyrics tərəfindən təmin edilib</string>
+    <string name="simplayer_lyrics">Simplayer Lyrics</string>
+    <string name="lyrics_provider_simplayer">Lirika Simplayer Lyrics tərəfindən təmin edilib</string>
     <string name="backup_in_progress">Ehtiyat nüsxə çıxarılır</string>
     <string name="restore_in_progress">Bərpa edilir</string>
     <string name="backup_downloaded">Yüklənmiş məlumatların ehtiyat nüsxəsi</string>
@@ -780,7 +780,7 @@
     <string name="local_tracking_description">Dinləmə tarixçəni yerli verilənlər bazasında qeyd edir</string>
     <string name="blog_notification_title">Bloq yazısı bildirişləri</string>
     <string name="blog_notification_description">Yeni bloq yazısı dərc olunanda bildiriş al</string>
-    <string name="simpmusic_charts">Simplayer hit-paradları</string>
+    <string name="simplayer_charts">Simplayer hit-paradları</string>
     <string name="crossfading">Səlis keçid</string>
     <string name="your_320kbps_url">320kbps URL-in</string>
     <string name="your_320kbps_url_description">İşləkliyi yoxlayan xidmətdən işlək URL-in avtomatik seçilməsi üçün boş burax.</string>
@@ -814,7 +814,7 @@
     <string name="import_result_not_found">%1$d mahnı YouTube Music-də tapılmadı və çıxarıldı.</string>
     <string name="import_result_skipped">Mahnısı faylda olmadığı üçün %1$d qeyd keçildi.</string>
     <string name="import_failed">İdxal alınmadı</string>
-    <string name="import_invalid_file">Bu fayl etibarlı Simplayer idxal faylı deyil. Əvvəlcə kitabxananı simpmusic.org-da çevir.</string>
+    <string name="import_invalid_file">Bu fayl etibarlı Simplayer idxal faylı deyil. Əvvəlcə kitabxananı simplayer.org-da çevir.</string>
     <string name="analytics">Analitika</string>
     <string name="select_all">Hamısını seç</string>
     <string name="n_selected">%1$d seçildi</string>
@@ -1052,7 +1052,7 @@
     <string name="library_sync_logins_waiting">%1$s-in qəbul etməsi gözlənilir. Kompüterdə təsdiqlə.</string>
     <string name="library_sync_logins_declined">%1$s girişləri qəbul etmədi.</string>
     <string name="modified_build_title">Qeyri-rəsmi tətbiq</string>
-    <string name="modified_build_message">Başqası tərəfindən dəyişdirilmiş və ya yenidən paketlənmiş qeyri-rəsmi Simplayer nüsxəsindən istifadə edirsən. Ondan istifadə etmək olmaz. Rəsmi versiyanı simpmusic.org-dan yüklə.</string>
+    <string name="modified_build_message">Başqası tərəfindən dəyişdirilmiş və ya yenidən paketlənmiş qeyri-rəsmi Simplayer nüsxəsindən istifadə edirsən. Ondan istifadə etmək olmaz. Rəsmi versiyanı simplayer.org-dan yüklə.</string>
     <string name="taste_title">Musiqi zövqün necədir?</string>
     <string name="taste_invite">Qoy süni intellekt son 12 ayda dinlədiklərini oxuyub sənə desin.</string>
     <string name="taste_loading_title">Musiqi zövqün oxunur…</string>

@@ -39,14 +39,14 @@ actual fun createLibrarySyncDataStore(): DataStore<Preferences> =
         storage =
             ReadsWaitForWritesStorage(
                 FileStorage(PreferencesFileSerializer) {
-                    File(getHomeFolderPath(listOf(".simpmusic")), "library_sync.preferences_pb").absoluteFile
+                    File(getHomeFolderPath(listOf(".simplayer")), "library_sync.preferences_pb").absoluteFile
                 },
             ),
         // A file that cannot be read starts over unpaired instead of failing every synced write.
         corruptionHandler = ReplaceFileCorruptionHandler { emptyPreferences() },
     )
 
-actual fun syncBackupDirectory(): String = getHomeFolderPath(listOf(".simpmusic", "sync-backups"))
+actual fun syncBackupDirectory(): String = getHomeFolderPath(listOf(".simplayer", "sync-backups"))
 
 private const val BACKUP_TAG = "LibrarySync"
 private const val BACKUPS_KEPT = 3

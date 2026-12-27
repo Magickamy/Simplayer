@@ -80,8 +80,8 @@ import kotlinx.coroutines.suspendCancellableCoroutine
 object IosBackgroundWork {
     private const val TAG = "IosBackgroundWork"
     private const val REFRESH_TASK = "com.magickamy.simplayer.refresh"
-    private const val RELEASES_KEY = "simpmusic.lastReleaseCheck"
-    private const val BLOG_KEY = "simpmusic.lastBlogCheck"
+    private const val RELEASES_KEY = "simplayer.lastReleaseCheck"
+    private const val BLOG_KEY = "simplayer.lastBlogCheck"
     private const val RELEASES_EVERY_MS = 12L * 60 * 60 * 1000
     private const val BLOG_EVERY_MS = 24L * 60 * 60 * 1000
     private const val FEED_URL = "https://disabled.invalid/rss.xml"
@@ -240,7 +240,7 @@ object IosBackgroundWork {
                         } else {
                             "${ComposeResUtils.getResString(ComposeResUtils.StringType.NEW_ALBUMS)}: ${noti.album.joinToString { it.title }}"
                         }
-                    post("release-${noti.channelId}-${nowMs()}", noti.name, text, "simpmusic://notification")
+                    post("release-${noti.channelId}-${nowMs()}", noti.name, text, "simplayer://notification")
                     commonRepository.insertNotification(
                         NotificationEntity(
                             channelId = noti.channelId,
@@ -280,7 +280,7 @@ object IosBackgroundWork {
         val commonRepository = getKoin().get<CommonRepository>()
         val xml =
             HttpClient(getEngine()).use { client ->
-                client.get(FEED_URL) { header("User-Agent", "SimpMusic") }.bodyAsText()
+                client.get(FEED_URL) { header("User-Agent", "Simplayer") }.bodyAsText()
             }
         val nowMillis = nowMs()
         val seenSlugs = HashSet<String>()
@@ -358,7 +358,7 @@ object IosBackgroundWork {
         val formatter = NSDateFormatter()
         formatter.locale = NSLocale(localeIdentifier = "en_US_POSIX")
         formatter.dateFormat = "yyyyMMdd_HHmmss"
-        val file = "$folder/simpmusic_backup_${formatter.stringFromDate(NSDate())}.zip"
+        val file = "$folder/simplayer_backup_${formatter.stringFromDate(NSDate())}.zip"
         writeBackupZip(
             koin.get<CommonRepository>(),
             Uri.parse(NSURL.fileURLWithPath(file).absoluteString ?: return),
@@ -368,7 +368,7 @@ object IosBackgroundWork {
         val backups =
             (NSFileManager.defaultManager.contentsOfDirectoryAtPath(folder, null) ?: emptyList<Any?>())
                 .filterIsInstance<String>()
-                .filter { it.startsWith("simpmusic_backup_") && it.endsWith(".zip") }
+                .filter { it.startsWith("simplayer_backup_") && it.endsWith(".zip") }
                 .sortedDescending()
         if (maxFiles > 0) backups.drop(maxFiles).forEach { NSFileManager.defaultManager.removeItemAtPath("$folder/$it", null) }
         dataStore.setAutoBackupLastTime(now)
@@ -422,7 +422,7 @@ object IosBackgroundWork {
         ) {
             val url = didReceiveNotificationResponse.notification.request.content.userInfo["url"] as? String
             if (url != null) {
-                if (url.startsWith("simpmusic://")) {
+                if (url.startsWith("simplayer://")) {
                     handleIosUrl(url)
                 } else {
                     NSURL.URLWithString(url)?.let { platform.UIKit.UIApplication.sharedApplication.openURL(it, emptyMap<Any?, Any?>(), null) }

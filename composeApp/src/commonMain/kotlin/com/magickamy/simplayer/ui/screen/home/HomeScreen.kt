@@ -514,7 +514,7 @@ fun HomeScreen(
 //        )
 //    }
 
-    if (showReviewDialog) {
+    if (false && showReviewDialog) { // inactive
         ReviewDialog(
             onDismissRequest = {
                 sharedViewModel.onDoneReview(
@@ -531,7 +531,7 @@ fun HomeScreen(
         )
     }
 
-    if (showFootgunsDialog) {
+    if (false && showFootgunsDialog) { // inactive
         FootgunsStarDialog(
             onDismissRequest = {
                 // "Later" advances OPEN_APP_TIME, the same way the review and share-lyrics dialogs do.
@@ -548,7 +548,7 @@ fun HomeScreen(
         )
     }
 
-    if (showBlogPromoDialog) {
+    if (false && showBlogPromoDialog) { // inactive
         BlogPromoDialog(
             onDismissRequest = {
                 sharedViewModel.putString(BLOG_PROMO_KEY, "true")
@@ -668,7 +668,7 @@ fun HomeScreen(
                 val link = banner.link
                 when {
                     // The same router as links from the web and the widgets.
-                    link.startsWith("simpmusic://") -> {
+                    link.startsWith("simplayer://") -> {
                         runCatching { Uri.parse(link) }.getOrNull()?.let {
                             sharedViewModel.setIntent(GenericIntent(data = it))
                         }

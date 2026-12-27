@@ -25,7 +25,7 @@ if not args.device:
 if not args.device:
     parser.error("Boot an iOS simulator first")
 container = Path(simctl("get_app_container", args.device, "com.magickamy.simplayer", "data"))
-report = container / "Documents/SimpMusic/ios-playback-smoke.txt"
+report = container / "Documents/Simplayer/ios-playback-smoke.txt"
 report.unlink(missing_ok=True)
 url = args.url
 if not url:
@@ -35,8 +35,8 @@ if not url:
         audio.writeframes(b"".join(struct.pack("<h", int(900 * math.sin(2 * math.pi * 440 * i / 22050)))
                                   for i in range(22050 * 30)))
     url = fixture.as_uri()
-simctl("launch", "--terminate-running-process", "--stdout=/tmp/simpmusic-smoke.log",
-       "--stderr=/tmp/simpmusic-smoke-error.log", args.device, "com.magickamy.simplayer",
+simctl("launch", "--terminate-running-process", "--stdout=/tmp/simplayer-smoke.log",
+       "--stderr=/tmp/simplayer-smoke-error.log", args.device, "com.magickamy.simplayer",
        "--playback-smoke-test", url)
 for _ in range(90):
     if report.exists():
@@ -45,4 +45,4 @@ for _ in range(90):
             print(result, end="")
             sys.exit(0 if "RESULT PASS" in result else 1)
     time.sleep(1)
-sys.exit("No playback report after 90 seconds; inspect the simulator's /tmp/simpmusic-smoke*.log")
+sys.exit("No playback report after 90 seconds; inspect the simulator's /tmp/simplayer-smoke*.log")

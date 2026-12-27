@@ -75,14 +75,14 @@ import com.maxrave.kotlinytmusicscraper.models.response.NextResponse
 import com.maxrave.kotlinytmusicscraper.models.response.PipedResponse
 import com.maxrave.kotlinytmusicscraper.models.response.PlayerResponse
 import com.maxrave.kotlinytmusicscraper.models.response.SearchResponse
-import com.maxrave.kotlinytmusicscraper.models.response.SimpMusicChartResponse
+import com.maxrave.kotlinytmusicscraper.models.response.SimplayerChartResponse
 import com.maxrave.kotlinytmusicscraper.models.response.TidalSearchResponse
 import com.maxrave.kotlinytmusicscraper.models.response.TidalOAuthResponse
 import com.maxrave.kotlinytmusicscraper.models.response.RemoteConfig
 import com.maxrave.kotlinytmusicscraper.models.response.toLikeStatus
 import com.maxrave.kotlinytmusicscraper.models.response.toListAccountInfo
-import com.maxrave.kotlinytmusicscraper.models.simpmusic.FdroidResponse
-import com.maxrave.kotlinytmusicscraper.models.simpmusic.GithubResponse
+import com.maxrave.kotlinytmusicscraper.models.simplayer.FdroidResponse
+import com.maxrave.kotlinytmusicscraper.models.simplayer.GithubResponse
 import com.maxrave.kotlinytmusicscraper.models.sponsorblock.SkipSegments
 import com.maxrave.kotlinytmusicscraper.models.youtube.GhostResponse
 import com.maxrave.kotlinytmusicscraper.models.youtube.Transcript
@@ -2469,9 +2469,9 @@ class YouTube {
             ytMusic.removeFromLiked(mediaId).status.value
         }
 
-    suspend fun getSimpMusicChart() =
+    suspend fun getSimplayerChart() =
         runCatching {
-            ytMusic.getSimpMusicChart().body<SimpMusicChartResponse>()
+            ytMusic.getSimplayerChart().body<SimplayerChartResponse>()
         }
 
     /**

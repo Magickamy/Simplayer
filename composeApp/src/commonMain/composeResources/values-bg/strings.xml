@@ -537,8 +537,8 @@
     <string name="other_version">Друга версия</string>
     <string name="later">По-късно</string>
     <string name="give_a_star">Оцени</string>
-    <string name="enjoying_simpmusic">Доволни от Simplayer</string>
-    <string name="if_you_enjoy_using_simpmusic_star_simpmusic_on_github_or_leave_a_review_on">Оценете Simplayer в GitHub или оставете ревю ако сте доволни</string>
+    <string name="enjoying_simplayer">Доволни от Simplayer</string>
+    <string name="if_you_enjoy_using_simplayer_star_simplayer_on_github_or_leave_a_review_on">Оценете Simplayer в GitHub или оставете ревю ако сте доволни</string>
     <string name="if_you_love_my_work_consider">"Ако сте доволни от работата ми, моля помислете да "</string>
     <string name="buying_me_a_coffee">ме почерпите кафе.</string>
     <string name="footguns_promo_title">Всеки капан, в който съм падал</string>
@@ -615,8 +615,8 @@
     <string name="contributor_name">Име на сътрудника</string>
     <string name="contributor_email">Имейл на сътрудника</string>
     <string name="anonymous">Анонимен</string>
-    <string name="simpmusic_lyrics">Simplayer Lyrics</string>
-    <string name="lyrics_provider_simpmusic">Текст от Simplayer Lyrics</string>
+    <string name="simplayer_lyrics">Simplayer Lyrics</string>
+    <string name="lyrics_provider_simplayer">Текст от Simplayer Lyrics</string>
     <string name="backup_in_progress">Създаване на резервно копие</string>
     <string name="restore_in_progress">Възстановяване</string>
     <string name="backup_downloaded">Резервно копие на изтеглените данни</string>
@@ -780,7 +780,7 @@
     <string name="local_tracking_description">Записва историята ти на слушане в локалната база данни</string>
     <string name="blog_notification_title">Известия за публикации в блога</string>
     <string name="blog_notification_description">Получавай известие, когато излезе нова публикация в блога</string>
-    <string name="simpmusic_charts">Класации на Simplayer</string>
+    <string name="simplayer_charts">Класации на Simplayer</string>
     <string name="crossfading">Плавен преход</string>
     <string name="your_320kbps_url">Твоят URL за 320kbps</string>
     <string name="your_320kbps_url_description">Остави празно, за да се избере автоматично работещ URL от проверката за наличност.</string>

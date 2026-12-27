@@ -37,8 +37,8 @@ import com.maxrave.data.loginsync.LoginSyncStore
 import com.maxrave.domain.repository.LibrarySyncPhoneRepository
 import com.maxrave.domain.repository.LibrarySyncRepository
 import com.maxrave.domain.repository.LoginSyncSenderRepository
-import org.simpmusic.loginsync.LoginSyncClient
-import org.simpmusic.loginsync.PairedSyncClient
+import org.simplayer.loginsync.LoginSyncClient
+import org.simplayer.loginsync.PairedSyncClient
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob

@@ -71,4 +71,4 @@ fun String.isRadioMix(): Boolean = RADIO_MIX_ID_PREFIXES.any { startsWith(it) }
  * It starts with `RD` so [isEndlessQueueId] calls it what it is, a radio: the players extend it with
  * the radio of its last track once the list runs out, whether or not Endless queue is on.
  */
-const val REPLAY_MIX_PLAYLIST_ID = "RDSIMPMUSICREPLAY"
+const val REPLAY_MIX_PLAYLIST_ID = "RDSIMPLAYERREPLAY"

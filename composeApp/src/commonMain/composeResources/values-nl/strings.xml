@@ -537,8 +537,8 @@
     <string name="other_version">Andere versie</string>
     <string name="later">Later</string>
     <string name="give_a_star">Geef een ster</string>
-    <string name="enjoying_simpmusic">Vind je Simplayer leuk</string>
-    <string name="if_you_enjoy_using_simpmusic_star_simpmusic_on_github_or_leave_a_review_on">Als je Simplayer graag gebruikt, geef Simplayer dan een ster op GitHub of laat een review achter op</string>
+    <string name="enjoying_simplayer">Vind je Simplayer leuk</string>
+    <string name="if_you_enjoy_using_simplayer_star_simplayer_on_github_or_leave_a_review_on">Als je Simplayer graag gebruikt, geef Simplayer dan een ster op GitHub of laat een review achter op</string>
     <string name="if_you_love_my_work_consider">"Als je mijn werk waardeert, overweeg dan "</string>
     <string name="buying_me_a_coffee">een koffie voor me te kopen.</string>
     <string name="footguns_promo_title">Elke valkuil waar ik in trapte</string>
@@ -615,8 +615,8 @@
     <string name="contributor_name">Naam bijdrager</string>
     <string name="contributor_email">E-mail bijdrager</string>
     <string name="anonymous">Anoniem</string>
-    <string name="simpmusic_lyrics">Simplayer Lyrics</string>
-    <string name="lyrics_provider_simpmusic">Songteksten van Simplayer Lyrics</string>
+    <string name="simplayer_lyrics">Simplayer Lyrics</string>
+    <string name="lyrics_provider_simplayer">Songteksten van Simplayer Lyrics</string>
     <string name="backup_in_progress">Back-up bezig</string>
     <string name="restore_in_progress">Herstel bezig</string>
     <string name="backup_downloaded">Back-up van gedownloade gegevens</string>
@@ -780,7 +780,7 @@
     <string name="local_tracking_description">Houd je luistergeschiedenis bij in de lokale database</string>
     <string name="blog_notification_title">Meldingen voor blogberichten</string>
     <string name="blog_notification_description">Krijg een melding als er een nieuw blogbericht verschijnt</string>
-    <string name="simpmusic_charts">Simplayer-hitlijsten</string>
+    <string name="simplayer_charts">Simplayer-hitlijsten</string>
     <string name="crossfading">Crossfaden</string>
     <string name="your_320kbps_url">Je 320kbps-URL</string>
     <string name="your_320kbps_url_description">Laat leeg om automatisch een werkende URL van de uptime-checker te kiezen.</string>

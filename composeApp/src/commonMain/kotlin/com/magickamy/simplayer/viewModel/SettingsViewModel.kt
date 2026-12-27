@@ -68,9 +68,9 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.runBlocking
 import kotlinx.coroutines.withContext
 import org.koin.core.component.inject
-import org.simpmusic.lastfm.isLastfmAvailable
-import org.simpmusic.listenbrainz.ListenBrainzTokenCheck
-import org.simpmusic.listenbrainz.validateToken as validateListenBrainzToken
+import org.simplayer.lastfm.isLastfmAvailable
+import org.simplayer.listenbrainz.ListenBrainzTokenCheck
+import org.simplayer.listenbrainz.validateToken as validateListenBrainzToken
 import org.jetbrains.compose.resources.DrawableResource
 import org.jetbrains.compose.resources.getString as formatString
 import simplayer.composeapp.generated.resources.Res

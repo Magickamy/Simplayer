@@ -31,8 +31,8 @@ import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.runBlocking
 import org.koin.core.qualifier.named
 import org.koin.dsl.module
-import org.simpmusic.listentogether.ListenTogetherClient
-import org.simpmusic.listentogether.ListenTogetherSession
+import org.simplayer.listentogether.ListenTogetherClient
+import org.simplayer.listentogether.ListenTogetherSession
 
 /**
  * Listen Together lives for as long as the app does, not as long as its screen.
@@ -45,7 +45,7 @@ val listenTogetherModule =
     module {
         single {
             ListenTogetherClient(
-                clientVersion = "SimpMusic",
+                clientVersion = "Simplayer",
                 userAgent = get<AppIdentity>().userAgent,
                 // Read per connection attempt, so a server changed in settings applies next time.
                 serverUrl = {

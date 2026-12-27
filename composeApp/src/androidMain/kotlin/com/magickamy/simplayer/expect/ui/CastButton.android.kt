@@ -4,11 +4,11 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
-import org.simpmusic.cast.CastIconButton
-import org.simpmusic.cast.isCastAvailable
-import org.simpmusic.cast.rememberCastRoutes
-import org.simpmusic.cast.selectCastRoute
-import org.simpmusic.cast.stopCasting
+import org.simplayer.cast.CastIconButton
+import org.simplayer.cast.isCastAvailable
+import org.simplayer.cast.rememberCastRoutes
+import org.simplayer.cast.selectCastRoute
+import org.simplayer.cast.stopCasting
 
 @Composable
 actual fun PlatformCastButton(

@@ -537,8 +537,8 @@
     <string name="other_version">अन्य वर्ज़न</string>
     <string name="later">बाद में</string>
     <string name="give_a_star">एक सितारा दें</string>
-    <string name="enjoying_simpmusic">सिम्पम्यूजिक का आनंद ले रहे हैं</string>
-    <string name="if_you_enjoy_using_simpmusic_star_simpmusic_on_github_or_leave_a_review_on">यदि आपको सिम्पम्यूजिक का उपयोग करना अच्छा लगता है, तो गिटहब पर सिम्पम्यूजिक को स्टार करें या समीक्षा लिखें</string>
+    <string name="enjoying_simplayer">सिम्पम्यूजिक का आनंद ले रहे हैं</string>
+    <string name="if_you_enjoy_using_simplayer_star_simplayer_on_github_or_leave_a_review_on">यदि आपको सिम्पम्यूजिक का उपयोग करना अच्छा लगता है, तो गिटहब पर सिम्पम्यूजिक को स्टार करें या समीक्षा लिखें</string>
     <string name="if_you_love_my_work_consider">"अगर आपको मेरा काम पसंद आए, तो "</string>
     <string name="buying_me_a_coffee">मुझे एक कॉफ़ी देकर समर्थन करें।</string>
     <string name="footguns_promo_title">हर वह जाल जिसमें मैं फँसा</string>
@@ -615,8 +615,8 @@
     <string name="contributor_name">योगदानकर्ता नाम</string>
     <string name="contributor_email">योगदानकर्ता ईमेल</string>
     <string name="anonymous">अनाम</string>
-    <string name="simpmusic_lyrics">गीत Simplayer Lyrics द्वारा प्रदान किए गए</string>
-    <string name="lyrics_provider_simpmusic">गीत के बोल सिम्पम्यूज़िक लिरिक्स द्वारा प्रदान किए गए</string>
+    <string name="simplayer_lyrics">गीत Simplayer Lyrics द्वारा प्रदान किए गए</string>
+    <string name="lyrics_provider_simplayer">गीत के बोल सिम्पम्यूज़िक लिरिक्स द्वारा प्रदान किए गए</string>
     <string name="backup_in_progress">बैकप चल रहा है</string>
     <string name="restore_in_progress">पुनर्स्थापना प्रगति पर है</string>
     <string name="backup_downloaded">डाउनलोड किए गए डेटा का बैकअप लें</string>
@@ -780,7 +780,7 @@
     <string name="local_tracking_description">अपना सुनने का इतिहास स्थानीय डेटाबेस में दर्ज करें</string>
     <string name="blog_notification_title">ब्लॉग पोस्ट सूचनाएँ</string>
     <string name="blog_notification_description">नई ब्लॉग पोस्ट प्रकाशित होने पर सूचना पाएँ</string>
-    <string name="simpmusic_charts">Simplayer चार्ट</string>
+    <string name="simplayer_charts">Simplayer चार्ट</string>
     <string name="crossfading">क्रॉसफ़ेड हो रहा है</string>
     <string name="your_320kbps_url">आपका 320kbps URL</string>
     <string name="your_320kbps_url_description">अपटाइम जाँचकर्ता द्वारा किसी कार्यरत यूआरएल को अपने आप चुनने के लिए इसे खाली छोड़ें।</string>

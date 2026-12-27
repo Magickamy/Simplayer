@@ -3206,7 +3206,7 @@ fun SettingScreen(
                             if (updateChannel == DataStoreManager.FDROID) {
                                 "F-Droid"
                             } else {
-                                "SimpMusic GitHub Release"
+                                "Simplayer GitHub Release"
                             },
                         onClick = {
                             viewModel.setAlertData(
@@ -3217,7 +3217,7 @@ fun SettingScreen(
                                             listSelect =
                                                 listOf(
                                                     (updateChannel == DataStoreManager.FDROID) to "F-Droid",
-                                                    (updateChannel == DataStoreManager.GITHUB) to "SimpMusic GitHub Release",
+                                                    (updateChannel == DataStoreManager.GITHUB) to "Simplayer GitHub Release",
                                                 ),
                                         ),
                                     confirm =
@@ -3225,7 +3225,7 @@ fun SettingScreen(
                                             viewModel.setUpdateChannel(
                                                 when (state.selectOne?.getSelected()) {
                                                     "F-Droid" -> DataStoreManager.FDROID
-                                                    "SimpMusic GitHub Release" -> DataStoreManager.GITHUB
+                                                    "Simplayer GitHub Release" -> DataStoreManager.GITHUB
                                                     else -> DataStoreManager.GITHUB
                                                 },
                                             )
@@ -3259,20 +3259,6 @@ fun SettingScreen(
                     SettingItem(
                         title = stringResource(Res.string.developer_blog),
                         subtitle = stringResource(Res.string.developer_blog_tagline),
-                        onClick = {
-                            uriHandler.openUri("https://github.com/Magickamy/Simplayer")
-                        },
-                    )
-                    if (getPlatform() == Platform.Android || getPlatform() == Platform.iOS) {
-                        SettingItem(
-                            title = stringResource(Res.string.blog_notification_title),
-                            subtitle = stringResource(Res.string.blog_notification_description),
-                            switch = (blogNotificationEnabled to { viewModel.setBlogNotificationEnabled(it) }),
-                        )
-                    }
-                    SettingItem(
-                        title = stringResource(Res.string.buy_me_a_coffee),
-                        subtitle = stringResource(Res.string.donation),
                         onClick = {
                             uriHandler.openUri("https://github.com/Magickamy/Simplayer")
                         },

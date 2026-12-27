@@ -537,8 +537,8 @@
     <string name="other_version">Başka versiyon</string>
     <string name="later">Daha sonra</string>
     <string name="give_a_star">Yıldız bırak</string>
-    <string name="enjoying_simpmusic">Simplayer'in keyfini çıkarın</string>
-    <string name="if_you_enjoy_using_simpmusic_star_simpmusic_on_github_or_leave_a_review_on">Simplayer'i kullanmaktan hoşlanıyorsanız, GitHub'da Simplayer'i yıldızlayın veya</string>
+    <string name="enjoying_simplayer">Simplayer'in keyfini çıkarın</string>
+    <string name="if_you_enjoy_using_simplayer_star_simplayer_on_github_or_leave_a_review_on">Simplayer'i kullanmaktan hoşlanıyorsanız, GitHub'da Simplayer'i yıldızlayın veya</string>
     <string name="if_you_love_my_work_consider">"Eğer çalışmalarımı seviyorsanız"</string>
     <string name="buying_me_a_coffee">bana bir kavhe ısmarla.</string>
     <string name="footguns_promo_title">Düştüğüm her tuzak</string>
@@ -615,8 +615,8 @@
     <string name="contributor_name">Katkıda bulunanın adı</string>
     <string name="contributor_email">Katkıda bulunanın e-postası</string>
     <string name="anonymous">Anonim</string>
-    <string name="simpmusic_lyrics">Simplayer Şarkı Sözleri</string>
-    <string name="lyrics_provider_simpmusic">Şarkı sözleri Simplayer tarafından sağlanmıştır</string>
+    <string name="simplayer_lyrics">Simplayer Şarkı Sözleri</string>
+    <string name="lyrics_provider_simplayer">Şarkı sözleri Simplayer tarafından sağlanmıştır</string>
     <string name="backup_in_progress">Yedekleme devam ediyor</string>
     <string name="restore_in_progress">Geri yükleme devam ediyor</string>
     <string name="backup_downloaded">İndirilen verileri yedekleyin</string>
@@ -780,7 +780,7 @@
     <string name="local_tracking_description">Dinleme geçmişinizi yerel veritabanına kaydedin</string>
     <string name="blog_notification_title">Blog yazısı bildirimleri</string>
     <string name="blog_notification_description">Yeni bir blog yazısı yayımlandığında bildirim alın</string>
-    <string name="simpmusic_charts">Simplayer Listeleri</string>
+    <string name="simplayer_charts">Simplayer Listeleri</string>
     <string name="crossfading">Çapraz Geçiş</string>
     <string name="your_320kbps_url">320kbps URL'niz</string>
     <string name="your_320kbps_url_description">Çalışma süresi denetleyicisinden çalışan bir URL'nin otomatik seçilmesi için boş bırakın.</string>

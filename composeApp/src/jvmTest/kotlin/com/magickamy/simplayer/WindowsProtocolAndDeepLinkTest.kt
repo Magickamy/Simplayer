@@ -30,10 +30,10 @@ class WindowsProtocolAndDeepLinkTest {
     fun msixWindowsAppsPathSkipsRegistrationAndFlagsStaleHkcuForCleanup() {
         val msixPaths =
             listOf(
-                """C:\Program Files\WindowsApps\com.magickamy.simplayer_2.6.0.0_x64__abc123\SimpMusic.exe""",
-                """C:\Program Files\WindowsApps\com.magickamy.simplayer_2.6.0.0_x64__abc123\simpmusic.exe""",
-                "C:/Program Files/WindowsApps/com.magickamy.simplayer_2.6.0.0_x64__abc123/SimpMusic.exe",
-                "\"C:/Program Files/WindowsApps/com.magickamy.simplayer_2.6.0.0_x64__abc123/simpmusic.exe\"",
+                """C:\Program Files\WindowsApps\com.magickamy.simplayer_2.6.0.0_x64__abc123\Simplayer.exe""",
+                """C:\Program Files\WindowsApps\com.magickamy.simplayer_2.6.0.0_x64__abc123\simplayer.exe""",
+                "C:/Program Files/WindowsApps/com.magickamy.simplayer_2.6.0.0_x64__abc123/Simplayer.exe",
+                "\"C:/Program Files/WindowsApps/com.magickamy.simplayer_2.6.0.0_x64__abc123/simplayer.exe\"",
             )
 
         msixPaths.forEach { path ->
@@ -54,7 +54,7 @@ class WindowsProtocolAndDeepLinkTest {
 
     @Test
     fun devBuildAndJavaExeSkipRegistration() {
-        val standaloneExe = """C:\Users\Alice\AppData\Local\Programs\SimpMusic\SimpMusic.exe"""
+        val standaloneExe = """C:\Users\Alice\AppData\Local\Programs\Simplayer\Simplayer.exe"""
         assertEquals(
             ProtocolRegistrationDecision.SKIP_DEV_OR_JAVA,
             WindowsProtocolRegistrar.decideRegistration(standaloneExe, isDevBuild = true),
@@ -85,8 +85,8 @@ class WindowsProtocolAndDeepLinkTest {
     fun standaloneInstallerPathRegistersNormally() {
         val standalonePaths =
             listOf(
-                """C:\Users\Alice\AppData\Local\Programs\SimpMusic\SimpMusic.exe""",
-                """C:\Users\Alice\AppData\Local\Programs\SimpMusic\simpmusic.exe""",
+                """C:\Users\Alice\AppData\Local\Programs\Simplayer\Simplayer.exe""",
+                """C:\Users\Alice\AppData\Local\Programs\Simplayer\simplayer.exe""",
             )
 
         standalonePaths.forEach { path ->
@@ -104,15 +104,15 @@ class WindowsProtocolAndDeepLinkTest {
 
     @Test
     fun restoreRequestCarriesDiscordAndLastfmCallbacks() {
-        val dir = createTempDirectory("simpmusic-deeplink-test").toFile().also { tempDir = it }
-        val restoreRequest = File(dir, "simpmusic.restore_request").toPath()
+        val dir = createTempDirectory("simplayer-deeplink-test").toFile().also { tempDir = it }
+        val restoreRequest = File(dir, "simplayer.restore_request").toPath()
 
         val delivered = mutableListOf<GenericIntent>()
         DesktopDeepLinkHandler.listener = { intent -> delivered.add(intent) }
 
         // Second instance writes the link into its restore request; the running one reads it off
         // the request (watcher thread) and delivers it when the window is restored.
-        val discordUri = "simpmusic://discord-auth?code=abc&state=123"
+        val discordUri = "simplayer://discord-auth?code=abc&state=123"
         DesktopDeepLinkHandler.writePendingUri(restoreRequest, discordUri)
         DesktopDeepLinkHandler.readPendingUri(restoreRequest)
         DesktopDeepLinkHandler.consumePendingUri()
@@ -120,7 +120,7 @@ class WindowsProtocolAndDeepLinkTest {
 
         val discordData = delivered.single().data
         assertNotNull(discordData)
-        assertEquals("simpmusic", discordData.scheme)
+        assertEquals("simplayer", discordData.scheme)
         assertEquals("discord-auth", discordData.host)
         assertEquals("abc", discordData.getQueryParameter("code"))
         assertEquals("123", discordData.getQueryParameter("state"))

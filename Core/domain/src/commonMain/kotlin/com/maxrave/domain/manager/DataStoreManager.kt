@@ -835,7 +835,7 @@ interface DataStoreManager {
     }
 
     companion object Values {
-        const val SIMPMUSIC = "simpmusic"
+        const val SIMPLAYER = "simplayer"
 
         const val FDROID = "fdroid"
         const val GITHUB_FOSS_NIGHTLY = "github_foss_nightly"

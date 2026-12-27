@@ -9,7 +9,7 @@ plugins {
 
 kotlin {
     android {
-        namespace = "org.simpmusic.discord"
+        namespace = "org.simplayer.discord"
         compileSdk {
             version = release(37) { minorApiLevel = 2 }
         }

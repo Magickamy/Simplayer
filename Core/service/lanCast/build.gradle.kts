@@ -8,7 +8,7 @@ plugins {
 
 kotlin {
     android {
-        namespace = "org.simpmusic.lancast"
+        namespace = "org.simplayer.lancast"
         compileSdk {
             version = release(37) { minorApiLevel = 2 }
         }

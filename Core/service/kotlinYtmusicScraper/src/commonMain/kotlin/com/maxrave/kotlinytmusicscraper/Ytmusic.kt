@@ -662,7 +662,7 @@ class Ytmusic {
         parameter("prettyPrint", false)
     }
 
-    suspend fun getSimpMusicChart() =
+    suspend fun getSimplayerChart() =
         httpClient.get("https://disabled.invalid/api/playlists") {
             accept(ContentType.Application.Json)
             contentType(ContentType.Application.Json)

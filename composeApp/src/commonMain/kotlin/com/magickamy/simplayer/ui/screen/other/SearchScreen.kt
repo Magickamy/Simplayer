@@ -124,7 +124,7 @@ import com.magickamy.simplayer.ui.component.EndOfPage
 import com.magickamy.simplayer.ui.component.NowPlayingBottomSheet
 import com.magickamy.simplayer.ui.component.PlaylistFullWidthItems
 import com.magickamy.simplayer.ui.component.ShimmerSearchItem
-import com.magickamy.simplayer.ui.component.SimpMusicChartButton
+import com.magickamy.simplayer.ui.component.SimplayerChartButton
 import com.magickamy.simplayer.ui.component.SongFullWidthItems
 import com.magickamy.simplayer.ui.component.selection.SelectedSongsBottomSheet
 import com.magickamy.simplayer.ui.component.selection.SongSelectionTopAppBar
@@ -690,7 +690,7 @@ fun SearchScreen(
                                         textAlign = TextAlign.Center,
                                         modifier = Modifier.fillMaxWidth(),
                                     )
-                                    SimpMusicChartButton(
+                                    SimplayerChartButton(
                                         modifier = Modifier.padding(top = 10.dp),
                                     ) {
                                         uriHandler.openUri("https://disabled.invalid")

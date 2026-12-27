@@ -22,7 +22,7 @@ package com.maxrave.data.mediaservice
 import com.maxrave.domain.data.entities.SongEntity
 import com.maxrave.domain.repository.DiscordRepository
 import com.my.kizzy.DiscordRPC
-import org.simpmusic.discord.DiscordRpc
+import org.simplayer.discord.DiscordRpc
 
 /**
  * The Rich Presence connection a playback handler holds. A Full build talks to Discord through

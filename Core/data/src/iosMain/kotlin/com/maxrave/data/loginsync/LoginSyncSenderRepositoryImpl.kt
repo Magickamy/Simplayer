@@ -28,9 +28,9 @@ import kotlinx.coroutines.currentCoroutineContext
 import kotlinx.coroutines.job
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
-import org.simpmusic.loginsync.LoginSyncClient
-import org.simpmusic.loginsync.LoginSyncInvite
-import org.simpmusic.loginsync.LoginSyncTransportException
+import org.simplayer.loginsync.LoginSyncClient
+import org.simplayer.loginsync.LoginSyncInvite
+import org.simplayer.loginsync.LoginSyncTransportException
 import kotlin.concurrent.Volatile
 
 /** iOS: turns this device's sign-ins into a payload and hands it to the loginSync service. */

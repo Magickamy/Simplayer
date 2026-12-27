@@ -534,8 +534,8 @@
     <string name="other_version">他のバージョン</string>
     <string name="later">また今度</string>
     <string name="give_a_star">星マークを押す</string>
-    <string name="enjoying_simpmusic">Simplayerを楽しんでください</string>
-    <string name="if_you_enjoy_using_simpmusic_star_simpmusic_on_github_or_leave_a_review_on">Simplayerで楽しんでいたら、GitHubで星マークを押すか、ここにレビューを投稿してください:</string>
+    <string name="enjoying_simplayer">Simplayerを楽しんでください</string>
+    <string name="if_you_enjoy_using_simplayer_star_simplayer_on_github_or_leave_a_review_on">Simplayerで楽しんでいたら、GitHubで星マークを押すか、ここにレビューを投稿してください:</string>
     <string name="if_you_love_my_work_consider">"私のアプリを気に入ったら、 "</string>
     <string name="buying_me_a_coffee">コーヒーを一杯ご馳走してください。</string>
     <string name="footguns_promo_title">私が陥ったすべての罠</string>
@@ -612,8 +612,8 @@
     <string name="contributor_name">貢献者名</string>
     <string name="contributor_email">貢献者のメールアドレス</string>
     <string name="anonymous">匿名</string>
-    <string name="simpmusic_lyrics">Simplayer Lyrics</string>
-    <string name="lyrics_provider_simpmusic">Simplayer Lyricsが提供する歌詞</string>
+    <string name="simplayer_lyrics">Simplayer Lyrics</string>
+    <string name="lyrics_provider_simplayer">Simplayer Lyricsが提供する歌詞</string>
     <string name="backup_in_progress">バックアップ中</string>
     <string name="restore_in_progress">復元中</string>
     <string name="backup_downloaded">ダウンロードしたデータをバックアップする</string>
@@ -777,7 +777,7 @@
     <string name="local_tracking_description">再生履歴をローカルデータベースに記録しま す</string>
     <string name="blog_notification_title">ブログ投稿の通知</string>
     <string name="blog_notification_description">新しいブログ投稿が公開されたときに通知されます</string>
-    <string name="simpmusic_charts">Simplayer チャート</string>
+    <string name="simplayer_charts">Simplayer チャート</string>
     <string name="crossfading">クロスフェード</string>
     <string name="your_320kbps_url">320kbpsのURL</string>
     <string name="your_320kbps_url_description">アップタイムチェッカーから作業中の URL を自動的に選択するには、空白のままにします。</string>
@@ -811,7 +811,7 @@
     <string name="import_result_not_found">%1$d曲がYouTube Musicで見つからなかったため、除外されました。</string>
     <string name="import_result_skipped">曲がファイルに存在しなかったため、%1$d件の項目をスキップしました。</string>
     <string name="import_failed">インポートに失敗しました</string>
-    <string name="import_invalid_file">このファイルは有効なSimplayerインポートファイルではありません。まず、simpmusic.orgでライブラリを変換してください。</string>
+    <string name="import_invalid_file">このファイルは有効なSimplayerインポートファイルではありません。まず、simplayer.orgでライブラリを変換してください。</string>
     <string name="analytics">統計</string>
     <string name="select_all">すべて選択</string>
     <string name="n_selected">%1$d件選択済み</string>

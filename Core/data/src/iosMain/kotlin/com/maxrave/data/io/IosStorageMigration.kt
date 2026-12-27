@@ -46,7 +46,7 @@ fun migrateIosStorage() {
     val documents = documentsDirectory().toPath()
     val appData = appDataDirectory().toPath()
     // Before the SimpMusic folder moves, so the backups stay where the user can see them.
-    move(fs, documents / "SimpMusic" / "backups", documents / IOS_BACKUP_FOLDER)
+    move(fs, documents / "Simplayer" / "backups", documents / IOS_BACKUP_FOLDER)
     for (item in fs.listOrNull(documents).orEmpty()) {
         val name = item.name
         val private =
@@ -54,7 +54,7 @@ fun migrateIosStorage() {
                 name.startsWith("$DB_NAME-") ||
                 name.endsWith(".preferences_pb") ||
                 name == "sync-backups" ||
-                name == "SimpMusic"
+                name == "Simplayer"
         if (private) move(fs, item, appData / name)
     }
 }

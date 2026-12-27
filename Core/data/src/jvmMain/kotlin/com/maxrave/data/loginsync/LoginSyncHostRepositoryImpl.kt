@@ -35,8 +35,8 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withContext
-import org.simpmusic.loginsync.LoginSyncServer
-import org.simpmusic.loginsync.reachableAddresses
+import org.simplayer.loginsync.LoginSyncServer
+import org.simplayer.loginsync.reachableAddresses
 
 private const val TAG = "LoginSyncHost"
 

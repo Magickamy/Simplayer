@@ -19,7 +19,7 @@
 
 package com.maxrave.data.di.loader
 
-import com.simpmusic.media_jvm.di.loadDesktopPlayerModule
+import com.simplayer.media_jvm.di.loadDesktopPlayerModule
 import com.maxrave.data.browserlogin.BrowserLoginRepositoryImpl
 import com.maxrave.data.librarysync.LibrarySyncHostRepositoryImpl
 import com.maxrave.data.librarysync.SyncApplier

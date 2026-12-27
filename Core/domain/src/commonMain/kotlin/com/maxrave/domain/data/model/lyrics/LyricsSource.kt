@@ -25,7 +25,7 @@ enum class LyricsSource(
     /** Whether it can time single words, for at least part of its songs. */
     val hasWordTimes: Boolean,
 ) {
-    SIMPMUSIC("simpmusic", true),
+    SIMPLAYER("simplayer", true),
     SPOTIFY("spotify", false),
     LRCLIB("lrclib", true),
     BETTER_LYRICS("better_lyrics", true),
@@ -44,7 +44,7 @@ data class LyricsSourceSetting(
 /** Reads and writes the user's list as settings keep it: `simpmusic:1,lrclib:0,…`, in order. */
 object LyricsSourceOrder {
     /** The four a user could pick as the main provider before there was a list. */
-    private val MAIN_PROVIDERS = listOf(LyricsSource.SIMPMUSIC, LyricsSource.YOUTUBE, LyricsSource.LRCLIB, LyricsSource.BETTER_LYRICS)
+    private val MAIN_PROVIDERS = listOf(LyricsSource.SIMPLAYER, LyricsSource.YOUTUBE, LyricsSource.LRCLIB, LyricsSource.BETTER_LYRICS)
 
     /**
      * The list in [stored]. Someone who never changed it gets the [mainProvider] they had picked on top and
@@ -58,7 +58,7 @@ object LyricsSourceOrder {
         mainProvider: String,
         spotifyOn: Boolean,
     ): List<LyricsSourceSetting> {
-        val main = LyricsSource.entries.firstOrNull { it.id == mainProvider } ?: LyricsSource.SIMPMUSIC
+        val main = LyricsSource.entries.firstOrNull { it.id == mainProvider } ?: LyricsSource.LRCLIB
         val known =
             stored
                 .orEmpty()
@@ -68,9 +68,11 @@ object LyricsSourceOrder {
                         .firstOrNull { it.id == row.substringBefore(':').trim() }
                         ?.let { LyricsSourceSetting(it, row.substringAfter(':', "").trim() == "1") }
                 }.distinctBy { it.source }
+                .filter { it.source != LyricsSource.SIMPLAYER } // server removed
         val untouched = known.isEmpty()
         val added =
             LyricsSource.entries
+                .filter { it != LyricsSource.SIMPLAYER }
                 .filter { source -> known.none { it.source == source } }
                 .sortedByDescending { untouched && it == main }
                 .map { LyricsSourceSetting(it, enabled = it != LyricsSource.YOUTUBE || (untouched && it == main)) }

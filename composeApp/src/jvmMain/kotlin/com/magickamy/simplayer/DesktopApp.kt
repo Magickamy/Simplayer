@@ -82,8 +82,8 @@ import org.koin.core.context.loadKoinModules
 import org.koin.core.context.startKoin
 import org.koin.java.KoinJavaComponent.inject
 import org.koin.mp.KoinPlatform.getKoin
-import org.simpmusic.discord.configDiscord
-import org.simpmusic.lastfm.configLastfm
+import org.simplayer.discord.configDiscord
+import org.simplayer.lastfm.configLastfm
 import simplayer.composeapp.generated.resources.Res
 import simplayer.composeapp.generated.resources.app_name
 import simplayer.composeapp.generated.resources.circle_app_icon
@@ -232,7 +232,7 @@ fun runDesktopApp(args: Array<String> = emptyArray()) {
         return
     }
     // Past the guard on purpose: a second instance must not open the same log files.
-    Logger.enableFileLogging(getHomeFolderPath(listOf(".simpmusic", "logs")))
+    Logger.enableFileLogging(getHomeFolderPath(listOf(".simplayer", "logs")))
 
     // First instance only: deliver our own deep link (non-macOS passes URI via args).
     if (!isMacOS) {
@@ -250,7 +250,7 @@ fun runDesktopApp(args: Array<String> = emptyArray()) {
                 versionName = BuildKonfig.versionName,
                 platform = "${System.getProperty("os.name")} ${System.getProperty("os.version")}",
                 // Set by desktopApp's JavaExec tasks (run, hotRunJvm); a packaged install never has it.
-                isDevBuild = System.getProperty("simpmusic.dev") == "true",
+                isDevBuild = System.getProperty("simplayer.dev") == "true",
             ),
         )
         loadKoinModules(viewModelModule)
@@ -271,9 +271,9 @@ fun runDesktopApp(args: Array<String> = emptyArray()) {
         val installationId = machineId()
         Sentry.init { options ->
             options.dsn = BuildKonfig.sentryDsn
-            options.release = "simpmusic-desktop@${VersionManager.getVersionName()}"
+            options.release = "simplayer-desktop@${VersionManager.getVersionName()}"
             // Runs started by desktopApp's JavaExec tasks (run, hotRunJvm) carry -Dsimpmusic.dev=true, as AppIdentity reads above.
-            options.environment = if (System.getProperty("simpmusic.dev") == "true") "development" else "production"
+            options.environment = if (System.getProperty("simplayer.dev") == "true") "development" else "production"
             options.setDiagnosticLevel(SentryLevel.ERROR)
             options.distinctId = installationId
             options.isSendDefaultPii = true
@@ -654,7 +654,7 @@ private fun machineId(): String? {
 /** A random id written once to ~/.simpmusic/installation_id, so a machine whose OS gives no id still has one. Null only if the file cannot be written. */
 private fun storedInstallationId(): String? =
     runCatching {
-        val file = File(getHomeFolderPath(listOf(".simpmusic")), "installation_id")
+        val file = File(getHomeFolderPath(listOf(".simplayer")), "installation_id")
         file.takeIf { it.exists() }?.readText()?.trim()?.takeIf { it.isNotEmpty() }
             ?: UUID.randomUUID().toString().also {
                 file.parentFile?.mkdirs()

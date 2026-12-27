@@ -13,8 +13,8 @@ import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.Job
-import org.simpmusic.lastfm.authorizeUrl
-import org.simpmusic.lastfm.completeLogin
+import org.simplayer.lastfm.authorizeUrl
+import org.simplayer.lastfm.completeLogin
 
 class LogInViewModel(
     private val dataStoreManager: DataStoreManager,

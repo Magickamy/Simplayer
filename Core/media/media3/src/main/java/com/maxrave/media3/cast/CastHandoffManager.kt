@@ -41,9 +41,9 @@ import kotlinx.coroutines.delay
 import kotlinx.coroutines.isActive
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
-import org.simpmusic.cast.currentCastDeviceName
-import org.simpmusic.cast.isCastPlaybackFinished
-import org.simpmusic.cast.isGoogleCastSessionActive
+import org.simplayer.cast.currentCastDeviceName
+import org.simplayer.cast.isCastPlaybackFinished
+import org.simplayer.cast.isGoogleCastSessionActive
 
 /**
  * Owns the local ↔ Cast-receiver handoff.

@@ -534,8 +534,8 @@
     <string name="other_version">其他版本</string>
     <string name="later">稍后询问</string>
     <string name="give_a_star">给颗星星</string>
-    <string name="enjoying_simpmusic">享受Simplayer吧</string>
-    <string name="if_you_enjoy_using_simpmusic_star_simpmusic_on_github_or_leave_a_review_on">如果你喜欢Simplayer，别忘了在Github给Simplayer点星星或留好评</string>
+    <string name="enjoying_simplayer">享受Simplayer吧</string>
+    <string name="if_you_enjoy_using_simplayer_star_simplayer_on_github_or_leave_a_review_on">如果你喜欢Simplayer，别忘了在Github给Simplayer点星星或留好评</string>
     <string name="if_you_love_my_work_consider">"如果你喜欢我的工作，请考虑： "</string>
     <string name="buying_me_a_coffee">软件称心多雅意，薄酬一杯解劳辛。</string>
     <string name="footguns_promo_title">Every trap I fell into</string>
@@ -612,8 +612,8 @@
     <string name="contributor_name">贡献者名称</string>
     <string name="contributor_email">贡献者邮箱</string>
     <string name="anonymous">匿名</string>
-    <string name="simpmusic_lyrics">Simplayer 歌词</string>
-    <string name="lyrics_provider_simpmusic">歌词由 BetterLyrics 提供</string>
+    <string name="simplayer_lyrics">Simplayer 歌词</string>
+    <string name="lyrics_provider_simplayer">歌词由 BetterLyrics 提供</string>
     <string name="backup_in_progress">正在备份</string>
     <string name="restore_in_progress">正在还原</string>
     <string name="backup_downloaded">备份已下载数据</string>
@@ -778,7 +778,7 @@
     <string name="local_tracking_description">将您的收听历史记录到本地数据库</string>
     <string name="blog_notification_title">博客文章通知</string>
     <string name="blog_notification_description">在开发者发布新博文时接收通知</string>
-    <string name="simpmusic_charts">Simplayer 排行榜</string>
+    <string name="simplayer_charts">Simplayer 排行榜</string>
     <string name="crossfading">交叉淡入淡出</string>
     <string name="your_320kbps_url">您的 320kbps URL</string>
     <string name="your_320kbps_url_description">留空则由可用性检查程序自动选择一个有效的 URL。</string>
@@ -812,7 +812,7 @@
     <string name="import_result_not_found">有 %1$d 首歌曲未在 YouTube Music 上找到，已略过。</string>
     <string name="import_result_skipped">已跳过 %1$d 条目，因为文件中缺少相应的歌曲。</string>
     <string name="import_failed">导入失败</string>
-    <string name="import_invalid_file">此文件不是一个有效的 Simplayer 导入文件。请先在simpmusic.org转换您的库。</string>
+    <string name="import_invalid_file">此文件不是一个有效的 Simplayer 导入文件。请先在simplayer.org转换您的库。</string>
     <string name="analytics">分析</string>
     <string name="select_all">全选</string>
     <string name="n_selected">已选中 %1$d 项</string>
@@ -1050,7 +1050,7 @@
     <string name="library_sync_logins_waiting">正在等待 %1$s 接受。请在计算机上确认。</string>
     <string name="library_sync_logins_declined">%1$s 没有接受登录。</string>
     <string name="modified_build_title">非官方应用</string>
-    <string name="modified_build_message">您正在使用由他人修改或重新包装的 Simplayer的非正式副本。 无法使用。从simpmusic.org下载官方版本。</string>
+    <string name="modified_build_message">您正在使用由他人修改或重新包装的 Simplayer的非正式副本。 无法使用。从simplayer.org下载官方版本。</string>
     <string name="taste_title">分享你的音乐品味吧？</string>
     <string name="taste_invite">让AI 阅读你听歌的最后12个月并告诉你。</string>
     <string name="taste_loading_title">分享你的音乐品味……</string>

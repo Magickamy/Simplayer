@@ -543,8 +543,8 @@
     <string name="other_version">Інші версії</string>
     <string name="later">Пізніше</string>
     <string name="give_a_star">Дати зірку</string>
-    <string name="enjoying_simpmusic">Подобається Simplayer</string>
-    <string name="if_you_enjoy_using_simpmusic_star_simpmusic_on_github_or_leave_a_review_on">Якщо вам подобається користуватися Simplayer, оцініть Simplayer на GitHub, або залиште свій відгук на</string>
+    <string name="enjoying_simplayer">Подобається Simplayer</string>
+    <string name="if_you_enjoy_using_simplayer_star_simplayer_on_github_or_leave_a_review_on">Якщо вам подобається користуватися Simplayer, оцініть Simplayer на GitHub, або залиште свій відгук на</string>
     <string name="if_you_love_my_work_consider">"Якщо ви любите мою роботу, подумайте "</string>
     <string name="buying_me_a_coffee">купити мені каву.</string>
     <string name="footguns_promo_title">Пастки у які потрапив</string>
@@ -621,8 +621,8 @@
     <string name="contributor_name">Ім'я учасника</string>
     <string name="contributor_email">Електронна пошта учасника</string>
     <string name="anonymous">Анонімно</string>
-    <string name="simpmusic_lyrics">Тексти пісень Simplayer</string>
-    <string name="lyrics_provider_simpmusic">Тексти пісень надано Simplayer Lyrics</string>
+    <string name="simplayer_lyrics">Тексти пісень Simplayer</string>
+    <string name="lyrics_provider_simplayer">Тексти пісень надано Simplayer Lyrics</string>
     <string name="backup_in_progress">Виконується резервне копіювання</string>
     <string name="restore_in_progress">Виконується відновлення</string>
     <string name="backup_downloaded">Резервне копіювання завантажених даних</string>
@@ -786,7 +786,7 @@
     <string name="local_tracking_description">Запис історії прослуховування в локальну базу даних</string>
     <string name="blog_notification_title">Сповіщення про публікації в блозі</string>
     <string name="blog_notification_description">Отримуйте сповіщення про публікацію нової публікації в блозі</string>
-    <string name="simpmusic_charts">Чарти Simplayer</string>
+    <string name="simplayer_charts">Чарти Simplayer</string>
     <string name="crossfading">Кроссфейдинг</string>
     <string name="your_320kbps_url">Ваша URL-адреса 320 Кбіт/с</string>
     <string name="your_320kbps_url_description">Залиште поле порожнім, щоб автоматично вибрати робочу URL-адресу з перевірки часу безперебійної роботи.</string>

@@ -537,8 +537,8 @@
     <string name="other_version">Annan version</string>
     <string name="later">Senare</string>
     <string name="give_a_star">Ge en stjärna</string>
-    <string name="enjoying_simpmusic">Gillar du Simplayer?</string>
-    <string name="if_you_enjoy_using_simpmusic_star_simpmusic_on_github_or_leave_a_review_on">Om du gillar Simplayer kan du ge projektet en stjärna på GitHub eller lämna en recension på</string>
+    <string name="enjoying_simplayer">Gillar du Simplayer?</string>
+    <string name="if_you_enjoy_using_simplayer_star_simplayer_on_github_or_leave_a_review_on">Om du gillar Simplayer kan du ge projektet en stjärna på GitHub eller lämna en recension på</string>
     <string name="if_you_love_my_work_consider">"Om du uppskattar mitt arbete kan du överväga att "</string>
     <string name="buying_me_a_coffee">bjuda mig på en kaffe.</string>
     <string name="footguns_promo_title">Alla fallgropar jag hamnade i</string>
@@ -615,8 +615,8 @@
     <string name="contributor_name">Bidragsgivarens namn</string>
     <string name="contributor_email">Bidragsgivarens e-postadress</string>
     <string name="anonymous">Anonym</string>
-    <string name="simpmusic_lyrics">Simplayer Lyrics</string>
-    <string name="lyrics_provider_simpmusic">Låttexter tillhandahålls av Simplayer Lyrics</string>
+    <string name="simplayer_lyrics">Simplayer Lyrics</string>
+    <string name="lyrics_provider_simplayer">Låttexter tillhandahålls av Simplayer Lyrics</string>
     <string name="backup_in_progress">Säkerhetskopiering pågår</string>
     <string name="restore_in_progress">Återställning pågår</string>
     <string name="backup_downloaded">Säkerhetskopiera hämtade data</string>
@@ -780,7 +780,7 @@
     <string name="local_tracking_description">Spara din lyssningshistorik i den lokala databasen</string>
     <string name="blog_notification_title">Aviseringar om blogginlägg</string>
     <string name="blog_notification_description">Få en avisering när ett nytt blogginlägg publiceras</string>
-    <string name="simpmusic_charts">Simplayer-topplistor</string>
+    <string name="simplayer_charts">Simplayer-topplistor</string>
     <string name="crossfading">Övertoning</string>
     <string name="your_320kbps_url">Din webbadress för 320 kbit/s</string>
     <string name="your_320kbps_url_description">Lämna fältet tomt så väljer appen automatiskt en webbadress som fungerar enligt driftkontrollen.</string>

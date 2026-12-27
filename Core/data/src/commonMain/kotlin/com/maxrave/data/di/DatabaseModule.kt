@@ -46,10 +46,10 @@ import com.maxrave.spotify.Spotify
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.IO
 import org.koin.dsl.module
-import org.simpmusic.aiservice.AiClient
-import org.simpmusic.lyrics.SimpMusicLyricsClient
+import org.simplayer.aiservice.AiClient
+import org.simplayer.lyrics.SimplayerLyricsClient
 import kotlin.time.ExperimentalTime
-import org.simpmusic.autoeq.AutoEq
+import org.simplayer.autoeq.AutoEq
 
 /** How much of the database each connection keeps in memory; null leaves it at SQLite's 2 MB. Room opens five of them. */
 var databaseCacheKb: Int? = null
@@ -128,7 +128,7 @@ val databaseModule =
             AudioAnalysisContributor(
                 get<LocalDataSource>(),
                 get<SongGenreFetcher>(),
-                get<SimpMusicLyricsClient>(),
+                get<SimplayerLyricsClient>(),
                 get<DataStoreManager>(),
             )
         }
@@ -142,7 +142,7 @@ val databaseModule =
         }
 
         single(createdAtStart = true) {
-            SimpMusicLyricsClient()
+            SimplayerLyricsClient()
         }
 
         // Not created at start, unlike the rest: nothing needs it until someone opens the AutoEq

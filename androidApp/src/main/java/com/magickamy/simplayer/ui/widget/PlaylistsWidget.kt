@@ -380,7 +380,7 @@ private suspend fun RecentlyType.toTile(context: Context): PlaylistTile? =
                 PlaylistTile(
                     title = it.title,
                     cover = context.loadBitmap(it.thumbnails, "RS${it.videoId}", TILE_DECODE_PX),
-                    uri = "simpmusic://watch?v=${it.videoId}",
+                    uri = "simplayer://watch?v=${it.videoId}",
                     song = it,
                 )
             }
@@ -390,7 +390,7 @@ private suspend fun RecentlyType.toTile(context: Context): PlaylistTile? =
                 PlaylistTile(
                     title = it.title,
                     cover = context.loadBitmap(it.thumbnails, "RA${it.browseId}", TILE_DECODE_PX),
-                    uri = "simpmusic://album?id=${it.browseId}",
+                    uri = "simplayer://album?id=${it.browseId}",
                 )
             }
 
@@ -399,7 +399,7 @@ private suspend fun RecentlyType.toTile(context: Context): PlaylistTile? =
                 PlaylistTile(
                     title = it.title,
                     cover = context.loadBitmap(it.thumbnails, "RP${it.id}", TILE_DECODE_PX),
-                    uri = "simpmusic://playlist?list=${it.id}",
+                    uri = "simplayer://playlist?list=${it.id}",
                 )
             }
 
@@ -408,7 +408,7 @@ private suspend fun RecentlyType.toTile(context: Context): PlaylistTile? =
                 PlaylistTile(
                     title = it.name,
                     cover = context.loadBitmap(it.thumbnails, "RAr${it.channelId}", TILE_DECODE_PX),
-                    uri = "simpmusic://channel/${it.channelId}",
+                    uri = "simplayer://channel/${it.channelId}",
                 )
             }
     }

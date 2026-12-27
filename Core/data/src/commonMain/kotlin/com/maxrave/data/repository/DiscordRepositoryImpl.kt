@@ -34,11 +34,11 @@ import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
-import org.simpmusic.discord.DiscordAuthException
-import org.simpmusic.discord.DiscordLoginRequest
-import org.simpmusic.discord.DiscordOAuth
-import org.simpmusic.discord.DiscordTokens
-import org.simpmusic.discord.isDiscordOAuthAvailable
+import org.simplayer.discord.DiscordAuthException
+import org.simplayer.discord.DiscordLoginRequest
+import org.simplayer.discord.DiscordOAuth
+import org.simplayer.discord.DiscordTokens
+import org.simplayer.discord.isDiscordOAuthAvailable
 import kotlin.concurrent.Volatile
 import kotlin.time.Clock
 import kotlin.time.Duration.Companion.minutes

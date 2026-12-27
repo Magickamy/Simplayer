@@ -172,7 +172,7 @@ dependencies {
 
 // Only the Full build is shipped for vivo, so androidApp's FOSS-only Sentry meta cleanup is not repeated.
 sentry {
-    org.set("simpmusic")
+    org.set("simplayer")
     projectName.set("android")
     ignoredBuildTypes.set(setOf("debug"))
     autoInstallation.enabled = false

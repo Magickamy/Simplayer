@@ -9,7 +9,7 @@ plugins {
 
 kotlin {
     android {
-        namespace = "org.simpmusic.librefm"
+        namespace = "org.simplayer.librefm"
         compileSdk {
             version = release(37) { minorApiLevel = 2 }
         }

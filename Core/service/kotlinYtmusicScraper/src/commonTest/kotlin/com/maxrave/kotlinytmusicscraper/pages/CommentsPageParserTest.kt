@@ -113,7 +113,7 @@ private const val CREATED = """
 {"actions":[{"runAttestationCommand":{"engagementType":"ENGAGEMENT_TYPE_COMMENT_POST"}},
  {"createCommentAction":{"contents":{"commentThreadRenderer":{"commentViewModel":{"commentViewModel":{"commentId":"new","commentKey":"nk","toolbarStateKey":"ns","toolbarSurfaceKey":"nt"}}}}}}],
  "frameworkUpdates":{"entityBatchUpdate":{"mutations":[
-  {"entityKey":"nk","payload":{"commentEntityPayload":{"properties":{"content":{"content":"Posted from SimpMusic"},"publishedTime":"now"},"author":{"displayName":"@me"},"toolbar":{"likeCountNotliked":""}}}},
+  {"entityKey":"nk","payload":{"commentEntityPayload":{"properties":{"content":{"content":"Posted from Simplayer"},"publishedTime":"now"},"author":{"displayName":"@me"},"toolbar":{"likeCountNotliked":""}}}},
   {"entityKey":"nt","payload":{"engagementToolbarSurfaceEntityPayload":{"likeCommand":{"innertubeCommand":{"performCommentActionEndpoint":{"action":"NEW_LIKE"}}}}}}]}}}
 """
 
@@ -191,7 +191,7 @@ class CommentsPageParserTest {
     fun createdCommentIsReadFromItsKeys() {
         val created = assertNotNull(CommentsPageParser.parseCreated(json.decodeFromString<CommentsResponse>(CREATED)))
         assertEquals("new", created.id)
-        assertEquals("Posted from SimpMusic", created.text)
+        assertEquals("Posted from Simplayer", created.text)
         assertEquals("NEW_LIKE", created.likeAction)
     }
 }
