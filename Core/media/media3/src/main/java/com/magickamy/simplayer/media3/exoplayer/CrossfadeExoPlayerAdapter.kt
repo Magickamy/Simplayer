@@ -2124,8 +2124,13 @@ internal class CrossfadeExoPlayerAdapter(
                             // Snapshot the current position so the retry resumes where playback
                             // failed instead of restarting the track from the beginning.
                             val resumePositionMs = cachedPosition.coerceAtLeast(0L)
+                            val attempt = retryCount
                             coroutineScope.launch {
                                 try {
+                                    // Back off: 1 s, then 2 s.
+                                    delay(1_000L shl (attempt - 1))
+                                    // The user may have changed track while we waited.
+                                    if (playlist.getOrNull(localCurrentMediaItemIndex)?.mediaId != currentVideoId) return@launch
                                     // Invalidate cached format so ResolvingDataSource fetches a fresh URL
                                     streamRepository.invalidateFormat(currentVideoId)
                                     streamRepository.invalidateFormat("${com.magickamy.simplayer.common.MERGING_DATA_TYPE.VIDEO}$currentVideoId")
@@ -3528,7 +3533,9 @@ internal class CrossfadeExoPlayerAdapter(
     private fun PlaybackException.isRetryableSourceError(): Boolean =
         errorCode == PlaybackException.ERROR_CODE_PARSING_CONTAINER_MALFORMED ||
             errorCode == PlaybackException.ERROR_CODE_IO_BAD_HTTP_STATUS ||
-            errorCode == PlaybackException.ERROR_CODE_IO_FILE_NOT_FOUND
+            errorCode == PlaybackException.ERROR_CODE_IO_FILE_NOT_FOUND ||
+            errorCode == PlaybackException.ERROR_CODE_IO_NETWORK_CONNECTION_FAILED ||
+            errorCode == PlaybackException.ERROR_CODE_IO_NETWORK_CONNECTION_TIMEOUT
 
     private fun clearPrecacheExceptCurrentInternal() {
         Logger.d(TAG, "Clearing precache")
