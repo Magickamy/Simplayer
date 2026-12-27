@@ -21,7 +21,7 @@ use super::{screen::Screen, shell_fixture::appearance};
 use anyhow::{Result, ensure};
 use gpui_kit::test::TestWindowExt;
 use serde_json::json;
-use simpmusic_desktop::{
+use simplayer_desktop::{
     api::Message,
     ui::{
         nav::{self, Route},
@@ -39,7 +39,7 @@ pub fn run() -> Result<()> {
                 // Without one its page would leave again by itself.
                 "/album?id=test-album" => {
                     json!({"audioPlaylistId":"","title":"An album","thumbnail":null,
-                    "artist":{"id":null,"name":"SimpMusic"},"year":"2026","description":null,"length":"",
+                    "artist":{"id":null,"name":"Simplayer"},"year":"2026","description":null,"length":"",
                     "tracks":[],"otherVersions":[],"liked":false,"downloadState":0})
                 }
                 "/settings/lastfm/authorize-url" => json!("https://www.last.fm/api/auth/"),
@@ -49,7 +49,7 @@ pub fn run() -> Result<()> {
                 "/settings/discord/oauth" => json!({"enabled":true}),
                 "/settings/discord/authorize-url" => json!("https://discord.com/oauth2/authorize"),
                 "/settings/discord/complete" => {
-                    json!({"enabled": body["value"] == "simpmusic://discord-auth?code=example&state=example"})
+                    json!({"enabled": body["value"] == "simplayer://discord-auth?code=example&state=example"})
                 }
                 _ => return None,
             },
@@ -66,7 +66,7 @@ pub fn run() -> Result<()> {
             "discord",
             Route::DiscordLogin,
             "https://discord.com/oauth2/authorize",
-            "simpmusic://discord-auth?code=example&state=example",
+            "simplayer://discord-auth?code=example&state=example",
         ),
     ] {
         screen.event(appearance("LIGHT", "he", "DEFAULT", false, false));
@@ -122,7 +122,7 @@ pub fn run() -> Result<()> {
     screen.wait("the sign-in without its page", |screen| {
         let said = screen.update(|w, _| {
             w.try_find("toast")
-                .is_some_and(|it| it.label() == Some(simpmusic_desktop::t!(login_success)))
+                .is_some_and(|it| it.label() == Some(simplayer_desktop::t!(login_success)))
         })?;
         Ok(said && fixture.count("/settings/lastfm/complete") == 3)
     })?;
@@ -133,7 +133,7 @@ pub fn run() -> Result<()> {
     screen.draw()?;
     ensure!(screen.update(|_, cx| nav::current(cx) == Route::Home)?);
     screen.inbox.send(Message::OpenUrls(vec![
-        "simpmusic://open-app?url=https%3A%2F%2Fsimpmusic.org%2Fapp%2Falbum%3Fid%3Dtest-album"
+        "simplayer://open-app?url=https%3A%2F%2Fsimplayer.org%2Fapp%2Falbum%3Fid%3Dtest-album"
             .into(),
     ]));
     if let Err(error) = screen.wait(

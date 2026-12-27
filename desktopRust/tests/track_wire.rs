@@ -18,7 +18,7 @@
  */
 
 use serde_json::json;
-use simpmusic_desktop::models::track::Track;
+use simplayer_desktop::models::track::Track;
 
 #[test]
 fn core_track_round_trips_nested_and_optional_fields() {

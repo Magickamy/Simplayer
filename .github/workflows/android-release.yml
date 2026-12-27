@@ -83,7 +83,7 @@ jobs:
         env:
           BASE_64_SIGNING_KEY: ${{ secrets.BASE_64_SIGNING_KEY }}
         run:
-          echo $BASE_64_SIGNING_KEY | base64 -d > simpmusic.jks
+          echo $BASE_64_SIGNING_KEY | base64 -d > simplayer.jks
 
       - name: Update build product flavor
         run: |
@@ -103,7 +103,7 @@ jobs:
           name: app-full-release
           path: androidApp/build/outputs/apk/release/*.apk
 
-  # SimpMusic for vivo: androidApp under a package vivo's Origin Island follows (vivoAndroidApp),
+  # Simplayer for vivo: androidApp under a package vivo's Origin Island follows (vivoAndroidApp),
   # Full build, arm64-v8a only, signed with the same key so the official-build check accepts it.
   build-vivo-release:
     name: Build vivo release version
@@ -148,7 +148,7 @@ jobs:
         env:
           BASE_64_SIGNING_KEY: ${{ secrets.BASE_64_SIGNING_KEY }}
         run:
-          echo $BASE_64_SIGNING_KEY | base64 -d > simpmusic.jks
+          echo $BASE_64_SIGNING_KEY | base64 -d > simplayer.jks
 
       - name: Update build product flavor
         run: |
@@ -193,7 +193,7 @@ jobs:
         env:
           BASE_64_SIGNING_KEY: ${{ secrets.BASE_64_SIGNING_KEY }}
         run:
-          echo $BASE_64_SIGNING_KEY | base64 -d > simpmusic.jks
+          echo $BASE_64_SIGNING_KEY | base64 -d > simplayer.jks
 
       - name: Update build product flavor
         run: |
@@ -312,21 +312,21 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: desktop-appimage
-          path: desktopRust/dist/SimpMusic-x86_64.AppImage
+          path: desktopRust/dist/Simplayer-x86_64.AppImage
           if-no-files-found: error
 
       - name: Upload Windows offline installer
         uses: actions/upload-artifact@v4
         with:
           name: desktop-windows
-          path: desktopRust/dist/SimpMusic-Windows-installer.zip
+          path: desktopRust/dist/Simplayer-Windows-installer.zip
           if-no-files-found: error
 
       - name: Upload Mac .dmg artifacts
         uses: actions/upload-artifact@v4
         with:
           name: desktop-mac-dmg
-          path: desktopRust/dist/SimpMusic-*-mac-*.dmg
+          path: desktopRust/dist/Simplayer-*-mac-*.dmg
           if-no-files-found: error
 
   # Full build only, unsigned IPA (users sign it themselves). Same steps as ios-ipa.yml, which builds dev.
@@ -408,11 +408,11 @@ jobs:
       - name: Archive app (unsigned)
         run: |
           xcodebuild archive \
-            -project iosApp/SimpMusic.xcodeproj \
-            -scheme SimpMusic \
+            -project iosApp/Simplayer.xcodeproj \
+            -scheme Simplayer \
             -configuration Release \
             -destination 'generic/platform=iOS' \
-            -archivePath build/ios/SimpMusic.xcarchive \
+            -archivePath build/ios/Simplayer.xcarchive \
             CODE_SIGNING_ALLOWED=NO \
             CODE_SIGNING_REQUIRED=NO \
             CODE_SIGN_IDENTITY="" \
@@ -423,9 +423,9 @@ jobs:
         id: ipa
         run: |
           set -euo pipefail
-          app=$(find build/ios/SimpMusic.xcarchive/Products/Applications -maxdepth 1 -name '*.app' -type d | head -n 1)
+          app=$(find build/ios/Simplayer.xcarchive/Products/Applications -maxdepth 1 -name '*.app' -type d | head -n 1)
           test -n "$app" || { echo "No .app in the archive" >&2; exit 1; }
-          name="SimpMusic-${{ steps.versions.outputs.app }}-${GITHUB_SHA::7}-unsigned.ipa"
+          name="Simplayer-${{ steps.versions.outputs.app }}-${GITHUB_SHA::7}-unsigned.ipa"
           rm -rf build/ios/Payload && mkdir -p build/ios/Payload dist
           cp -R "$app" build/ios/Payload/
           # Ad-hoc sign with an empty entitlements blob: still no team or certificate, but Feather's

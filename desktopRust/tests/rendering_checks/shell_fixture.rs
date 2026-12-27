@@ -18,7 +18,7 @@
  */
 
 use serde_json::{Value, json};
-use simpmusic_desktop::{
+use simplayer_desktop::{
     api::{Inbox, Message},
     models::player::Event,
 };
@@ -152,7 +152,7 @@ fn shelf(port: u16, title: &str, kind: &str, count: usize) -> Value {
         let video = kind == "video";
         json!({"title":if i == 0 && song { "Người Im Lặng Gặp Người Hay Nói – Bản nhạc cho một buổi tối mưa" } else { SONGS[i] },
             "videoId":song.then_some(VIDEOS[i]),"playlistId":(kind=="mix").then(|| format!("PLmix{i}")),            "browseId":match kind { "artist" => Some(format!("UC{i}")), "podcast" => Some(format!("MPSP{i}")), _ => None },
-            "description":(!song).then_some("SimpMusic"),"artists":[{"name":ARTISTS[i]},{"name":"Guest credit"}],"thumbnails":[{"url":artwork(port,i),"width":if video {1280} else {544},"height":if video {720} else {544}}],
+            "description":(!song).then_some("Simplayer"),"artists":[{"name":ARTISTS[i]},{"name":"Guest credit"}],"thumbnails":[{"url":artwork(port,i),"width":if video {1280} else {544},"height":if video {720} else {544}}],
             "isExplicit":i%5==4,"isLive":false,"views":video.then_some("175M views"),"playEndpoint":null})
     }).collect();
     json!({"title":title,"subtitle":null,"thumbnailUrl":null,"channelId":null,"itemsPerColumn":(kind=="quick").then_some(4),
@@ -171,7 +171,7 @@ fn home_page(port: u16, stale: bool) -> Value {
     if stale {
         shelves.truncate(1);
     }
-    json!({"accountName":if stale { "Stale" } else { "SimpMusic" },"accountThumbUrl":artwork(port,8),"background":artwork(port,4),"continuation":"next page=", "shelves":shelves})
+    json!({"accountName":if stale { "Stale" } else { "Simplayer" },"accountThumbUrl":artwork(port,8),"background":artwork(port,4),"continuation":"next page=", "shelves":shelves})
 }
 
 pub fn mock(

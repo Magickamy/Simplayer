@@ -83,7 +83,7 @@ class SyncDtoTest {
 
     @Test
     fun aCodeIsSquareWithTwoLightModulesAroundIt() {
-        val rows = qrRows("simpmusic://listen-together?code=ABCD1234")
+        val rows = qrRows("simplayer://listen-together?code=ABCD1234")
         assertTrue(rows.all { it.length == rows.size })
         assertTrue((rows.take(2) + rows.takeLast(2)).all { row -> row.all { it == '0' } })
         assertTrue(rows.all { it.startsWith("00") && it.endsWith("00") })

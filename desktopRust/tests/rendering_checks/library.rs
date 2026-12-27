@@ -32,7 +32,7 @@ use gpui_kit::{
     *,
 };
 use serde_json::{Value, json};
-use simpmusic_desktop::{
+use simplayer_desktop::{
     models::{library::Downloading, player::Event},
     ui::nav::{self, Route},
 };
@@ -475,7 +475,7 @@ fn the_librarys_lists() -> Result<()> {
             played += 1;
             let sent = posted(&mut screen, &fixture, "/play/queue", played)?;
             let id = if name == "replay_mix" {
-                json!("RDSIMPMUSICREPLAY")
+                json!("RDSIMPLAYERREPLAY")
             } else {
                 Value::Null
             };

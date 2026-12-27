@@ -27,7 +27,7 @@ use gpui_kit::{
     *,
 };
 use serde_json::json;
-use simpmusic_desktop::{
+use simplayer_desktop::{
     api::{Inbox, Message, ServerExit},
     models::player::Event,
     ui::{
@@ -459,7 +459,7 @@ pub fn run() -> anyhow::Result<()> {
         "close waited for Play all"
     );
     let mut short = player_data(port, true);
-    short["title"] = json!("SimpMusic");
+    short["title"] = json!("Simplayer");
     screen.event(serde_json::from_value(short.clone())?);
     screen.event(timeline(54_000, false));
     screen.centered_capsule(1500.)?;

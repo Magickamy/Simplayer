@@ -26,7 +26,7 @@ use super::{
 use anyhow::{Result, ensure};
 use gpui_kit::px;
 use serde_json::{Value, json};
-use simpmusic_desktop::{
+use simplayer_desktop::{
     api::{Inbox, Message},
     ui::{
         nav::{self, Route},
@@ -119,7 +119,7 @@ fn old_cover() -> Result<()> {
     screen.event(preferences("en", false));
     screen.wait("the cover", |screen| Ok(cover_shown(screen)? == RED))?;
     drop(screen);
-    let kept = simpmusic_desktop::artwork::cache_directory().expect("a cache folder");
+    let kept = simplayer_desktop::artwork::cache_directory().expect("a cache folder");
     let kept = fs::read_dir(kept)?
         .flatten()
         .map(|file| file.path())

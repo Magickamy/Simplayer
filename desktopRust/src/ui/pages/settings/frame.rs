@@ -176,5 +176,5 @@ impl Frame {
 }
 
 pub fn end_of_page() -> EndOfPage {
-    EndOfPage::with_credit(i18n::year(), env!("SIMPMUSIC_VERSION"))
+    EndOfPage::with_credit(i18n::year(), env!("SIMPLAYER_VERSION"))
 }

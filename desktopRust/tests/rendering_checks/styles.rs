@@ -34,7 +34,7 @@ use anyhow::{Result, ensure};
 use gpui_kit::{test::TestEventExt as _, *};
 use image::RgbaImage;
 use serde_json::{Value, json};
-use simpmusic_desktop::ui::player;
+use simplayer_desktop::ui::player;
 use std::{
     collections::HashMap,
     path::{Path, PathBuf},

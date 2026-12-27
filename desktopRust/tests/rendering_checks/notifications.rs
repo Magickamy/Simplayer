@@ -27,7 +27,7 @@ use super::{
 use anyhow::{Result, ensure};
 use gpui_kit::*;
 use serde_json::{Value, json};
-use simpmusic_desktop::ui::{
+use simplayer_desktop::ui::{
     nav::{self, Route},
     pages::settings::Outside,
 };
@@ -62,7 +62,7 @@ fn rows(port: u16) -> Value {
     ]);
     let mut post = blank(
         8,
-        "SimpMusic 2.9.0 is out, and here is all of what is new in it",
+        "Simplayer 2.9.0 is out, and here is all of what is new in it",
         "2025-12-24T10:00",
     );
     post["blog"] = true.into();

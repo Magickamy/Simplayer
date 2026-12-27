@@ -23,7 +23,7 @@ use gpui_kit::{
     test::{TestEventExt as _, TestWindowExt as _},
     *,
 };
-use simpmusic_desktop::{
+use simplayer_desktop::{
     components::{
         chip::{Chip, ExpandableChip},
         icon_button::IconButton,
@@ -166,7 +166,7 @@ pub(crate) fn run() -> Result<()> {
     let mut app = context();
     let bounds = Rc::new(Cell::new(Bounds::default()));
     let mood = Rc::new(RefCell::new((false, None)));
-    let title = "SimpMusic is a longer title that must scroll";
+    let title = "Simplayer is a longer title that must scroll";
     let slot = Rc::new(RefCell::new(None));
     let output = slot.clone();
     let handle = app

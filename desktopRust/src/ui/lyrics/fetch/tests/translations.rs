@@ -30,15 +30,15 @@ use crate::{
 
 #[test]
 fn the_communitys_own_lyrics_are_translated_by_it_and_can_be_voted_on() {
-    let world = Fake::with(&["simpmusic"])
+    let world = Fake::with(&["simplayer"])
         .set(|settings| {
             settings.ai_translation = true;
             settings.contributes = true;
         })
-        .has("simpmusic", community(lines("lyrics"), "l1"));
+        .has("simplayer", community(lines("lyrics"), "l1"));
     *world.0.community.borrow_mut() = Some(community(lines("bản dịch"), "t1"));
     world.run();
-    assert_eq!(world.translation(), said("bản dịch", Source::SimpMusic));
+    assert_eq!(world.translation(), said("bản dịch", Source::Simplayer));
     assert!(world.0.ai_given.borrow().is_empty());
     let board = world.0.board.borrow();
     let votes = [&board.vote, &board.translation_vote];
@@ -96,9 +96,9 @@ fn nothing_is_translated_with_the_ai_off() {
 
 #[test]
 fn a_translation_by_the_word_goes_down_and_an_ai_makes_one() {
-    let world = Fake::with(&["simpmusic"])
+    let world = Fake::with(&["simplayer"])
         .set(|settings| settings.ai_translation = true)
-        .has("simpmusic", community(lines("Hello"), "l1"));
+        .has("simplayer", community(lines("Hello"), "l1"));
     *world.0.community.borrow_mut() = Some(community(by_word("Xin"), "t1"));
     *world.0.ai.borrow_mut() = Some(lines("Xin chào"));
     world.run();
@@ -124,9 +124,9 @@ fn a_translation_out_of_step_with_the_lyrics_is_refused_and_made_again() {
     };
     // Two of eight are a quarter, which passes; three are too many.
     for (late, refused) in [(2, false), (3, true)] {
-        let world = Fake::with(&["simpmusic"])
+        let world = Fake::with(&["simplayer"])
             .set(|settings| settings.ai_translation = true)
-            .has("simpmusic", community(sheet(0, 0), "l1"));
+            .has("simplayer", community(sheet(0, 0), "l1"));
         *world.0.community.borrow_mut() = Some(community(sheet(1_001, late), "t1"));
         *world.0.ai.borrow_mut() = Some(lines("made"));
         world.run();
@@ -224,15 +224,15 @@ fn a_song_skipped_while_it_is_translated_keeps_its_translation() {
 #[test]
 fn the_communitys_lyrics_are_withdrawn_or_voted_down_when_deleted() {
     for allowed in [true, false] {
-        let world = Fake::with(&["simpmusic"]).has("simpmusic", community(lines("Hello"), "l1"));
+        let world = Fake::with(&["simplayer"]).has("simplayer", community(lines("Hello"), "l1"));
         *world.0.community.borrow_mut() = Some(community(lines("Xin chào"), "t1"));
         world.0.may_withdraw.set(allowed);
         world.run();
         let gone = world.0.board.borrow().shown.clone().unwrap();
         world.poll(&mut world.job(|host| async move { delete(&host, gone).await }));
         let copies = vec![
-            (Source::SimpMusic, "l1".into()),
-            (Source::SimpMusic, "t1".into()),
+            (Source::Simplayer, "l1".into()),
+            (Source::Simplayer, "t1".into()),
         ];
         assert!(world.wrote(&Write::Delete(SONG.into(), copies)));
         for (id, translated) in [("l1", false), ("t1", true)] {

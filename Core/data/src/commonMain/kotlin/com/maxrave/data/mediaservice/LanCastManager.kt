@@ -44,14 +44,14 @@ import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withContext
 import kotlinx.coroutines.withTimeoutOrNull
-import org.simpmusic.lancast.CastProxy
-import org.simpmusic.lancast.DlnaRenderer
-import org.simpmusic.lancast.FcastRenderer
-import org.simpmusic.lancast.LanDiscovery
-import org.simpmusic.lancast.LanErrors
-import org.simpmusic.lancast.LanReceiver
-import org.simpmusic.lancast.ProxiedTrack
-import org.simpmusic.lancast.PublishedMedia
+import org.simplayer.lancast.CastProxy
+import org.simplayer.lancast.DlnaRenderer
+import org.simplayer.lancast.FcastRenderer
+import org.simplayer.lancast.LanDiscovery
+import org.simplayer.lancast.LanErrors
+import org.simplayer.lancast.LanReceiver
+import org.simplayer.lancast.ProxiedTrack
+import org.simplayer.lancast.PublishedMedia
 
 /**
  * DLNA, Sonos and FCast: looks for receivers while the output sheet is open, and owns the one LAN

@@ -69,7 +69,7 @@ enum Ready {
 }
 
 fn parse_ready(line: &str) -> Option<Ready> {
-    let line = line.trim().strip_prefix("SIMPMUSIC_SERVER ")?;
+    let line = line.trim().strip_prefix("SIMPLAYER_SERVER ")?;
     if line == "error=already-running" {
         return Some(Ready::AlreadyRunning);
     }
@@ -89,7 +89,7 @@ pub(crate) fn is_packaged(exe: &std::path::Path) -> bool {
 
 /// What the server says of its end, when it is an exception nobody caught (CrashReports.kt).
 fn parse_crash(line: &str) -> Option<Report> {
-    serde_json::from_str(line.trim().strip_prefix("SIMPMUSIC_SERVER crash=")?).ok()
+    serde_json::from_str(line.trim().strip_prefix("SIMPLAYER_SERVER crash=")?).ok()
 }
 
 /// How the server ends after a restore, to be started again on the restored data (SettingsJobs.kt).
@@ -117,7 +117,7 @@ pub(crate) fn hand_over(link: String) {
         // Without the archive: one it made would hold next to nothing.
         let _ = command(false)
             .0
-            .env("SIMPMUSIC_LINK", link)
+            .env("SIMPLAYER_LINK", link)
             .stdin(Stdio::null())
             .stdout(Stdio::null())
             .status();
@@ -129,7 +129,7 @@ pub(crate) fn hand_over(link: String) {
 /// none. One it cannot use, since the jars in `lib` or `java` itself have changed, it leaves alone, so every set of them
 /// has its own.
 fn class_archive(java: &Path, lib: &Path) -> Option<PathBuf> {
-    const NAME: &str = "simpmusic-server";
+    const NAME: &str = "simplayer-server";
     let mut parts: Vec<_> = std::fs::read_dir(lib)
         .ok()?
         .flatten()
@@ -235,7 +235,7 @@ fn forget(archive: &Path) {
 /// The command that runs the server, and the archive it was told to use, if it may.
 fn command(archived: bool) -> (Command, Option<PathBuf>) {
     if cfg!(debug_assertions)
-        && let Some(shell) = env::var_os("SIMPMUSIC_SERVER_CMD")
+        && let Some(shell) = env::var_os("SIMPLAYER_SERVER_CMD")
     {
         let mut cmd = Command::new("sh");
         cmd.arg("-c").arg(shell);
@@ -261,11 +261,11 @@ fn command(archived: bool) -> (Command, Option<PathBuf>) {
                     }
                 })
                 .unwrap_or_else(|| "java".into());
-            let lib = env::var_os("SIMPMUSIC_SERVER_LIB")
+            let lib = env::var_os("SIMPLAYER_SERVER_LIB")
                 .map(PathBuf::from)
                 // Out of desktopRust/. No path of the machine that built the app goes into it.
                 .unwrap_or_else(|| "../desktopServer/build/install/desktopServer/lib".into());
-            (java, lib, env::var_os("SIMPMUSIC_MPV").map(PathBuf::from))
+            (java, lib, env::var_os("SIMPLAYER_MPV").map(PathBuf::from))
         }
     };
     let mut cmd = Command::new(&java);
@@ -321,7 +321,7 @@ fn command(archived: bool) -> (Command, Option<PathBuf>) {
     }
     // Out of a build folder it is ours, whatever profile it was built with: the statistics count it apart.
     if !packaged {
-        cmd.arg("-Dsimpmusic.dev=true");
+        cmd.arg("-Dsimplayer.dev=true");
         // measure.sh asks for it.
         if let Some(archive) = &archive {
             cmd.arg(option(
@@ -344,7 +344,7 @@ pub fn prepare() {
     };
     // Beside the archive: on Linux the folder for temporary files is everybody's, where another account could have put
     // a folder of this name first. What a run that was cut short left goes.
-    let home = archive.with_file_name("simpmusic-prepare");
+    let home = archive.with_file_name("simplayer-prepare");
     let _ = std::fs::remove_dir_all(&home);
     if archive.exists() {
         return;
@@ -486,7 +486,7 @@ impl Server {
                     inbox.send(Message::Crashed(crash.unwrap_or_else(|| Report {
                         thread: None,
                         trace: status.map_or_else(String::new, |status| {
-                            format!("The SimpMusic server ended with {status}.")
+                            format!("The Simplayer server ended with {status}.")
                         }),
                     })));
                 }
@@ -571,7 +571,7 @@ mod tests {
     }
     #[test]
     fn the_server_says_in_one_line_what_it_ends_on() {
-        let line = r#"SIMPMUSIC_SERVER crash={"thread":"AWT-EventQueue-0","trace":"java.lang.Error: x\n\tat A.b(A.kt:1)\n"}"#;
+        let line = r#"SIMPLAYER_SERVER crash={"thread":"AWT-EventQueue-0","trace":"java.lang.Error: x\n\tat A.b(A.kt:1)\n"}"#;
         assert_eq!(
             parse_crash(line),
             Some(Report {
@@ -579,24 +579,24 @@ mod tests {
                 trace: "java.lang.Error: x\n\tat A.b(A.kt:1)\n".into(),
             })
         );
-        assert_eq!(parse_crash("2026 SIMPMUSIC_SERVER crash={}"), None);
-        assert_eq!(parse_crash("SIMPMUSIC_SERVER port=1 token=ab"), None);
+        assert_eq!(parse_crash("2026 SIMPLAYER_SERVER crash={}"), None);
+        assert_eq!(parse_crash("SIMPLAYER_SERVER port=1 token=ab"), None);
     }
     #[test]
     fn only_valid_control_lines_can_start_the_client() {
-        assert!(parse_ready("2026 [INFO] SIMPMUSIC_SERVER port=123 token=abcd").is_none());
-        assert!(parse_ready("SIMPMUSIC_SERVER port=0 token=abcd").is_none());
-        assert!(parse_ready("SIMPMUSIC_SERVER port=65536 token=abcd").is_none());
-        assert!(parse_ready("SIMPMUSIC_SERVER port=123 token=nope").is_none());
+        assert!(parse_ready("2026 [INFO] SIMPLAYER_SERVER port=123 token=abcd").is_none());
+        assert!(parse_ready("SIMPLAYER_SERVER port=0 token=abcd").is_none());
+        assert!(parse_ready("SIMPLAYER_SERVER port=65536 token=abcd").is_none());
+        assert!(parse_ready("SIMPLAYER_SERVER port=123 token=nope").is_none());
         assert!(
             parse_ready(
-                "SIMPMUSIC_SERVER error=already-running
+                "SIMPLAYER_SERVER error=already-running
 "
             ) == Some(Ready::AlreadyRunning)
         );
         assert!(
             parse_ready(
-                "SIMPMUSIC_SERVER port=48519 token=001aBF
+                "SIMPLAYER_SERVER port=48519 token=001aBF
 "
             ) == Some(Ready::Listening {
                 port: 48519,

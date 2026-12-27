@@ -28,7 +28,7 @@ use gpui_kit::{
     *,
 };
 use serde_json::json;
-use simpmusic_desktop::ui::{
+use simplayer_desktop::ui::{
     nav::{self, Route},
     pages, player,
 };

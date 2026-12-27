@@ -23,7 +23,7 @@ use super::{screen::Screen, shell_fixture::appearance};
 use anyhow::{Result, ensure};
 use gpui_kit::{test::TestWindowExt, *};
 use serde_json::json;
-use simpmusic_desktop::ui::{
+use simplayer_desktop::ui::{
     nav::{self, Route},
     share,
 };
@@ -77,7 +77,7 @@ fn opened(size: (u32, u32), folder: &Path) -> Result<Screen> {
 }
 
 pub fn run() -> Result<()> {
-    let folder = std::env::temp_dir().join(format!("simpmusic-app-log-{}", std::process::id()));
+    let folder = std::env::temp_dir().join(format!("simplayer-app-log-{}", std::process::id()));
     fs::remove_dir_all(&folder).ok();
     fs::create_dir_all(&folder)?;
     let checked = check(&folder);
@@ -211,7 +211,7 @@ fn check(folder: &Path) -> Result<()> {
         Ok(written().is_some_and(|file| file.metadata().is_ok_and(|it| it.len() > 0)))
     })?;
     let export = fs::read_to_string(written().unwrap())?;
-    ensure!(export.starts_with("SimpMusic ") && export.contains(" · Mac OS X\n"));
+    ensure!(export.starts_with("Simplayer ") && export.contains(" · Mac OS X\n"));
     ensure!(export.contains("===== app.log =====") && export.contains("No lyrics anywhere"));
     ensure!(!export.contains("a-secret") && export.contains("Cookie: [redacted]"));
 

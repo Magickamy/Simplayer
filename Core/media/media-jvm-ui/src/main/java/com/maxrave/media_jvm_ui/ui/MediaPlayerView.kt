@@ -63,9 +63,9 @@ import com.maxrave.domain.data.model.streams.TimeLine
 import com.maxrave.domain.data.player.AppOnScreen
 import com.maxrave.domain.manager.DataStoreManager
 import com.maxrave.domain.mediaservice.handler.MediaPlayerHandler
-import com.simpmusic.media_jvm.mpv.MpvPlayer
-import com.simpmusic.media_jvm.mpv.MpvPlayerAdapter
-import com.simpmusic.media_jvm.mpv.MpvVideoFrameSource
+import com.simplayer.media_jvm.mpv.MpvPlayer
+import com.simplayer.media_jvm.mpv.MpvPlayerAdapter
+import com.simplayer.media_jvm.mpv.MpvVideoFrameSource
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext

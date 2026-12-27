@@ -31,13 +31,13 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.launch
-import org.simpmusic.listentogether.ConnectionState
-import org.simpmusic.listentogether.ListenTogetherSession
-import org.simpmusic.listentogether.ListenTogetherState
-import org.simpmusic.listentogether.PendingJoin
-import org.simpmusic.listentogether.PendingSuggestion
-import org.simpmusic.listentogether.RoomMember as ProtocolMember
-import org.simpmusic.listentogether.TrackInfo
+import org.simplayer.listentogether.ConnectionState
+import org.simplayer.listentogether.ListenTogetherSession
+import org.simplayer.listentogether.ListenTogetherState
+import org.simplayer.listentogether.PendingJoin
+import org.simplayer.listentogether.PendingSuggestion
+import org.simplayer.listentogether.RoomMember as ProtocolMember
+import org.simplayer.listentogether.TrackInfo
 
 /**
  * The only place in the app that knows the Listen Together protocol exists.

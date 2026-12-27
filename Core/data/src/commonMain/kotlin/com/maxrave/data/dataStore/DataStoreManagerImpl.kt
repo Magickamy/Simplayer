@@ -54,7 +54,7 @@ import com.maxrave.domain.manager.DataStoreManager.Values.PROXY_TYPE_SOCKS
 import com.maxrave.domain.manager.DataStoreManager.Values.REPEAT_ALL
 import com.maxrave.domain.manager.DataStoreManager.Values.REPEAT_MODE_OFF
 import com.maxrave.domain.manager.DataStoreManager.Values.REPEAT_ONE
-import com.maxrave.domain.manager.DataStoreManager.Values.SIMPMUSIC
+import com.maxrave.domain.manager.DataStoreManager.Values.SIMPLAYER
 import com.maxrave.domain.manager.DataStoreManager.Values.TRUE
 import com.maxrave.logger.Logger
 import kotlinx.coroutines.Dispatchers
@@ -520,7 +520,7 @@ internal class DataStoreManagerImpl(
             .map { preferences ->
                 LyricsSourceOrder.read(
                     stored = preferences[LYRICS_SOURCES],
-                    mainProvider = preferences[LYRICS_PROVIDER] ?: SIMPMUSIC,
+                    mainProvider = preferences[LYRICS_PROVIDER] ?: SIMPLAYER,
                     spotifyOn = preferences[SPOTIFY_LYRICS] == TRUE,
                 )
             }.distinctUntilChanged()

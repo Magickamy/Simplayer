@@ -29,7 +29,7 @@ use gpui_kit::{
     *,
 };
 use serde_json::{Value, json};
-use simpmusic_desktop::{
+use simplayer_desktop::{
     models::player::Event,
     ui::nav::{self, Route},
 };
@@ -92,7 +92,7 @@ pub(super) fn playlist(port: u16, id: &str, state: i32) -> Value {
     let radio = id.starts_with("RDAT");
     json!({
         "id": id, "title": if radio { "Supermix" } else { "Late-night mix" }, "isRadio": radio,
-        "author": {"id": if radio { "" } else { "UC9" }, "name": if radio { "YouTube Music" } else { "SimpMusic" }},
+        "author": {"id": if radio { "" } else { "UC9" }, "name": if radio { "YouTube Music" } else { "Simplayer" }},
         "thumbnail": artwork(port, 1), "description": radio.then_some("Auto created by YouTube Music"),
         "trackCount": 180, "year": "2026", "tracks": tracks(port, 0..100),
         "continuation": (!id.ends_with("short")).then_some("page two="), "stored": false, "liked": false,

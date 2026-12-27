@@ -296,7 +296,7 @@ fun App(
             // set its graph, and navigating then throws. Wait here, before any setIntent(null):
             // clearing the intent changes this effect's key and would cancel the wait.
             navController.currentBackStackEntryFlow.first()
-            if (data.scheme == "simpmusic" && data.host == "notification") {
+            if (data.scheme == "simplayer" && data.host == "notification") {
                 viewModel.setIntent(null)
                 navController.navigate(
                     NotificationDestination,
@@ -313,7 +313,7 @@ fun App(
                 // of it. The token is handed straight to the shared view model, and the screen
                 // closes itself when it sees a session key appear.
                 token?.let { viewModel.completeLastfmLogin(it) }
-            } else if (data.scheme == "simpmusic" && data.host == "librefm-auth") {
+            } else if (data.scheme == "simplayer" && data.host == "librefm-auth") {
                 // Libre.fm sends the user back here after they approve access: simpmusic://librefm-auth?token=….
                 // No navigation, as with Last.fm: the login screen is already open and closes itself
                 // once the session is stored.
@@ -321,14 +321,14 @@ fun App(
                 Logger.d("MainActivity", "Libre.fm callback, token present: ${!token.isNullOrEmpty()}")
                 viewModel.setIntent(null)
                 token?.let { viewModel.completeLibrefmLogin(it) }
-            } else if (data.scheme == "simpmusic" && data.host == "discord-auth") {
+            } else if (data.scheme == "simplayer" && data.host == "discord-auth") {
                 // Discord sends the user back here after they approve SimpMusic (Full builds):
                 // simpmusic://discord-auth?code=…&state=…. No navigation, as with Last.fm: the login
                 // screen is already open and closes itself once the login is stored.
                 Logger.d("MainActivity", "Discord callback, code present: ${!data.getQueryParameter("code").isNullOrEmpty()}")
                 viewModel.setIntent(null)
                 viewModel.completeDiscordLogin(data.toString())
-            } else if (data.host == "simplayer.invalid" || data.scheme == "simpmusic") {
+            } else if (data.host == "simplayer.invalid" || data.scheme == "simplayer") {
                 // https://simpmusic.org/app/watch?v=VIDEO_ID
                 // https://simpmusic.org/app/playlist?list=PLAYLIST_ID
                 // https://simpmusic.org/app/channel/CHANNEL_ID
@@ -339,7 +339,7 @@ fun App(
                 // For simpmusic.org: segments = ["app", "watch"] → appPath = segments[1]
                 // For simpmusic://: host IS the appPath (e.g. host="watch"), segments = []
                 val appPath =
-                    if (data.scheme == "simpmusic") {
+                    if (data.scheme == "simplayer") {
                         data.host
                     } else {
                         segments.getOrNull(1)
@@ -376,7 +376,7 @@ fun App(
                         // simpmusic://channel/UCxxx → segments = ["UCxxx"]
                         // simpmusic.org/app/channel/UCxxx → segments = ["app", "channel", "UCxxx"]
                         val artistId =
-                            if (data.scheme == "simpmusic") {
+                            if (data.scheme == "simplayer") {
                                 segments.firstOrNull()
                             } else {
                                 segments.getOrNull(2)

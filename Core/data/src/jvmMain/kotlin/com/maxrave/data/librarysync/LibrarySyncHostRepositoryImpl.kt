@@ -52,14 +52,14 @@ import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withContext
 import kotlinx.coroutines.withTimeoutOrNull
-import org.simpmusic.loginsync.PairedSyncServer
-import org.simpmusic.loginsync.PairedSyncWire
-import org.simpmusic.loginsync.PhoneHello
-import org.simpmusic.loginsync.SyncPairInvite
-import org.simpmusic.loginsync.keyFromHex
-import org.simpmusic.loginsync.newPairingKey
-import org.simpmusic.loginsync.reachableAddresses
-import org.simpmusic.loginsync.toKeyHex
+import org.simplayer.loginsync.PairedSyncServer
+import org.simplayer.loginsync.PairedSyncWire
+import org.simplayer.loginsync.PhoneHello
+import org.simplayer.loginsync.SyncPairInvite
+import org.simplayer.loginsync.keyFromHex
+import org.simplayer.loginsync.newPairingKey
+import org.simplayer.loginsync.reachableAddresses
+import org.simplayer.loginsync.toKeyHex
 import java.net.BindException
 import java.util.concurrent.TimeUnit
 

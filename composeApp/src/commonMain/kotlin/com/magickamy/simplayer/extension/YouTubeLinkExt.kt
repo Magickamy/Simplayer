@@ -21,7 +21,7 @@ package com.magickamy.simplayer.extension
 
 import com.eygraber.uri.Uri
 
-private const val APP_SCHEME = "simpmusic"
+private const val APP_SCHEME = "simplayer"
 
 /**
  * Turn a pasted YouTube link into the `simpmusic://` deep link that already drives the app.

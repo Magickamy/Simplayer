@@ -59,8 +59,8 @@ pub fn integrate() {
     };
     let installed = is_installed(&exe);
     for (scheme, name) in [
-        ("simpmusic", "URL:SimpMusic Protocol"),
-        ("wordbyword", "URL:SimpMusic Last.fm Callback"),
+        ("simplayer", "URL:Simplayer Protocol"),
+        ("wordbyword", "URL:Simplayer Last.fm Callback"),
     ] {
         if installed {
             forget(scheme);

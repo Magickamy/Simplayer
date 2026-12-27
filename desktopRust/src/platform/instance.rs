@@ -59,7 +59,7 @@ pub struct Running(PathBuf);
 
 /// The app's own folder, which the Compose app and the server use too.
 pub fn directory() -> Option<PathBuf> {
-    Some(env::home_dir()?.join(".simpmusic"))
+    Some(env::home_dir()?.join(".simplayer"))
 }
 
 /// The first `scheme://…` among the arguments. Any scheme: the system starts the app with every link it is
@@ -199,7 +199,7 @@ mod tests {
     impl Folder {
         fn new(name: &str) -> Self {
             let path =
-                env::temp_dir().join(format!("simpmusic-instance-{name}-{}", std::process::id()));
+                env::temp_dir().join(format!("simplayer-instance-{name}-{}", std::process::id()));
             let _ = fs::remove_dir_all(&path);
             Self(path)
         }
@@ -226,7 +226,7 @@ mod tests {
             panic!("nobody else runs");
         };
         let wait = Duration::from_secs(5);
-        let sign_in = "simpmusic://discord-auth?code=sample&state=sample";
+        let sign_in = "simplayer://discord-auth?code=sample&state=sample";
         assert!(second(&folder.0).ask(Some(sign_in)));
         assert_eq!(asked.recv_timeout(wait).unwrap().as_deref(), Some(sign_in));
         // Started again without a link, it only comes to the front.
@@ -263,7 +263,7 @@ mod tests {
         let address = fs::read_to_string(folder.0.join(ADDRESS)).unwrap();
         let port: u16 = address.split_once(' ').unwrap().0.parse().unwrap();
         let mut stream = TcpStream::connect((Ipv4Addr::LOCALHOST, port)).unwrap();
-        write!(stream, "guess\nsimpmusic://analytics\n").unwrap();
+        write!(stream, "guess\nsimplayer://analytics\n").unwrap();
         let mut answer = String::new();
         let _ = stream.read_to_string(&mut answer);
         assert_eq!(answer, "");
@@ -289,7 +289,7 @@ mod tests {
     fn a_link_is_told_from_the_other_arguments() {
         let found = |arguments: &[&str]| link(arguments.iter().map(|&a| a.to_owned()));
         for link in [
-            "simpmusic://watch?v=4NRXx6U8ABQ",
+            "simplayer://watch?v=4NRXx6U8ABQ",
             "wordbyword://lastfm-auth?token=sample",
             "https://simpmusic.org/app/watch?v=4NRXx6U8ABQ",
         ] {

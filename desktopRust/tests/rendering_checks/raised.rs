@@ -31,7 +31,7 @@ use gpui_kit::{
     *,
 };
 use serde_json::{Value, json};
-use simpmusic_desktop::{
+use simplayer_desktop::{
     api::{Message, Report, ServerExit},
     models::player::Event,
     ui::{
@@ -52,7 +52,7 @@ use std::{
 const WIDE: (u32, u32) = (1500, 860);
 const SMALL: (u32, u32) = (1000, 700);
 
-const NOTES: &str = r#"# SimpMusic 9.9.0
+const NOTES: &str = r#"# Simplayer 9.9.0
 
 Thanks to **everyone** who tested the *beta*. Read the [full changelog](https://www.simpmusic.org/blogs) for more, or see https://github.com/maxrave-dev/SimpMusic.
 
@@ -64,14 +64,14 @@ Thanks to **everyone** who tested the *beta*. Read the [full changelog](https://
 - ~~Keep service alive~~ is gone.
 
 ### In this order
-1. Close SimpMusic.
+1. Close Simplayer.
 2. Install the new version.
 3. Open it again.
 
 > Back up your data before you update.
 
 ```
-simpmusic --version
+simplayer --version
 9.9.0 (a line that is far too long for the dialog, so that it has to stay on its own line and leave at the edge)
 ```
 

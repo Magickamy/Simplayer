@@ -70,7 +70,7 @@ impl Chip {
         match self {
             Self::Yours => t!(your_library),
             Self::Wrapped => t!(wrapped),
-            Self::Charts => t!(simpmusic_charts),
+            Self::Charts => t!(simplayer_charts),
             Self::YouTube => t!(your_youtube_playlists),
             Self::Local => t!(your_playlists),
             Self::Favorite => t!(favorite_playlists),

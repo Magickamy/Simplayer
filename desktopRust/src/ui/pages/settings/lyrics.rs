@@ -44,7 +44,7 @@ const HEADERS_EXAMPLE: &str = r#"{"key1":"value1","key2":"value2"}"#;
 
 pub fn source_name(id: &str) -> &'static str {
     match id {
-        "simpmusic" => t!(simpmusic_lyrics),
+        "simplayer" => t!(simplayer_lyrics),
         "spotify" => t!(spotify),
         "lrclib" => t!(lrclib),
         "better_lyrics" => t!(better_lyrics),

@@ -36,9 +36,9 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withContext
-import org.simpmusic.lyrics.SimpMusicLyricsClient
-import org.simpmusic.lyrics.models.request.AudioAnalysisBody
-import org.simpmusic.lyrics.models.request.GenreBody
+import org.simplayer.lyrics.SimplayerLyricsClient
+import org.simplayer.lyrics.models.request.AudioAnalysisBody
+import org.simplayer.lyrics.models.request.GenreBody
 
 /**
  * Shares what the device knows about a song's audio with the SimpMusic Lyrics server, in one request,
@@ -54,7 +54,7 @@ import org.simpmusic.lyrics.models.request.GenreBody
 internal class AudioAnalysisContributor(
     private val localDataSource: LocalDataSource,
     private val genreFetcher: SongGenreFetcher,
-    private val simpMusicLyrics: SimpMusicLyricsClient,
+    private val simplayerLyrics: SimplayerLyricsClient,
     private val dataStoreManager: DataStoreManager,
 ) {
     private val scope =
@@ -79,7 +79,7 @@ internal class AudioAnalysisContributor(
                 genreFetcher.awaitPending(videoId)
                 val body = bodyFor(videoId)
                 if (body.isEmpty()) return@launch
-                simpMusicLyrics
+                simplayerLyrics
                     .insertAudioAnalysis(body)
                     .onSuccess {
                         delivered = true

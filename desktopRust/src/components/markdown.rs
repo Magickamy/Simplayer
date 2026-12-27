@@ -443,7 +443,7 @@ mod tests {
 
     #[test]
     fn the_notes_of_a_release_become_headings_and_lists() {
-        let notes = "# SimpMusic 2.9.0\n\n## New\n- **Block songs**: out of `radio`. ([#2915](https://e/2915))\n- You and <artist>: plays\n\n## Fixed\n1. One\n2. Two\n   - under it\n";
+        let notes = "# Simplayer 2.9.0\n\n## New\n- **Block songs**: out of `radio`. ([#2915](https://e/2915))\n- You and <artist>: plays\n\n## Fixed\n1. One\n2. Two\n   - under it\n";
         let read = blocks(notes);
         let [
             (first, Block::Heading(1, title)),
@@ -459,7 +459,7 @@ mod tests {
         assert_eq!((*first, *second, *third), (2., 6., 4.));
         assert_eq!(
             (written(title), written(new)),
-            ("SimpMusic 2.9.0".into(), "New".into())
+            ("Simplayer 2.9.0".into(), "New".into())
         );
         assert_eq!(
             only_line(&news[0]),

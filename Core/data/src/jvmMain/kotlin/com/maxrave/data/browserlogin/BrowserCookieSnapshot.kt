@@ -41,7 +41,7 @@ import java.util.UUID
 
 /** Only disposable copies are opened by SQLite. No source DB connection or checkpoint is created. */
 internal class BrowserCookieSnapshot(
-    private val root: Path = Paths.get(System.getProperty("java.io.tmpdir"), "simpmusic-browser-login"),
+    private val root: Path = Paths.get(System.getProperty("java.io.tmpdir"), "simplayer-browser-login"),
 ) {
     fun <T> read(source: Path, block: (SQLiteConnection) -> T): T = withDirectory { directory ->
         val files = listOf(source, Paths.get("$source-wal"), Paths.get("$source-shm"))

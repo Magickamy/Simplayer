@@ -40,8 +40,8 @@ import coil3.request.CachePolicy
 import coil3.request.crossfade
 import com.magickamy.simplayer.utils.NetworkFirstInterceptor
 import okio.Path.Companion.toPath
-import org.simpmusic.discord.configDiscord
-import org.simpmusic.lastfm.configLastfm
+import org.simplayer.discord.configDiscord
+import org.simplayer.lastfm.configLastfm
 import com.maxrave.common.SELECTED_LANGUAGE
 import com.maxrave.common.SUPPORTED_LANGUAGE
 import platform.Foundation.NSLocale

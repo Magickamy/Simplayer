@@ -133,7 +133,7 @@ fn relist<T>(
 
 /// The credit every page ends with.
 fn end_of_page() -> EndOfPage {
-    EndOfPage::with_credit(i18n::year(), env!("SIMPMUSIC_VERSION"))
+    EndOfPage::with_credit(i18n::year(), env!("SIMPLAYER_VERSION"))
 }
 
 /// A page's scrollbar, clear of its bar and of the player over it.

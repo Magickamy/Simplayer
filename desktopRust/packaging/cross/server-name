@@ -8,7 +8,7 @@ import sys
 
 ICON, ICON_GROUP = 3, 14
 # Two zeros: the end of the key, and one that brings the value to a multiple of four.
-OLD, NAME = ("\0\0".join(("FileDescription", text)) for text in ("OpenJDK Platform binary", "SimpMusic Server"))
+OLD, NAME = ("\0\0".join(("FileDescription", text)) for text in ("OpenJDK Platform binary", "Simplayer Server"))
 RESOURCES, SIGNATURE = 2, 4
 
 
@@ -123,7 +123,7 @@ old, name = OLD.encode("utf-16le"), NAME.encode("utf-16le")
 assert made.count(old) == 1, "the launcher does not say what it said"
 at = made.index(old)
 made = bytearray(made.replace(old, name.ljust(len(old), b"\0")))
-struct.pack_into("<H", made, at - 4, len("SimpMusic Server") + 1)
+struct.pack_into("<H", made, at - 4, len("Simplayer Server") + 1)
 
 data += b"\0" * (align(len(data), file_align) - len(data))
 row = table + 40 * sections

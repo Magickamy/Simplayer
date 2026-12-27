@@ -361,7 +361,7 @@ impl Launch {
         let later = || DialogAction::new(t!(later), act(Self::later));
         let review = {
             let launch = launch.clone();
-            dialog("review", t!(enjoying_simpmusic), Request::Review)
+            dialog("review", t!(enjoying_simplayer), Request::Review)
                 .logo()
                 .child(move || {
                     let launch = launch.clone();

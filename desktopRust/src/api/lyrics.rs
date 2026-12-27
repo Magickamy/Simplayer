@@ -157,7 +157,7 @@ pub fn saved_translation(client: &Client, id: &str, language: &str) -> Request<O
 
 pub fn community_translation(client: &Client, id: &str, language: &str) -> Request<Option<Lyrics>> {
     client.get(
-        "/lyrics/translation/simpmusic",
+        "/lyrics/translation/simplayer",
         &[("videoId", id), ("language", language)],
     )
 }

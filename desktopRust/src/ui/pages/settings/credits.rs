@@ -75,7 +75,7 @@ impl Render for Credits {
             .child(gap(30.))
             .child(Text::new(t!(app_name)).role(Role::TitleLarge).size(22.))
             .child(
-                Text::new(t!(version_format, env!("SIMPMUSIC_VERSION")))
+                Text::new(t!(version_format, env!("SIMPLAYER_VERSION")))
                     .role(Role::BodySmall)
                     .size(13.),
             )

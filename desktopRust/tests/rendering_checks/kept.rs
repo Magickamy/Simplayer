@@ -33,7 +33,7 @@ use gpui_kit::{
     *,
 };
 use serde_json::json;
-use simpmusic_desktop::{
+use simplayer_desktop::{
     models::player::Event,
     ui::nav::{self, Route},
 };

@@ -90,7 +90,7 @@ impl Range {
 }
 
 /// The queue the Replay Mix plays in. The server lets a radio go on past its last song.
-const REPLAY_MIX: &str = "RDSIMPMUSICREPLAY";
+const REPLAY_MIX: &str = "RDSIMPLAYERREPLAY";
 
 impl Kind {
     /// None for a string that names no list. "cached" is one of Android's alone.
@@ -315,7 +315,7 @@ mod tests {
         for (name, id, queue) in [
             ("favorite", None, "Playlist Favorite"),
             ("downloaded", None, "Playlist Downloaded"),
-            ("replay_mix", Some("RDSIMPMUSICREPLAY"), "Replay Mix"),
+            ("replay_mix", Some("RDSIMPLAYERREPLAY"), "Replay Mix"),
             ("artist_liked_UC1", None, "Playlist Liked songs · Mỹ Tâm"),
             ("top_tracks", None, "Your top tracks"),
         ] {

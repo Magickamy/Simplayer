@@ -43,7 +43,7 @@ class DutiesTest {
         val line = crashLine("worker \"1\"", IllegalStateException("first\nsecond"))
 
         assertFalse(line.contains('\n'))
-        val prefix = "SIMPMUSIC_SERVER crash="
+        val prefix = "SIMPLAYER_SERVER crash="
         assertTrue(line.startsWith(prefix))
         val crash = line.removePrefix(prefix).decodeBody<ServerCrashDto>()
         assertEquals("worker \"1\"", crash.thread)

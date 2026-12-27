@@ -672,7 +672,7 @@ val mpvSetupLinuxCi by tasks.registering {
             return@doLast
         }
 
-        val tag = "simpmusic-libmpv:$mpvVersion"
+        val tag = "simplayer-libmpv:$mpvVersion"
         logger.lifecycle("[mpv-multi] Building $tag (libplacebo + FFmpeg + mpv from source, ~20-40 min cold)")
         runChecked("docker", "build", "-t", tag, dockerDir.absolutePath)
 

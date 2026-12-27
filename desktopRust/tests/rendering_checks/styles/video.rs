@@ -35,7 +35,7 @@ use gpui_kit::{
 };
 use image::{Rgba, RgbaImage};
 use serde_json::{Value, json};
-use simpmusic_desktop::ui::{
+use simplayer_desktop::ui::{
     nav::{self, Route},
     player,
 };
@@ -507,7 +507,7 @@ fn keys(stage: &mut Stage) -> Result<()> {
         stage.screen.update(|w, cx| w.press(key, cx))?;
         stage.settle()
     };
-    stage.screen.update(simpmusic_desktop::platform::attach)?;
+    stage.screen.update(simplayer_desktop::platform::attach)?;
     press(stage, "f11")?;
     ensure!(full(stage)?, "F11 did nothing");
     press(stage, "f11")?;

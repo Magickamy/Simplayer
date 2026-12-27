@@ -23,7 +23,7 @@
 fn main() {
     // run.sh asks for this once after a build.
     if std::env::args().nth(1).as_deref() == Some("--prepare") {
-        return simpmusic_desktop::server::prepare();
+        return simplayer_desktop::server::prepare();
     }
-    simpmusic_desktop::ui::shell::run();
+    simplayer_desktop::ui::shell::run();
 }

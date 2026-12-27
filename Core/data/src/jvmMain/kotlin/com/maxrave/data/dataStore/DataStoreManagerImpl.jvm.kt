@@ -41,7 +41,7 @@ actual fun createDataStoreInstance(): DataStore<Preferences> =
         storage =
             ReadsWaitForWritesStorage(
                 FileStorage(PreferencesFileSerializer) {
-                    File(getHomeFolderPath(listOf(".simpmusic")), "$SETTINGS_FILENAME.preferences_pb").absoluteFile
+                    File(getHomeFolderPath(listOf(".simplayer")), "$SETTINGS_FILENAME.preferences_pb").absoluteFile
                 },
             ),
     )
@@ -52,7 +52,7 @@ actual fun createLocalDataStore(name: String): DataStore<Preferences> =
         storage =
             ReadsWaitForWritesStorage(
                 FileStorage(PreferencesFileSerializer) {
-                    File(getHomeFolderPath(listOf(".simpmusic")), "$name.preferences_pb").absoluteFile
+                    File(getHomeFolderPath(listOf(".simplayer")), "$name.preferences_pb").absoluteFile
                 },
             ),
         // A file that cannot be read starts over empty instead of failing every write to it.

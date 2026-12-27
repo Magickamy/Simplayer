@@ -222,14 +222,14 @@ mod tests {
             promo("unknown-need", json!({"requires": ["a_new_thing"]})),
             promo(
                 "signed-out",
-                json!({"link": "simpmusic://library?tab=youtube_music_playlist"}),
+                json!({"link": "simplayer://library?tab=youtube_music_playlist"}),
             ),
             promo("nowhere", json!({"link": "http://simpmusic.org"})),
             promo("wrong-type", json!({"minVersion": 2})),
             json!("not an entry"),
             promo(
                 "fits",
-                json!({"minVersion": "2.9", "requires": ["linux", "macos", "local_tracking"], "link": "simpmusic://analytics"}),
+                json!({"minVersion": "2.9", "requires": ["linux", "macos", "local_tracking"], "link": "simplayer://analytics"}),
             ),
             promo("later", json!({})),
         ];
@@ -303,7 +303,7 @@ mod tests {
         let entries = vec![
             promo("banner", json!({})),
             words("elsewhere", json!({"placement": "home"})),
-            words("in-the-app", json!({"link": "simpmusic://analytics"})),
+            words("in-the-app", json!({"link": "simplayer://analytics"})),
             words("wordless", json!({"text": {"fr": "mots"}})),
             words("other-system", json!({"requires": ["linux"]})),
             words("first", json!({"requires": ["macos"], "minVersion": "2.9"})),

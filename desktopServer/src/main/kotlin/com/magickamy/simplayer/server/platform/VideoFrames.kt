@@ -21,9 +21,9 @@ package com.magickamy.simplayer.server.platform
 
 import com.maxrave.domain.data.player.AppOnScreen
 import com.maxrave.logger.Logger
-import com.simpmusic.media_jvm.mpv.MpvPlayer
-import com.simpmusic.media_jvm.mpv.MpvPlayerAdapter
-import com.simpmusic.media_jvm.mpv.MpvVideoFrameSource
+import com.simplayer.media_jvm.mpv.MpvPlayer
+import com.simplayer.media_jvm.mpv.MpvPlayerAdapter
+import com.simplayer.media_jvm.mpv.MpvVideoFrameSource
 import java.io.Closeable
 import java.io.IOException
 import java.lang.invoke.VarHandle
@@ -276,7 +276,7 @@ private val frameFolder: Path by lazy {
             os.startsWith("Windows") -> Path.of(System.getenv("LOCALAPPDATA") ?: home)
             else -> System.getenv("XDG_CACHE_HOME")?.let { Path.of(it) }?.takeIf { it.isAbsolute } ?: Path.of(home, ".cache")
         }
-    val folder = Files.createDirectories(cache.resolve("simpmusic-video"))
+    val folder = Files.createDirectories(cache.resolve("simplayer-video"))
     // What a server that was killed left behind: only one runs at a time.
     Files.newDirectoryStream(folder, "$FRAME_PREFIX*").use { left ->
         for (file in left) runCatching { Files.deleteIfExists(file) }

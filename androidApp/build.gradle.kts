@@ -194,7 +194,7 @@ dependencies {
 }
 
 sentry {
-    org.set("simpmusic")
+    org.set("simplayer")
     projectName.set("android")
     ignoredFlavors.set(setOf("foss"))
     ignoredBuildTypes.set(setOf("debug"))

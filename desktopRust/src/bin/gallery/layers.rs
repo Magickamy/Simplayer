@@ -20,7 +20,7 @@
 use super::{Gallery, Page};
 use anyhow::Result;
 use gpui_kit::{base::input::InputState, test::TestWindowExt as _, *};
-use simpmusic_desktop::{
+use simplayer_desktop::{
     components::{
         Anchor,
         button::{Button, ButtonKind},

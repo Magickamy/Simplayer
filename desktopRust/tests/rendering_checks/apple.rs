@@ -31,7 +31,7 @@ use gpui_kit::{
 };
 use image::{Rgba, RgbaImage};
 use serde_json::{Value, json};
-use simpmusic_desktop::ui::{
+use simplayer_desktop::ui::{
     nav::{self, Route},
     pages,
     player::{self, NowPlaying, apple},
@@ -196,7 +196,7 @@ pub(super) fn sheet(kind: &str, lines: &[&str]) -> Value {
             json!({ "startTimeMs": start.to_string(), "endTimeMs": "0", "words": words })
         })
         .collect();
-    json!({ "error": false, "lines": lines, "syncType": kind, "simpMusicLyrics": null, "id": "one" })
+    json!({ "error": false, "lines": lines, "syncType": kind, "simplayerLyrics": null, "id": "one" })
 }
 
 pub(super) const VERSE: [&str; 6] = [

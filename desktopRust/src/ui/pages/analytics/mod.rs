@@ -520,7 +520,7 @@ impl Analytics {
         }
         page.child(div().w_full().flex_shrink_0().child(EndOfPage::with_credit(
             i18n::year(),
-            env!("SIMPMUSIC_VERSION"),
+            env!("SIMPLAYER_VERSION"),
         )))
     }
 

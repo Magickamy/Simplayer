@@ -26,7 +26,7 @@ use gpui_kit::{
     test::{TestEventExt as _, TestWindowExt as _},
     *,
 };
-use simpmusic_desktop::{
+use simplayer_desktop::{
     components::{scrollbar::Scrollbar, slider::Slider},
     theme::Theme,
 };

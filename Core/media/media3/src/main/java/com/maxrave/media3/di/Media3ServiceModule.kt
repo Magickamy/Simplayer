@@ -114,8 +114,8 @@ import org.koin.android.ext.koin.androidContext
 import org.koin.core.context.loadKoinModules
 import org.koin.core.qualifier.named
 import org.koin.dsl.module
-import org.simpmusic.cast.initCast
-import org.simpmusic.cast.wrapWithCastPlayer
+import org.simplayer.cast.initCast
+import org.simplayer.cast.wrapWithCastPlayer
 import kotlin.time.Duration.Companion.seconds
 import com.maxrave.common.ITAG
 
@@ -705,7 +705,7 @@ fun setServiceActivitySession(
     (musicService as? SimpleMediaService.MusicBinder)?.setActivitySession(context, cls)
 }
 
-private const val CACHED_ITAG_KEY = "simpmusic_itag"
+private const val CACHED_ITAG_KEY = "simplayer_itag"
 
 /** The itag a googlevideo URL names in its query, or null. */
 internal fun itagOfUrl(url: String): Int? = Regex("[?&]itag=(\\d+)").find(url)?.groupValues?.get(1)?.toIntOrNull()

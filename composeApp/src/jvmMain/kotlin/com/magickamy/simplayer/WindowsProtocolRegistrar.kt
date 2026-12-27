@@ -44,7 +44,7 @@ internal enum class ProtocolRegistrationDecision {
  */
 object WindowsProtocolRegistrar {
     private const val TAG = "WindowsProtocolRegistrar"
-    private const val SCHEME = "simpmusic"
+    private const val SCHEME = "simplayer"
 
     /**
      * The Last.fm auth callback. Its scheme is fixed by the callback URL registered on the Last.fm
@@ -81,15 +81,15 @@ object WindowsProtocolRegistrar {
             }
 
             ProtocolRegistrationDecision.REGISTER -> {
-                register(SCHEME, "URL:SimpMusic Protocol", exePath)
-                register(LASTFM_SCHEME, "URL:SimpMusic Last.fm Callback", exePath)
+                register(SCHEME, "URL:Simplayer Protocol", exePath)
+                register(LASTFM_SCHEME, "URL:Simplayer Last.fm Callback", exePath)
             }
         }
     }
 
     internal fun decideRegistration(
         exePath: String,
-        isDevBuild: Boolean = System.getProperty("simpmusic.dev") == "true",
+        isDevBuild: Boolean = System.getProperty("simplayer.dev") == "true",
     ): ProtocolRegistrationDecision {
         val normalized = exePath.trim().trim('"').replace('\\', '/').lowercase()
         if (normalized.contains("/windowsapps/")) {
@@ -196,7 +196,7 @@ object WindowsProtocolRegistrar {
 
         if (appDir != null) {
             val exeFile =
-                listOf("SimpMusic.exe", "simpmusic.exe")
+                listOf("Simplayer.exe", "simplayer.exe")
                     .map { java.io.File(appDir, it) }
                     .firstOrNull { it.exists() }
             if (exeFile != null) {

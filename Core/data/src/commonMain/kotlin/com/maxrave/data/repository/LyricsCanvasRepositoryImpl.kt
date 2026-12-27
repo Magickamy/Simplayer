@@ -36,7 +36,7 @@ import com.maxrave.domain.data.model.lyrics.LyricsCandidate
 import com.maxrave.domain.data.model.lyrics.LyricsSource
 import com.maxrave.domain.data.model.lyrics.LyricsSourceAnswer
 import com.maxrave.domain.data.model.metadata.Lyrics
-import com.maxrave.domain.data.model.metadata.SimpMusicLyrics
+import com.maxrave.domain.data.model.metadata.SimplayerLyrics
 import com.maxrave.domain.data.model.metadata.lyricsContentId
 import com.maxrave.domain.extension.now
 import com.maxrave.domain.manager.DataStoreManager
@@ -67,20 +67,20 @@ import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withContext
 import kotlinx.coroutines.withTimeout
-import org.simpmusic.aiservice.AiClient
-import org.simpmusic.lyrics.FoundLyrics
-import org.simpmusic.lyrics.LyricsSearch
-import org.simpmusic.lyrics.SimpMusicLyricsApiException
-import org.simpmusic.lyrics.SimpMusicLyricsClient
-import org.simpmusic.lyrics.am.AMAlbumResource
-import org.simpmusic.lyrics.am.AMArtwork
-import org.simpmusic.lyrics.am.AMEditorialVideo
-import org.simpmusic.lyrics.am.AMMotionVideo
-import org.simpmusic.lyrics.am.AMSongWithAlbum
-import org.simpmusic.lyrics.am.toImageUrl
-import org.simpmusic.lyrics.models.request.LyricsBody
-import org.simpmusic.lyrics.models.request.TranslatedLyricsBody
-import org.simpmusic.lyrics.parser.parseTtmlLyrics
+import org.simplayer.aiservice.AiClient
+import org.simplayer.lyrics.FoundLyrics
+import org.simplayer.lyrics.LyricsSearch
+import org.simplayer.lyrics.SimplayerLyricsApiException
+import org.simplayer.lyrics.SimplayerLyricsClient
+import org.simplayer.lyrics.am.AMAlbumResource
+import org.simplayer.lyrics.am.AMArtwork
+import org.simplayer.lyrics.am.AMEditorialVideo
+import org.simplayer.lyrics.am.AMMotionVideo
+import org.simplayer.lyrics.am.AMSongWithAlbum
+import org.simplayer.lyrics.am.toImageUrl
+import org.simplayer.lyrics.models.request.LyricsBody
+import org.simplayer.lyrics.models.request.TranslatedLyricsBody
+import org.simplayer.lyrics.parser.parseTtmlLyrics
 import kotlin.math.abs
 import kotlin.time.Clock
 import kotlin.time.Duration.Companion.seconds
@@ -90,7 +90,7 @@ internal class LyricsCanvasRepositoryImpl(
     private val localDataSource: LocalDataSource,
     private val youTube: YouTube,
     private val spotify: Spotify,
-    private val simpMusicLyrics: SimpMusicLyricsClient,
+    private val simplayerLyrics: SimplayerLyricsClient,
     private val aiClient: AiClient,
 ) : LyricsCanvasRepository {
     /**
@@ -329,7 +329,7 @@ internal class LyricsCanvasRepositoryImpl(
                 // than no answer at all here.
                 val byAlbum =
                     albumName?.let { name ->
-                        simpMusicLyrics
+                        simplayerLyrics
                             .searchAMAlbum("$name $artist".cleanForSearch(), limit = AM_SEARCH_LIMIT)
                             .onFailure { Logger.e(AM_ARTWORK_TAG, "album search failed: ${it.message}") }
                             .getOrNull()
@@ -341,7 +341,7 @@ internal class LyricsCanvasRepositoryImpl(
                 // this goes through songs; the album name, when known, still decides between the
                 // several albums a track can legitimately appear on.
                 val album =
-                    byAlbum ?: simpMusicLyrics
+                    byAlbum ?: simplayerLyrics
                         .searchAMSongsWithAlbums("${song.title} $artist".cleanForSearch(), limit = AM_SEARCH_LIMIT)
                         .onFailure { Logger.e(AM_ARTWORK_TAG, "song search failed: ${it.message}") }
                         .getOrNull()
@@ -370,7 +370,7 @@ internal class LyricsCanvasRepositoryImpl(
                 // platforms different results for the same track. Falls back to the master url,
                 // which still plays — just not as cheaply.
                 val url =
-                    simpMusicLyrics
+                    simplayerLyrics
                         .selectAMRendition(master, AM_MIN_RENDITION_WIDTH)
                         .getOrNull()
                         ?: master
@@ -543,7 +543,7 @@ internal class LyricsCanvasRepositoryImpl(
                     ).replace("  ", " ")
                     .replace(Regex("([()])"), "")
                     .replace(".", " ")
-            simpMusicLyrics
+            simplayerLyrics
                 .searchLrclibLyrics(qtrack, qartist, duration)
                 .onSuccess {
                     // A search with no match must still answer: the caller falls back to the
@@ -584,7 +584,7 @@ internal class LyricsCanvasRepositoryImpl(
                     ).replace("  ", " ")
                     .replace(Regex("([()])"), "")
                     .replace(".", " ")
-            simpMusicLyrics
+            simplayerLyrics
                 .searchBetterLyrics(qtrack, qartist, duration)
                 .onSuccess { ttml ->
                     if (ttml.isNullOrEmpty()) {
@@ -620,10 +620,10 @@ internal class LyricsCanvasRepositoryImpl(
         search: LyricsSearch,
     ): Result<List<FoundLyrics>> =
         when (source) {
-            LyricsSource.LRC_RED -> simpMusicLyrics.findLrcRedLyrics(search)
-            LyricsSource.KUGOU -> simpMusicLyrics.findKuGouLyrics(search)
-            LyricsSource.NETEASE -> simpMusicLyrics.findNetEaseLyrics(search)
-            LyricsSource.LRCLIB -> simpMusicLyrics.findLrclibLyrics(search)
+            LyricsSource.LRC_RED -> simplayerLyrics.findLrcRedLyrics(search)
+            LyricsSource.KUGOU -> simplayerLyrics.findKuGouLyrics(search)
+            LyricsSource.NETEASE -> simplayerLyrics.findNetEaseLyrics(search)
+            LyricsSource.LRCLIB -> simplayerLyrics.findLrclibLyrics(search)
             else -> throw IllegalArgumentException("$source is not searched by name")
         }
 
@@ -643,10 +643,10 @@ internal class LyricsCanvasRepositoryImpl(
 
             suspend fun ask(source: LyricsSource): List<LyricsCandidate> =
                 when (source) {
-                    LyricsSource.SIMPMUSIC ->
-                        simpMusicLyrics
+                    LyricsSource.SIMPLAYER ->
+                        simplayerLyrics
                             .getLyrics(videoId)
-                            .recoverCatching { if ((it as? SimpMusicLyricsApiException)?.code == 404) emptyList() else throw it }
+                            .recoverCatching { if ((it as? SimplayerLyricsApiException)?.code == 404) emptyList() else throw it }
                             .getOrThrow()
                             .mapNotNull { copy ->
                                 copy.toLyrics()?.let { lyrics ->
@@ -655,7 +655,7 @@ internal class LyricsCanvasRepositoryImpl(
                                         title = copy.songTitle,
                                         artist = copy.artistName,
                                         durationSeconds = copy.durationSeconds,
-                                        lyrics = lyrics.copy(simpMusicLyrics = SimpMusicLyrics(id = copy.id, vote = copy.vote)),
+                                        lyrics = lyrics.copy(simplayerLyrics = SimplayerLyrics(id = copy.id, vote = copy.vote)),
                                     )
                                 }
                             }
@@ -712,7 +712,7 @@ internal class LyricsCanvasRepositoryImpl(
 
     override fun getArtistEditorial(artistName: String): Flow<Resource<ArtistEditorial>> =
         flow {
-            simpMusicLyrics
+            simplayerLyrics
                 .searchAMArtist(artistName, limit = 1)
                 .onSuccess { artists ->
                     val id = artists.firstOrNull()?.id
@@ -724,7 +724,7 @@ internal class LyricsCanvasRepositoryImpl(
                         emit(Resource.Success(ArtistEditorial(logo = null, motion = null)))
                         return@onSuccess
                     }
-                    simpMusicLyrics
+                    simplayerLyrics
                         .getAMArtist(id)
                         .onSuccess { artist ->
                             val attributes = artist?.attributes
@@ -782,7 +782,7 @@ internal class LyricsCanvasRepositoryImpl(
 
     /** Falls back to the master, which still plays — just not as cheaply. */
     private suspend fun resolveAMRendition(master: String): String =
-        simpMusicLyrics
+        simplayerLyrics
             .selectAMRendition(master, AM_MIN_RENDITION_WIDTH)
             .getOrNull() ?: master
 
@@ -806,43 +806,43 @@ internal class LyricsCanvasRepositoryImpl(
         }.flowOn(Dispatchers.IO)
 
     // SimpMusic Lyrics
-    private val simpMusicLyricsTag = "SimpMusicLyricsRepository"
+    private val simplayerLyricsTag = "SimplayerLyricsRepository"
 
     /** A 404 only means nobody has added lyrics for this song yet; anything else is a real failure. */
-    private fun logSimpMusicLyricsFailure(
+    private fun logSimplayerLyricsFailure(
         what: String,
         error: Throwable,
     ) {
         val message = "$what: ${error.message}"
-        if ((error as? SimpMusicLyricsApiException)?.code == 404) {
-            Logger.d(simpMusicLyricsTag, message)
+        if ((error as? SimplayerLyricsApiException)?.code == 404) {
+            Logger.d(simplayerLyricsTag, message)
         } else {
-            Logger.e(simpMusicLyricsTag, message)
+            Logger.e(simplayerLyricsTag, message)
         }
     }
 
-    override fun getSimpMusicLyrics(videoId: String): Flow<Resource<Lyrics>> =
+    override fun getSimplayerLyrics(videoId: String): Flow<Resource<Lyrics>> =
         flow {
-            simpMusicLyrics
+            simplayerLyrics
                 .getLyrics(videoId)
                 .onSuccess { lyrics ->
-                    Logger.d(simpMusicLyricsTag, "Lyrics found: $lyrics")
+                    Logger.d(simplayerLyricsTag, "Lyrics found: $lyrics")
                     val result = lyrics.firstOrNull()
                     if (result == null) {
-                        Logger.w(simpMusicLyricsTag, "No lyrics found for videoId: $videoId")
+                        Logger.w(simplayerLyricsTag, "No lyrics found for videoId: $videoId")
                         emit(Resource.Error<Lyrics>("No lyrics found"))
                         return@onSuccess
                     }
                     val appLyrics =
                         result.toLyrics()?.copy(
-                            simpMusicLyrics =
-                                SimpMusicLyrics(
+                            simplayerLyrics =
+                                SimplayerLyrics(
                                     id = result.id,
                                     vote = result.vote,
                                 ),
                         )
                     if (appLyrics == null) {
-                        Logger.w(simpMusicLyricsTag, "Failed to convert lyrics for videoId: $videoId")
+                        Logger.w(simplayerLyricsTag, "Failed to convert lyrics for videoId: $videoId")
                         emit(Resource.Error<Lyrics>("Failed to convert lyrics"))
                         return@onSuccess
                     }
@@ -852,28 +852,28 @@ internal class LyricsCanvasRepositoryImpl(
                         ),
                     )
                 }.onFailure {
-                    logSimpMusicLyricsFailure("Get Lyrics Error", it)
+                    logSimplayerLyricsFailure("Get Lyrics Error", it)
                     emit(Resource.Error<Lyrics>(it.message ?: "Failed to get lyrics"))
                 }
         }.flowOn(Dispatchers.IO)
 
-    override fun getSimpMusicTranslatedLyrics(
+    override fun getSimplayerTranslatedLyrics(
         videoId: String,
         language: String,
     ): Flow<Resource<Lyrics>> =
         flow {
-            simpMusicLyrics
+            simplayerLyrics
                 .getTranslatedLyrics(videoId, language)
                 .onSuccess { lyrics ->
-                    Logger.d(simpMusicLyricsTag, "Translated Lyrics found: ${lyrics.toLyrics()}")
+                    Logger.d(simplayerLyricsTag, "Translated Lyrics found: ${lyrics.toLyrics()}")
                     emit(
                         Resource.Success<Lyrics>(
                             lyrics
                                 .toLyrics()
                                 .copy(
                                     id = lyrics.id,
-                                    simpMusicLyrics =
-                                        SimpMusicLyrics(
+                                    simplayerLyrics =
+                                        SimplayerLyrics(
                                             id = lyrics.id,
                                             vote = lyrics.vote,
                                         ),
@@ -881,39 +881,39 @@ internal class LyricsCanvasRepositoryImpl(
                         ),
                     )
                 }.onFailure {
-                    logSimpMusicLyricsFailure("Get Translated Lyrics Error", it)
+                    logSimplayerLyricsFailure("Get Translated Lyrics Error", it)
                     emit(Resource.Error<Lyrics>(it.message ?: "Failed to get translated lyrics"))
                 }
         }.flowOn(Dispatchers.IO)
 
-    override fun voteSimpMusicLyrics(
+    override fun voteSimplayerLyrics(
         lyricsId: String,
         upvote: Boolean,
     ): Flow<Resource<String>> =
         flow {
-            simpMusicLyrics
+            simplayerLyrics
                 .voteLyrics(lyricsId, upvote)
                 .onSuccess {
-                    Logger.d(simpMusicLyricsTag, "Vote Lyrics Success: $it")
+                    Logger.d(simplayerLyricsTag, "Vote Lyrics Success: $it")
                     emit(Resource.Success(it.id))
                 }.onFailure {
-                    Logger.e(simpMusicLyricsTag, "Vote Lyrics Error: ${it.message}")
+                    Logger.e(simplayerLyricsTag, "Vote Lyrics Error: ${it.message}")
                     emit(Resource.Error<String>(it.message ?: "Failed to vote lyrics"))
                 }
         }.flowOn(Dispatchers.IO)
 
-    override fun voteSimpMusicTranslatedLyrics(
+    override fun voteSimplayerTranslatedLyrics(
         translatedLyricsId: String,
         upvote: Boolean,
     ): Flow<Resource<String>> =
         flow {
-            simpMusicLyrics
+            simplayerLyrics
                 .voteTranslatedLyrics(translatedLyricsId, upvote)
                 .onSuccess {
-                    Logger.d(simpMusicLyricsTag, "Vote Translated Lyrics Success: $it")
+                    Logger.d(simplayerLyricsTag, "Vote Translated Lyrics Success: $it")
                     emit(Resource.Success(it.id))
                 }.onFailure {
-                    Logger.e(simpMusicLyricsTag, "Vote Translated Lyrics Error: ${it.message}")
+                    Logger.e(simplayerLyricsTag, "Vote Translated Lyrics Error: ${it.message}")
                     emit(Resource.Error<String>(it.message ?: "Failed to vote translated lyrics"))
                 }
         }.flowOn(Dispatchers.IO)
@@ -933,35 +933,35 @@ internal class LyricsCanvasRepositoryImpl(
         lyricsId: String,
     ): Boolean = localDataSource.isLyricsDeleted(videoId, provider, lyricsId)
 
-    override fun deleteSimpMusicLyrics(
+    override fun deleteSimplayerLyrics(
         lyricsId: String,
         contributorEmail: String,
     ): Flow<Resource<String>> =
         flow {
-            simpMusicLyrics
+            simplayerLyrics
                 .deleteLyrics(lyricsId, contributorEmail)
                 .onSuccess { emit(Resource.Success(it.id)) }
                 .onFailure {
-                    logSimpMusicLyricsFailure("Delete Lyrics Error", it)
+                    logSimplayerLyricsFailure("Delete Lyrics Error", it)
                     emit(Resource.Error<String>(it.message ?: "Failed to delete lyrics"))
                 }
         }.flowOn(Dispatchers.IO)
 
-    override fun deleteSimpMusicTranslatedLyrics(
+    override fun deleteSimplayerTranslatedLyrics(
         translatedLyricsId: String,
         contributorEmail: String,
     ): Flow<Resource<String>> =
         flow {
-            simpMusicLyrics
+            simplayerLyrics
                 .deleteTranslatedLyrics(translatedLyricsId, contributorEmail)
                 .onSuccess { emit(Resource.Success(it.id)) }
                 .onFailure {
-                    logSimpMusicLyricsFailure("Delete Translated Lyrics Error", it)
+                    logSimplayerLyricsFailure("Delete Translated Lyrics Error", it)
                     emit(Resource.Error<String>(it.message ?: "Failed to delete translated lyrics"))
                 }
         }.flowOn(Dispatchers.IO)
 
-    override fun insertSimpMusicLyrics(
+    override fun insertSimplayerLyrics(
         dataStoreManager: DataStoreManager,
         track: Track,
         duration: Int,
@@ -989,7 +989,7 @@ internal class LyricsCanvasRepositoryImpl(
                     null
                 }
             val (contributorName, contributorEmail) = dataStoreManager.contributorName.first() to dataStoreManager.contributorEmail.first()
-            simpMusicLyrics
+            simplayerLyrics
                 .insertLyrics(
                     LyricsBody(
                         videoId = track.videoId,
@@ -1005,15 +1005,15 @@ internal class LyricsCanvasRepositoryImpl(
                         trackType = if (track.thumbnails?.firstOrNull()?.let { it.width == it.height && it.width > 0 } == true) "SONG" else "VIDEO",
                     ),
                 ).onSuccess {
-                    Logger.d(simpMusicLyricsTag, "Inserted Lyrics: $it")
+                    Logger.d(simplayerLyricsTag, "Inserted Lyrics: $it")
                     emit(Resource.Success(it.id))
                 }.onFailure {
-                    Logger.e(simpMusicLyricsTag, "Insert Lyrics Error: ${it.message}")
+                    Logger.e(simplayerLyricsTag, "Insert Lyrics Error: ${it.message}")
                     emit(Resource.Error<String>(it.message ?: "Failed to insert lyrics"))
                 }
         }.flowOn(Dispatchers.IO)
 
-    override fun insertSimpMusicTranslatedLyrics(
+    override fun insertSimplayerTranslatedLyrics(
         dataStoreManager: DataStoreManager,
         track: Track,
         translatedLyrics: Lyrics,
@@ -1028,7 +1028,7 @@ internal class LyricsCanvasRepositoryImpl(
                 return@flow
             }
             val (contributorName, contributorEmail) = dataStoreManager.contributorName.first() to dataStoreManager.contributorEmail.first()
-            simpMusicLyrics
+            simplayerLyrics
                 .insertTranslatedLyrics(
                     TranslatedLyricsBody(
                         videoId = track.videoId,
@@ -1038,10 +1038,10 @@ internal class LyricsCanvasRepositoryImpl(
                         contributorEmail = contributorEmail,
                     ),
                 ).onSuccess {
-                    Logger.d(simpMusicLyricsTag, "Inserted Translated Lyrics: $it")
+                    Logger.d(simplayerLyricsTag, "Inserted Translated Lyrics: $it")
                     emit(Resource.Success(it.id))
                 }.onFailure {
-                    Logger.e(simpMusicLyricsTag, "Insert Translated Lyrics Error: ${it.message}")
+                    Logger.e(simplayerLyricsTag, "Insert Translated Lyrics Error: ${it.message}")
                     emit(Resource.Error<String>(it.message ?: "Failed to insert translated lyrics"))
                 }
         }.flowOn(Dispatchers.IO)

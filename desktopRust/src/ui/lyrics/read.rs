@@ -33,7 +33,7 @@ pub enum Provider {
 }
 
 impl Provider {
-    pub const SIMPMUSIC: Self = Self::Source(Source::SimpMusic);
+    pub const SIMPLAYER: Self = Self::Source(Source::Simplayer);
 
     pub fn source(self) -> Option<Source> {
         match self {

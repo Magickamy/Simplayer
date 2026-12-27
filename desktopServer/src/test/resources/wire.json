@@ -852,7 +852,7 @@
                     }
                 ],
                 "syncType": "2026-12-25T10:00:00",
-                "simpMusicLyrics": {
+                "simplayerLyrics": {
                     "id": "2026-12-25T10:00:00",
                     "vote": 1
                 },
@@ -863,14 +863,14 @@
         "optional": [
             ".lyrics.error",
             ".lyrics.lines.[].syllables",
-            ".lyrics.simpMusicLyrics",
+            ".lyrics.simplayerLyrics",
             ".lyrics.id"
         ],
         "nullable": [
             ".lyrics.lines",
             ".lyrics.lines.[].syllables",
             ".lyrics.syncType",
-            ".lyrics.simpMusicLyrics",
+            ".lyrics.simplayerLyrics",
             ".lyrics.id",
             ".pickedFrom"
         ]
@@ -1305,7 +1305,7 @@
                     }
                 ],
                 "syncType": "2026-12-25T10:00:00",
-                "simpMusicLyrics": {
+                "simplayerLyrics": {
                     "id": "2026-12-25T10:00:00",
                     "vote": 1
                 },
@@ -1315,14 +1315,14 @@
         "optional": [
             ".lyrics.error",
             ".lyrics.lines.[].syllables",
-            ".lyrics.simpMusicLyrics",
+            ".lyrics.simplayerLyrics",
             ".lyrics.id"
         ],
         "nullable": [
             ".lyrics.lines",
             ".lyrics.lines.[].syllables",
             ".lyrics.syncType",
-            ".lyrics.simpMusicLyrics",
+            ".lyrics.simplayerLyrics",
             ".lyrics.id"
         ]
     },
@@ -2879,7 +2879,7 @@
                 }
             ],
             "syncType": "2026-12-25T10:00:00",
-            "simpMusicLyrics": {
+            "simplayerLyrics": {
                 "id": "2026-12-25T10:00:00",
                 "vote": 1
             },
@@ -2888,14 +2888,14 @@
         "optional": [
             ".error",
             ".lines.[].syllables",
-            ".simpMusicLyrics",
+            ".simplayerLyrics",
             ".id"
         ],
         "nullable": [
             ".lines",
             ".lines.[].syllables",
             ".syncType",
-            ".simpMusicLyrics",
+            ".simplayerLyrics",
             ".id"
         ]
     },
@@ -2917,7 +2917,7 @@
                     }
                 ],
                 "syncType": "2026-12-25T10:00:00",
-                "simpMusicLyrics": {
+                "simplayerLyrics": {
                     "id": "2026-12-25T10:00:00",
                     "vote": 1
                 },
@@ -2927,7 +2927,7 @@
         "optional": [
             ".lyrics.error",
             ".lyrics.lines.[].syllables",
-            ".lyrics.simpMusicLyrics",
+            ".lyrics.simplayerLyrics",
             ".lyrics.id"
         ],
         "nullable": [
@@ -2935,7 +2935,7 @@
             ".lyrics.lines",
             ".lyrics.lines.[].syllables",
             ".lyrics.syncType",
-            ".lyrics.simpMusicLyrics",
+            ".lyrics.simplayerLyrics",
             ".lyrics.id"
         ]
     },
@@ -2962,7 +2962,7 @@
                     }
                 ],
                 "syncType": "2026-12-25T10:00:00",
-                "simpMusicLyrics": {
+                "simplayerLyrics": {
                     "id": "2026-12-25T10:00:00",
                     "vote": 1
                 },
@@ -2981,7 +2981,7 @@
                     }
                 ],
                 "syncType": "2026-12-25T10:00:00",
-                "simpMusicLyrics": {
+                "simplayerLyrics": {
                     "id": "2026-12-25T10:00:00",
                     "vote": 1
                 },
@@ -2991,25 +2991,25 @@
         "optional": [
             ".lyrics.error",
             ".lyrics.lines.[].syllables",
-            ".lyrics.simpMusicLyrics",
+            ".lyrics.simplayerLyrics",
             ".lyrics.id",
             ".translation",
             ".translation.error",
             ".translation.lines.[].syllables",
-            ".translation.simpMusicLyrics",
+            ".translation.simplayerLyrics",
             ".translation.id"
         ],
         "nullable": [
             ".lyrics.lines",
             ".lyrics.lines.[].syllables",
             ".lyrics.syncType",
-            ".lyrics.simpMusicLyrics",
+            ".lyrics.simplayerLyrics",
             ".lyrics.id",
             ".translation",
             ".translation.lines",
             ".translation.lines.[].syllables",
             ".translation.syncType",
-            ".translation.simpMusicLyrics",
+            ".translation.simplayerLyrics",
             ".translation.id"
         ]
     },
@@ -3082,7 +3082,7 @@
                             }
                         ],
                         "syncType": "2026-12-25T10:00:00",
-                        "simpMusicLyrics": {
+                        "simplayerLyrics": {
                             "id": "2026-12-25T10:00:00",
                             "vote": 1
                         },
@@ -3095,7 +3095,7 @@
         "optional": [
             ".candidates.[].lyrics.error",
             ".candidates.[].lyrics.lines.[].syllables",
-            ".candidates.[].lyrics.simpMusicLyrics",
+            ".candidates.[].lyrics.simplayerLyrics",
             ".candidates.[].lyrics.id"
         ],
         "nullable": [
@@ -3103,7 +3103,7 @@
             ".candidates.[].lyrics.lines",
             ".candidates.[].lyrics.lines.[].syllables",
             ".candidates.[].lyrics.syncType",
-            ".candidates.[].lyrics.simpMusicLyrics",
+            ".candidates.[].lyrics.simplayerLyrics",
             ".candidates.[].lyrics.id"
         ]
     },
@@ -6439,7 +6439,7 @@
                     }
                 ],
                 "syncType": "2026-12-25T10:00:00",
-                "simpMusicLyrics": {
+                "simplayerLyrics": {
                     "id": "2026-12-25T10:00:00",
                     "vote": 1
                 },
@@ -6450,14 +6450,14 @@
         "optional": [
             ".lyrics.error",
             ".lyrics.lines.[].syllables",
-            ".lyrics.simpMusicLyrics",
+            ".lyrics.simplayerLyrics",
             ".lyrics.id"
         ],
         "nullable": [
             ".lyrics.lines",
             ".lyrics.lines.[].syllables",
             ".lyrics.syncType",
-            ".lyrics.simpMusicLyrics",
+            ".lyrics.simplayerLyrics",
             ".lyrics.id"
         ]
     },
@@ -6583,7 +6583,7 @@
                     }
                 ],
                 "syncType": "2026-12-25T10:00:00",
-                "simpMusicLyrics": {
+                "simplayerLyrics": {
                     "id": "2026-12-25T10:00:00",
                     "vote": 1
                 },
@@ -6594,7 +6594,7 @@
         "optional": [
             ".lyrics.error",
             ".lyrics.lines.[].syllables",
-            ".lyrics.simpMusicLyrics",
+            ".lyrics.simplayerLyrics",
             ".lyrics.id",
             ".pickedFrom"
         ],
@@ -6602,7 +6602,7 @@
             ".lyrics.lines",
             ".lyrics.lines.[].syllables",
             ".lyrics.syncType",
-            ".lyrics.simpMusicLyrics",
+            ".lyrics.simplayerLyrics",
             ".lyrics.id",
             ".pickedFrom"
         ]
@@ -6624,7 +6624,7 @@
                     }
                 ],
                 "syncType": "2026-12-25T10:00:00",
-                "simpMusicLyrics": {
+                "simplayerLyrics": {
                     "id": "2026-12-25T10:00:00",
                     "vote": 1
                 },
@@ -6634,14 +6634,14 @@
         "optional": [
             ".lyrics.error",
             ".lyrics.lines.[].syllables",
-            ".lyrics.simpMusicLyrics",
+            ".lyrics.simplayerLyrics",
             ".lyrics.id"
         ],
         "nullable": [
             ".lyrics.lines",
             ".lyrics.lines.[].syllables",
             ".lyrics.syncType",
-            ".lyrics.simpMusicLyrics",
+            ".lyrics.simplayerLyrics",
             ".lyrics.id"
         ]
     },

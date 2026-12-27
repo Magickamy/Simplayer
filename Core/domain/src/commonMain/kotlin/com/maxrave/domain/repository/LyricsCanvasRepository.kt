@@ -148,31 +148,31 @@ interface LyricsCanvasRepository {
         targetLanguage: String,
     ): Flow<Resource<Lyrics>>
 
-    fun getSimpMusicLyrics(videoId: String): Flow<Resource<Lyrics>>
+    fun getSimplayerLyrics(videoId: String): Flow<Resource<Lyrics>>
 
-    fun getSimpMusicTranslatedLyrics(
+    fun getSimplayerTranslatedLyrics(
         videoId: String,
         language: String,
     ): Flow<Resource<Lyrics>>
 
-    fun voteSimpMusicLyrics(
+    fun voteSimplayerLyrics(
         lyricsId: String,
         upvote: Boolean,
     ): Flow<Resource<String>>
 
-    fun voteSimpMusicTranslatedLyrics(
+    fun voteSimplayerTranslatedLyrics(
         translatedLyricsId: String,
         upvote: Boolean,
     ): Flow<Resource<String>>
 
     /** Deletes SimpMusic lyrics [lyricsId]; allowed only under the [contributorEmail] they were contributed with. */
-    fun deleteSimpMusicLyrics(
+    fun deleteSimplayerLyrics(
         lyricsId: String,
         contributorEmail: String,
     ): Flow<Resource<String>>
 
     /** Deletes SimpMusic translation [translatedLyricsId]; the server allows it only for its [contributorEmail]. */
-    fun deleteSimpMusicTranslatedLyrics(
+    fun deleteSimplayerTranslatedLyrics(
         translatedLyricsId: String,
         contributorEmail: String,
     ): Flow<Resource<String>>
@@ -193,14 +193,14 @@ interface LyricsCanvasRepository {
         lyricsId: String,
     ): Boolean
 
-    fun insertSimpMusicLyrics(
+    fun insertSimplayerLyrics(
         dataStoreManager: DataStoreManager,
         track: Track,
         duration: Int,
         lyrics: Lyrics,
     ): Flow<Resource<String>>
 
-    fun insertSimpMusicTranslatedLyrics(
+    fun insertSimplayerTranslatedLyrics(
         dataStoreManager: DataStoreManager,
         track: Track,
         translatedLyrics: Lyrics,

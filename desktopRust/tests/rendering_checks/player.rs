@@ -32,7 +32,7 @@ use gpui_kit::{
     *,
 };
 use serde_json::{Value, json};
-use simpmusic_desktop::{
+use simplayer_desktop::{
     models::now_playing::Rating,
     ui::{
         nav::{self, Route},

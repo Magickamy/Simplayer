@@ -29,7 +29,7 @@ use gpui_kit::{
     *,
 };
 use serde_json::{Value, json};
-use simpmusic_desktop::{
+use simplayer_desktop::{
     i18n::{self, keys},
     models::track::Track,
     t,

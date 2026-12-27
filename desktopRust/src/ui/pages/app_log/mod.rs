@@ -268,7 +268,7 @@ impl AppLog {
     fn save(&mut self, cx: &mut Context<Self>) {
         let files = self.files.clone();
         let make = move || {
-            let version = env!("SIMPMUSIC_VERSION");
+            let version = env!("SIMPLAYER_VERSION");
             Ok(export(&files.app, &files.error, version, &files.os).into_bytes())
         };
         let saved = share::save(export_name(&jiff::ZonedDateTime::now()), make, cx);

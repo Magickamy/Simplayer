@@ -30,7 +30,7 @@ use gpui_kit::{
     *,
 };
 use serde_json::{Value, json};
-use simpmusic_desktop::ui::player;
+use simplayer_desktop::ui::player;
 use std::time::Duration;
 
 const PLAY_PAUSE: &str = "/player/play-pause";

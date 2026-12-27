@@ -120,19 +120,19 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: desktop-appimage
-          path: desktopRust/dist/SimpMusic-x86_64.AppImage
+          path: desktopRust/dist/Simplayer-x86_64.AppImage
           if-no-files-found: error
 
       - name: Upload Windows offline installer
         uses: actions/upload-artifact@v4
         with:
           name: desktop-windows
-          path: desktopRust/dist/SimpMusic-Windows-installer.zip
+          path: desktopRust/dist/Simplayer-Windows-installer.zip
           if-no-files-found: error
 
       - name: Upload Mac .dmg artifacts
         uses: actions/upload-artifact@v4
         with:
           name: desktop-mac-dmg
-          path: desktopRust/dist/SimpMusic-*-mac-*.dmg
+          path: desktopRust/dist/Simplayer-*-mac-*.dmg
           if-no-files-found: error

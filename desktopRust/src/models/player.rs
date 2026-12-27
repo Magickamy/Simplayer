@@ -303,7 +303,7 @@ mod tests {
         ));
         for (wire, expected) in [
             ("null", None),
-            (r#""simpmusic://watch""#, Some("simpmusic://watch")),
+            (r#""simplayer://watch""#, Some("simplayer://watch")),
         ] {
             let event = serde_json::from_str(&format!(r#"{{"type":"restore","link":{wire}}}"#));
             assert!(

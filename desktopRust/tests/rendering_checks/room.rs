@@ -23,7 +23,7 @@ use super::{screen::Screen, shell_fixture::appearance};
 use anyhow::{Result, ensure};
 use gpui_kit::{ElementId, test::TestWindowExt, *};
 use serde_json::{Value, json};
-use simpmusic_desktop::{
+use simplayer_desktop::{
     api::Message,
     models::player::Event,
     ui::{
@@ -100,7 +100,7 @@ fn serving(size: (u32, u32)) -> Result<(Screen, std::sync::Arc<super::shell_fixt
             }
             "scan" => {
                 let text = if body["value"] == "/tmp/room.png" {
-                    "simpmusic://listen-together?code=wxyz5678"
+                    "simplayer://listen-together?code=wxyz5678"
                 } else {
                     "https://example.com/menu"
                 };
@@ -140,7 +140,7 @@ fn the_form_and_a_guest() -> Result<()> {
     let sent = |path: &str| fixture.count(&format!("/listen-together/{path}"));
     let told = |path: &str| fixture.body(&format!("/listen-together/{path}"));
     let link =
-        |code: &str| Message::OpenUrls(vec![format!("simpmusic://listen-together?code={code}")]);
+        |code: &str| Message::OpenUrls(vec![format!("simplayer://listen-together?code={code}")]);
     screen.event(appearance("DARK", "en", "DEFAULT", true, false));
     screen.inbox.send(link("abcd1234"));
     screen.shown("room-name-missing")?;
@@ -247,7 +247,7 @@ fn the_form_and_a_guest() -> Result<()> {
         screen.draw()?;
         let label = |s: &mut Screen| {
             s.update(|w, _| {
-                let told = simpmusic_desktop::t!(lt_already_in_room);
+                let told = simplayer_desktop::t!(lt_already_in_room);
                 w.try_find("toast")
                     .is_some_and(|toast| toast.label() == Some(told))
             })
@@ -291,7 +291,7 @@ fn a_host() -> Result<()> {
     ensure!(
         clipboard(&mut screen)?.as_deref()
             == Some(
-                "Join my SimpMusic room with code ABCD1234\nsimpmusic://listen-together?code=ABCD1234"
+                "Join my Simplayer room with code ABCD1234\nsimplayer://listen-together?code=ABCD1234"
             )
     );
     for (row, path, id) in [

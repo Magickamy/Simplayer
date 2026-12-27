@@ -216,9 +216,9 @@
 
 -keep class com.maxrave.kotlinytmusicscraper.** { *; }
 
--keep class org.simpmusic.lyrics.parser.** { *; }
--keep class org.simpmusic.lyrics.models.** { *; }
--keep class com.simpmusic.lyrics.parser.** { *; }
+-keep class org.simplayer.lyrics.parser.** { *; }
+-keep class org.simplayer.lyrics.models.** { *; }
+-keep class com.simplayer.lyrics.parser.** { *; }
 
 -keep class com.google.re2j.** { *; }
 -dontwarn com.google.re2j.Matcher

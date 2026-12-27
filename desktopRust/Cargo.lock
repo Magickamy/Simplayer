@@ -6418,7 +6418,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "simpmusic-desktop-rust"
+name = "simplayer-desktop-rust"
 version = "0.1.0"
 dependencies = [
  "anyhow",

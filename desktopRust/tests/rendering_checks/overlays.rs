@@ -24,7 +24,7 @@ use gpui_kit::{
     test::{TestEventExt as _, TestWindowExt as _},
     *,
 };
-use simpmusic_desktop::{
+use simplayer_desktop::{
     components::{
         Anchor,
         button::Button,

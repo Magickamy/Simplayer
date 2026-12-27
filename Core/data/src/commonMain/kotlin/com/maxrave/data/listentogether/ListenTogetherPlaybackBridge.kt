@@ -41,9 +41,9 @@ import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import kotlinx.coroutines.withTimeoutOrNull
-import org.simpmusic.listentogether.ListenTogetherSession
-import org.simpmusic.listentogether.PlaybackActions
-import org.simpmusic.listentogether.TrackInfo
+import org.simplayer.listentogether.ListenTogetherSession
+import org.simplayer.listentogether.PlaybackActions
+import org.simplayer.listentogether.TrackInfo
 
 private const val PLAY_SETTLE_TIMEOUT_MS = 2_000L
 

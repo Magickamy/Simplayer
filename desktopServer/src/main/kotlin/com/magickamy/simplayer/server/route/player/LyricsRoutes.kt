@@ -241,11 +241,11 @@ internal fun Route.lyricsRoutes(
             if (RomanizationLanguage.JAPANESE in languages) romanizer.ensureJapaneseDictionary()
             call.respondJson(request.text.map { line -> romanizer.romanize(line, languages) })
         }
-        get("/translation/simpmusic") {
+        get("/translation/simplayer") {
             val videoId = call.query("videoId")
-            val found = lyrics.getSimpMusicTranslatedLyrics(videoId, call.query("language")).firstOrNull { it is Resource.Success }?.data
+            val found = lyrics.getSimplayerTranslatedLyrics(videoId, call.query("language")).firstOrNull { it is Resource.Success }?.data
             val id = found?.id
-            val deleted = id != null && lyrics.isLyricsDeleted(videoId, LyricsSource.SIMPMUSIC.name, id)
+            val deleted = id != null && lyrics.isLyricsDeleted(videoId, LyricsSource.SIMPLAYER.name, id)
             call.respondJson(found.takeUnless { deleted })
         }
         post("/translation/ai") {
@@ -280,9 +280,9 @@ internal fun Route.lyricsRoutes(
             val request = call.receiveText().decodeBody<VoteLyricsDto>()
             val vote =
                 if (request.translated) {
-                    lyrics.voteSimpMusicTranslatedLyrics(request.id, request.up)
+                    lyrics.voteSimplayerTranslatedLyrics(request.id, request.up)
                 } else {
-                    lyrics.voteSimpMusicLyrics(request.id, request.up)
+                    lyrics.voteSimplayerLyrics(request.id, request.up)
                 }
             val answer = vote.first()
             call.respondJson(VotedLyricsDto(if (answer is Resource.Error) answer.message ?: "Unknown error" else null))
@@ -294,21 +294,21 @@ internal fun Route.lyricsRoutes(
             val withdrawn =
                 when {
                     email.isEmpty() -> false
-                    request.translated -> lyrics.deleteSimpMusicTranslatedLyrics(request.id, email).first() is Resource.Success
-                    else -> lyrics.deleteSimpMusicLyrics(request.id, email).first() is Resource.Success
+                    request.translated -> lyrics.deleteSimplayerTranslatedLyrics(request.id, email).first() is Resource.Success
+                    else -> lyrics.deleteSimplayerLyrics(request.id, email).first() is Resource.Success
                 }
             call.respondJson(WithdrawnLyricsDto(withdrawn))
         }
         postCommand("/contribute") { body ->
             val request = body.decodeBody<ContributeLyricsDto>()
             handler.playing(request.videoId)?.let { track ->
-                lyrics.insertSimpMusicLyrics(settings, track, request.durationSeconds, request.lyrics).firstOrNull()
+                lyrics.insertSimplayerLyrics(settings, track, request.durationSeconds, request.lyrics).firstOrNull()
             }
         }
         postCommand("/translation/contribute") { body ->
             val request = body.decodeBody<WriteTranslationDto>()
             handler.playing(request.videoId)?.let { track ->
-                lyrics.insertSimpMusicTranslatedLyrics(settings, track, request.lyrics, request.language).firstOrNull()
+                lyrics.insertSimplayerTranslatedLyrics(settings, track, request.lyrics, request.language).firstOrNull()
             }
         }
         // How hard the bass hits, in hundredths and a step apart; nothing but zeros while it has not been measured yet.
@@ -344,7 +344,7 @@ private suspend fun loadLyrics(
     }
     val asked =
         when (source) {
-            LyricsSource.SIMPMUSIC -> lyrics.getSimpMusicLyrics(request.videoId)
+            LyricsSource.SIMPLAYER -> lyrics.getSimplayerLyrics(request.videoId)
             LyricsSource.SPOTIFY ->
                 lyrics.getSpotifyLyrics(settings, "${request.title} ${request.artist}", request.duration, request.title, request.artists)
             LyricsSource.LRCLIB -> lyrics.getLrclibLyricsData(request.artist, request.title, request.duration)

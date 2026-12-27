@@ -9,7 +9,7 @@ plugins {
 
 kotlin {
     android {
-        namespace = "org.simpmusic.lastfm"
+        namespace = "org.simplayer.lastfm"
         compileSdk {
             version = release(37) { minorApiLevel = 2 }
         }

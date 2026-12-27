@@ -56,10 +56,10 @@ import kotlin.math.roundToInt
 internal fun NowPlayingScreenData.LyricsData?.canVote(): Boolean {
     val data = this ?: return false
     val votableLyrics =
-        data.lyricsProvider == LyricsProvider.SIMPMUSIC && data.lyrics.simpMusicLyrics != null
+        data.lyricsProvider == LyricsProvider.SIMPLAYER && data.lyrics.simplayerLyrics != null
     val votableTranslation =
-        data.translatedLyrics?.second == LyricsProvider.SIMPMUSIC &&
-            data.translatedLyrics?.first?.simpMusicLyrics != null
+        data.translatedLyrics?.second == LyricsProvider.SIMPLAYER &&
+            data.translatedLyrics?.first?.simplayerLyrics != null
     return votableLyrics || votableTranslation
 }
 

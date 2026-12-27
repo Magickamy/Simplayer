@@ -145,7 +145,7 @@ import simplayer.composeapp.generated.resources.lyrics_offset
 import simplayer.composeapp.generated.resources.lyrics_provided_by
 import simplayer.composeapp.generated.resources.lyrics_provider_betterlyrics
 import simplayer.composeapp.generated.resources.lyrics_provider_lrc
-import simplayer.composeapp.generated.resources.lyrics_provider_simpmusic
+import simplayer.composeapp.generated.resources.lyrics_provider_simplayer
 import simplayer.composeapp.generated.resources.lyrics_provider_youtube
 import simplayer.composeapp.generated.resources.netease
 import simplayer.composeapp.generated.resources.offline_mode
@@ -733,8 +733,8 @@ internal fun ExpressiveBelowTheFold(
                         Text(
                             text =
                                 when (state.screenData.lyricsData?.lyricsProvider) {
-                                    LyricsProvider.SIMPMUSIC -> {
-                                        stringResource(Res.string.lyrics_provider_simpmusic)
+                                    LyricsProvider.SIMPLAYER -> {
+                                        stringResource(Res.string.lyrics_provider_simplayer)
                                     }
 
                                     LyricsProvider.LRCLIB -> {

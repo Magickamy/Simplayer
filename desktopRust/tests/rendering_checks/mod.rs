@@ -52,7 +52,7 @@ pub mod styles;
 pub mod transitions;
 use anyhow::{Result, ensure};
 use gpui_kit::{test::TestWindowExt as _, *};
-use simpmusic_desktop::{
+use simplayer_desktop::{
     api::{Client, Inbox, Message},
     components::text::Text,
     effects,
@@ -176,7 +176,7 @@ impl Render for Measures {
         let dark = light.force_dark();
         let sheet = dark.sheet();
         let roles = Role::ALL.map(|role| {
-            let value = "SimpMusic — Tiếng Việt";
+            let value = "Simplayer — Tiếng Việt";
             let kind = role.resolve(&dark, None, None);
             let shaped =
                 window
@@ -198,7 +198,7 @@ impl Render for Measures {
                 Role::DisplaySmall => 44.,
                 Role::DisplayMedium => 52.,
             };
-            for sample in ["SimpMusic", value] {
+            for sample in ["Simplayer", value] {
                 let height = f32::from(kind.line_height(sample, window, cx));
                 assert!(
                     (height - expected).abs() <= 0.01,
@@ -211,7 +211,7 @@ impl Render for Measures {
                     (height("音楽") - expected).abs() > 0.5,
                     "{role:?} gave a line drawn in another font the height of Poppins"
                 );
-                assert!(height("SimpMusic 音楽") >= expected - 0.01);
+                assert!(height("Simplayer 音楽") >= expected - 0.01);
             }
             div().child(Text::new(value).role(role).lines(1))
         });

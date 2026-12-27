@@ -23,7 +23,7 @@ use super::{super::shell_fixture::artwork, Stage, WIDE};
 use anyhow::{Result, ensure};
 use gpui_kit::*;
 use serde_json::{Value, json};
-use simpmusic_desktop::ui::{
+use simplayer_desktop::ui::{
     menus::ShareKind,
     nav::{self, Route},
     pages, share,
@@ -124,7 +124,7 @@ pub fn taste() -> Result<()> {
     stage.wheel("sheet-surface", 2000.)?;
     stage.press("share-save")?;
     stage.picture("taste-sheet-foot")?;
-    let saved = stage.saved("SimpMusic_taste_")?;
+    let saved = stage.saved("Simplayer_taste_")?;
     ensure!(saved.len() == 1 && saved[0].width() == 600);
 
     let mut light = Stage::new((1100, 620))?;
@@ -172,7 +172,7 @@ pub fn shared() -> Result<()> {
         stage.press("share-save")?;
         stage.sheet_back()?;
     }
-    let items = stage.saved("SimpMusic_share_")?;
+    let items = stage.saved("Simplayer_share_")?;
     ensure!(items.len() == 4 && items.iter().all(|card| card.width() == 340));
 
     let lines = [
@@ -218,6 +218,6 @@ pub fn shared() -> Result<()> {
     );
     stage.sheet_back()?;
     ensure!(!stage.has(("share-line", 4_usize))?);
-    ensure!(stage.saved("SimpMusic_Nước_Mắt_Cá_Sấu_")?.len() == 1);
+    ensure!(stage.saved("Simplayer_Nước_Mắt_Cá_Sấu_")?.len() == 1);
     Ok(())
 }

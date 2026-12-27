@@ -362,8 +362,8 @@ mod tests {
     #[::core::prelude::v1::test]
     fn a_seed_gives_what_kotlin_gives() {
         assert_eq!(java_hash(""), 0);
-        assert_eq!(java_hash("SimpMusic"), {
-            let bytes = "SimpMusic".bytes();
+        assert_eq!(java_hash("Simplayer"), {
+            let bytes = "Simplayer".bytes();
             bytes.fold(0_i32, |hash, b| {
                 hash.wrapping_mul(31).wrapping_add(b.into())
             })

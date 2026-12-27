@@ -23,7 +23,7 @@ use super::{screen::Screen, shell_fixture::player};
 use anyhow::{Result, ensure};
 use gpui_kit::test::TestWindowExt as _;
 use serde_json::{Value, json};
-use simpmusic_desktop::{
+use simplayer_desktop::{
     api::{Message, ServerExit},
     platform,
     ui::{

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate SVGs and the Rust icon inventory from SimpMusic's Compose vectors."""
+"""Generate SVGs and the Rust icon inventory from Simplayer's Compose vectors."""
 
 import argparse
 import re

@@ -362,7 +362,7 @@ pub fn about(rows: &Rows, checking: bool) -> SettingGroup {
             SettingItem::new(
                 "version",
                 t!(version),
-                t!(version_format, env!("SIMPMUSIC_VERSION")),
+                t!(version_format, env!("SIMPLAYER_VERSION")),
             )
             .on_click(|_, _, cx| nav::open(Route::Credits, cx)),
         )

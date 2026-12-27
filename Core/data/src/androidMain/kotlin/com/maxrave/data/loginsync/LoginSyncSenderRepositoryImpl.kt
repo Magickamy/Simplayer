@@ -23,9 +23,9 @@ import com.maxrave.domain.data.model.loginsync.DesktopInfo
 import com.maxrave.domain.data.model.loginsync.LoginSyncException
 import com.maxrave.domain.data.model.loginsync.LoginSyncService
 import com.maxrave.domain.repository.LoginSyncSenderRepository
-import org.simpmusic.loginsync.LoginSyncClient
-import org.simpmusic.loginsync.LoginSyncInvite
-import org.simpmusic.loginsync.LoginSyncTransportException
+import org.simplayer.loginsync.LoginSyncClient
+import org.simplayer.loginsync.LoginSyncInvite
+import org.simplayer.loginsync.LoginSyncTransportException
 
 /** Android: turns this device's sign-ins into a payload and hands it to the loginSync service. */
 internal class LoginSyncSenderRepositoryImpl(

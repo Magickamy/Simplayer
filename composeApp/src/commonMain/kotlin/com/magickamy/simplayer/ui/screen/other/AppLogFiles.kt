@@ -228,7 +228,7 @@ internal suspend fun exportLog(chooserTitle: String): Boolean {
         withContext(Dispatchers.IO) {
             runCatching {
                 buildString {
-                    appendLine("SimpMusic ${VersionManager.getVersionName()} · ${getPlatform().osName()}")
+                    appendLine("Simplayer ${VersionManager.getVersionName()} · ${getPlatform().osName()}")
                     for (name in listOf(Logger.APP_LOG, Logger.ERROR_LOG)) {
                         appendLine()
                         appendLine("===== $name.log =====")
@@ -239,7 +239,7 @@ internal suspend fun exportLog(chooserTitle: String): Boolean {
         } ?: return false
     val stamp = now()
     val fileName =
-        "simpmusic-log-${stamp.year}${stamp.month.number.pad()}${stamp.day.pad()}-" +
+        "simplayer-log-${stamp.year}${stamp.month.number.pad()}${stamp.day.pad()}-" +
             "${stamp.hour.pad()}${stamp.minute.pad()}${stamp.second.pad()}.txt"
     return shareImage(bytes, fileName, chooserTitle, mimeType = "text/plain")
 }

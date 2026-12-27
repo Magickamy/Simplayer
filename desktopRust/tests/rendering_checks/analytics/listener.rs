@@ -21,7 +21,7 @@
 
 use super::super::shell_fixture::artwork;
 use serde_json::{Value, json};
-use simpmusic_desktop::i18n::figures::today;
+use simplayer_desktop::i18n::figures::today;
 use std::{
     sync::{
         Mutex, OnceLock,

@@ -85,7 +85,7 @@ import simplayer.composeapp.generated.resources.netease
 import simplayer.composeapp.generated.resources.prefer_word_by_word
 import simplayer.composeapp.generated.resources.prefer_word_by_word_description
 import simplayer.composeapp.generated.resources.rich_synced
-import simplayer.composeapp.generated.resources.simpmusic_lyrics
+import simplayer.composeapp.generated.resources.simplayer_lyrics
 import simplayer.composeapp.generated.resources.spotify
 import simplayer.composeapp.generated.resources.youtube_transcript
 
@@ -252,7 +252,7 @@ internal fun ColumnScope.LyricsSheetHeader(
 fun LyricsSource.label(): String =
     stringResource(
         when (this) {
-            LyricsSource.SIMPMUSIC -> Res.string.simpmusic_lyrics
+            LyricsSource.SIMPLAYER -> Res.string.simplayer_lyrics
             LyricsSource.SPOTIFY -> Res.string.spotify
             LyricsSource.LRCLIB -> Res.string.lrclib
             LyricsSource.BETTER_LYRICS -> Res.string.better_lyrics

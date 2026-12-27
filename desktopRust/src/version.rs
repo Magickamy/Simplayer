@@ -22,7 +22,7 @@ use std::cmp::Ordering;
 
 /// This build's own, without the mark of a development build.
 pub fn current() -> &'static str {
-    env!("SIMPMUSIC_VERSION").trim_end_matches("-dev")
+    env!("SIMPLAYER_VERSION").trim_end_matches("-dev")
 }
 
 /// Whether the release called `tag` is to be offered to a build of version `current`: not when it is this very

@@ -21,7 +21,7 @@
 
 use super::super::shell_fixture::Fixture;
 use serde_json::{Value, json};
-use simpmusic_desktop::ui::video::ring::Writer;
+use simplayer_desktop::ui::video::ring::Writer;
 use std::{
     collections::HashMap,
     env,

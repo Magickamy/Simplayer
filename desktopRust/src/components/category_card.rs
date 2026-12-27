@@ -146,7 +146,7 @@ pub struct ChartButton;
 
 impl RenderOnce for ChartButton {
     fn render(self, window: &mut Window, cx: &mut App) -> impl IntoElement {
-        const LABEL: &str = "Introducing SimpMusic Chart";
+        const LABEL: &str = "Introducing Simplayer Chart";
         let theme = Theme::current(cx);
         let [fill, border, ink] = if theme.dark {
             [CHART_FILL, CHART_BORDER, CHART_INK]
@@ -170,7 +170,7 @@ impl RenderOnce for ChartButton {
             .child(Text::new("✨").role(Role::BodyMedium))
             .child(Text::new(LABEL).role(Role::BodyMedium).color(ink));
         Clickable {
-            id: "simpmusic-chart".into(),
+            id: "simplayer-chart".into(),
             label: LABEL.into(),
             face,
             ink: theme.content,

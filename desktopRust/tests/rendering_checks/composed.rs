@@ -24,7 +24,7 @@ use gpui_kit::{
     test::{TestEventExt as _, TestWindowExt as _},
     *,
 };
-use simpmusic_desktop::{
+use simplayer_desktop::{
     artwork::Picture,
     components::{
         description::{DescriptionView, ExpandableText},
@@ -575,7 +575,7 @@ impl Render for Narrow {
             SectionHeader::new("narrow-header", title)
                 .button(SectionHeaderButton::new(
                     "narrow-more",
-                    simpmusic_desktop::t!(more),
+                    simplayer_desktop::t!(more),
                     |_, _, _| {},
                 ))
                 .into_any_element(),

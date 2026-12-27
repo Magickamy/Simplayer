@@ -42,7 +42,7 @@ private val WHITESPACE = Regex("\\s+")
  * a 404 page in the browser. [roomCodeFromText] and the router already accept the https form, so
  * moving to it later changes this one line.
  */
-fun listenTogetherLink(roomCode: String): String = "simpmusic://$LISTEN_TOGETHER_APP_PATH?code=$roomCode"
+fun listenTogetherLink(roomCode: String): String = "simplayer://$LISTEN_TOGETHER_APP_PATH?code=$roomCode"
 
 /** A room code in the server's spelling, or null if [code] cannot be one. */
 fun normalizedRoomCode(code: String?): String? = code?.trim()?.takeIf { ROOM_CODE.matches(it) }?.uppercase()
@@ -70,7 +70,7 @@ private fun roomCodeFromLink(link: String): String? {
     val path = uri.pathSegments
     val isRoomLink =
         when {
-            scheme == "simpmusic" -> host == LISTEN_TOGETHER_APP_PATH
+            scheme == "simplayer" -> host == LISTEN_TOGETHER_APP_PATH
             scheme != "https" -> false
             host == "simplayer.invalid" || host == "simplayer.invalid" -> path == listOf("app", LISTEN_TOGETHER_APP_PATH)
             host == "metrolist.cc" || host == "www.metrolist.cc" -> path == listOf("listen")

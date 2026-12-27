@@ -27,7 +27,7 @@ import com.maxrave.domain.repository.TasteRepository
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.map
 import kotlinx.serialization.json.Json
-import org.simpmusic.aiservice.AiClient
+import org.simplayer.aiservice.AiClient
 
 internal class TasteRepositoryImpl(
     private val aiClient: AiClient,

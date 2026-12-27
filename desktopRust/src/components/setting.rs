@@ -433,7 +433,7 @@ pub mod words {
     pub const KEY_STORED: &str = "XXXXXXXXXX";
     pub const NO_KEY: &str = "N/A";
     pub const FDROID: &str = "F-Droid";
-    pub const GITHUB: &str = "SimpMusic GitHub Release";
+    pub const GITHUB: &str = "Simplayer GitHub Release";
     pub const X_HANDLE: &str = "@maxrave_dev";
     pub const DNS_EXAMPLE: &str = "https://…/dns-query";
     pub const BACK: &str = "Back";

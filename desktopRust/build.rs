@@ -50,7 +50,7 @@ fn main() {
             (key.trim() == "version-name").then(|| value.trim().trim_matches('"'))
         })
         .expect("version-name in version catalog");
-    println!("cargo:rustc-env=SIMPMUSIC_VERSION={version}");
+    println!("cargo:rustc-env=SIMPLAYER_VERSION={version}");
     for name in ["strings.xml", "app_name.xml"] {
         assert!(
             root.join("values").join(name).is_file(),

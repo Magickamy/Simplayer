@@ -56,7 +56,7 @@ internal data class ServerCrashDto(val thread: String, val trace: String)
 
 /** One line whatever the trace holds: the app reads this process line by line. */
 internal fun crashLine(thread: String, error: Throwable): String =
-    "SIMPMUSIC_SERVER crash=" + serverJson.encodeToString(ServerCrashDto(thread, error.stackTraceToString()))
+    "SIMPLAYER_SERVER crash=" + serverJson.encodeToString(ServerCrashDto(thread, error.stackTraceToString()))
 
 /** An exception nobody caught ends the server, as it ends the Compose app (CrashDialog.install). */
 internal fun installCrashHandler() {
@@ -85,7 +85,7 @@ internal fun startReporting(dsn: String, identity: AppIdentity) {
     val installationId = machineId()
     Sentry.init { options ->
         options.dsn = dsn
-        options.release = "simpmusic-desktop@${identity.releaseName()}"
+        options.release = "simplayer-desktop@${identity.releaseName()}"
         options.environment = if (identity.isDevBuild) "development" else "production"
         options.setDiagnosticLevel(SentryLevel.ERROR)
         options.distinctId = installationId
@@ -165,7 +165,7 @@ private fun machineId(): String? {
 /** A random id written once to ~/.simpmusic/installation_id, so a machine whose OS gives no id still has one. Null only if the file cannot be written. */
 private fun storedInstallationId(): String? =
     runCatching {
-        val file = File(getHomeFolderPath(listOf(".simpmusic")), "installation_id")
+        val file = File(getHomeFolderPath(listOf(".simplayer")), "installation_id")
         file.takeIf { it.exists() }?.readText()?.trim()?.takeIf { it.isNotEmpty() }
             ?: UUID.randomUUID().toString().also {
                 file.parentFile?.mkdirs()

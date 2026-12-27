@@ -139,7 +139,7 @@ impl Receipt {
                 .align(TextAlign::Center)
         };
         let brand = poppins(38., &roll).leading(40. / 38.).bold();
-        roll.text(brand, "SIMPMUSIC");
+        roll.text(brand, "SIMPLAYER");
         roll.y += 11.;
         let period = poppins(14., &roll).leading(18. / 14.);
         roll.text(period, &self.period.to_uppercase());
@@ -187,7 +187,7 @@ impl Receipt {
                 .push(Print::Bar(Area::new(x, roll.y, bar as f32, BARCODE.1)));
         }
         roll.y += BARCODE.1 + 4.;
-        roll.text(mono(14., 18.).align(TextAlign::Center), "simpmusic.org");
+        roll.text(mono(14., 18.).align(TextAlign::Center), "simplayer.org");
         roll.finish()
     }
 }

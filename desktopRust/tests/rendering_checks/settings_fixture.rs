@@ -364,7 +364,7 @@ fn document() -> Value {
             .collect()
     };
     let sources: Vec<Value> = [
-        ("simpmusic", true, true),
+        ("simplayer", true, true),
         ("lrclib", true, true),
         ("better_lyrics", true, true),
         ("spotify", true, false),

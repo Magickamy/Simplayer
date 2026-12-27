@@ -148,7 +148,7 @@
     <string name="developer_blog">בלוג המפתח</string>
     <string name="developer_blog_tagline">קרא הערות מפתח, מדריכים &amp; ומאחורי-הקלעים</string>
     <string name="blog_promo_title">משהו חדש מהמפתח</string>
-    <string name="blog_promo_message">השקתי את הבלוג של Simplayer ב-simpmusic.org - אני משתף את הסיפור מאחורי Simplayer, צלילות מעמיקות בטכנולוגיית מוזיקה והערות הנדסיות. קראו אותו אם אתם סקרנים ✨</string>
+    <string name="blog_promo_message">השקתי את הבלוג של Simplayer ב-simplayer.org - אני משתף את הסיפור מאחורי Simplayer, צלילות מעמיקות בטכנולוגיית מוזיקה והערות הנדסיות. קראו אותו אם אתם סקרנים ✨</string>
     <string name="visit_blog">בקרו בבלוג</string>
     <string name="paypal">PayPal</string>
     <string name="title">כותרת</string>
@@ -542,8 +542,8 @@ Simplayer תמיד בחינם וללא פרסומות \n\nנבנה ב-❤️ מ�
     <string name="other_version">גרסא אחרת</string>
     <string name="later">מאוחר יותר</string>
     <string name="give_a_star">סימון בכוכב</string>
-    <string name="enjoying_simpmusic">נהנים מאפליקציית Simplayer</string>
-    <string name="if_you_enjoy_using_simpmusic_star_simpmusic_on_github_or_leave_a_review_on">אם אתם נהנים מהשימוש ב-Simplayer, סמנו את Simplayer בכוכב ב-GitHub או השאירו חוות דעת ב</string>
+    <string name="enjoying_simplayer">נהנים מאפליקציית Simplayer</string>
+    <string name="if_you_enjoy_using_simplayer_star_simplayer_on_github_or_leave_a_review_on">אם אתם נהנים מהשימוש ב-Simplayer, סמנו את Simplayer בכוכב ב-GitHub או השאירו חוות דעת ב</string>
     <string name="if_you_love_my_work_consider">"אם אתם אוהבים את העבודה שלי, תשקלו "</string>
     <string name="buying_me_a_coffee">לקנות לי קפה.</string>
     <string name="footguns_promo_title">כל מלכודת שנפלתי בה</string>
@@ -620,8 +620,8 @@ Simplayer תמיד בחינם וללא פרסומות \n\nנבנה ב-❤️ מ�
     <string name="contributor_name">שם התורם</string>
     <string name="contributor_email">אימייל התורם</string>
     <string name="anonymous">אנונימי</string>
-    <string name="simpmusic_lyrics">מילים של Simplayer</string>
-    <string name="lyrics_provider_simpmusic">מילים מסופקות על ידי Simplayer Lyrics</string>
+    <string name="simplayer_lyrics">מילים של Simplayer</string>
+    <string name="lyrics_provider_simplayer">מילים מסופקות על ידי Simplayer Lyrics</string>
     <string name="backup_in_progress">גיבוי בתהליך</string>
     <string name="restore_in_progress">שחזור בתהליך</string>
     <string name="backup_downloaded">גבה מידע שהורד</string>
@@ -785,7 +785,7 @@ Simplayer תמיד בחינם וללא פרסומות \n\nנבנה ב-❤️ מ�
     <string name="local_tracking_description">רשום את היסטוריית ההאזנה שלך למסד הנתונים המקומי</string>
     <string name="blog_notification_title">עדכוני פוסט הבלוג</string>
     <string name="blog_notification_description">קבל התראה כאשר פוסט בלוג חדש מפורסם</string>
-    <string name="simpmusic_charts">מצעדי Simplayer</string>
+    <string name="simplayer_charts">מצעדי Simplayer</string>
     <string name="crossfading">משלב בין השירים</string>
     <string name="your_320kbps_url">קישור ה-320kbps שלך</string>
     <string name="your_320kbps_url_description">השאר ריק כדי לבחור אוטומטית את הקישור העובד מבודק זמן הפעילות.</string>

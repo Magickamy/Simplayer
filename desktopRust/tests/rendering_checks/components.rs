@@ -20,7 +20,7 @@
 use super::context;
 use anyhow::{Result, ensure};
 use gpui_kit::{test::TestWindowExt as _, *};
-use simpmusic_desktop::{
+use simplayer_desktop::{
     components::{
         button::Button,
         checkbox::Checkbox,

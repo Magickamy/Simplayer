@@ -87,22 +87,22 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.runBlocking
 import kotlinx.coroutines.withContext
 import org.koin.core.component.inject
-import org.simpmusic.lastfm.isLastfmAvailable
-import org.simpmusic.librefm.completeLibrefmLogin
-import org.simpmusic.librefm.librefmAuthorizeUrl
-import org.simpmusic.listenbrainz.ListenBrainzTokenCheck
-import org.simpmusic.listenbrainz.OFFICIAL_API_BASE as OFFICIAL_LISTENBRAINZ_API
-import org.simpmusic.listenbrainz.normalizeApiBase as normalizeListenBrainzApiBase
-import org.simpmusic.teal.TealOutcome
-import org.simpmusic.teal.checkTealLogin
-import org.simpmusic.teal.resolveTealAccount
+import org.simplayer.lastfm.isLastfmAvailable
+import org.simplayer.librefm.completeLibrefmLogin
+import org.simplayer.librefm.librefmAuthorizeUrl
+import org.simplayer.listenbrainz.ListenBrainzTokenCheck
+import org.simplayer.listenbrainz.OFFICIAL_API_BASE as OFFICIAL_LISTENBRAINZ_API
+import org.simplayer.listenbrainz.normalizeApiBase as normalizeListenBrainzApiBase
+import org.simplayer.teal.TealOutcome
+import org.simplayer.teal.checkTealLogin
+import org.simplayer.teal.resolveTealAccount
 import com.maxrave.domain.manager.TealSessionData
 import com.magickamy.simplayer.expect.openUrl
 import simplayer.composeapp.generated.resources.librefm_login_failed
 import simplayer.composeapp.generated.resources.listenbrainz_server_invalid
 import simplayer.composeapp.generated.resources.teal_handle_not_found
 import simplayer.composeapp.generated.resources.teal_login_failed
-import org.simpmusic.listenbrainz.validateToken as validateListenBrainzToken
+import org.simplayer.listenbrainz.validateToken as validateListenBrainzToken
 import org.jetbrains.compose.resources.DrawableResource
 import org.jetbrains.compose.resources.getString as formatString
 import simplayer.composeapp.generated.resources.Res
@@ -972,8 +972,8 @@ class SettingsViewModel(
             val session = dataStoreManager.tealSession.first()
             val cid = dataStoreManager.getString(DataStoreManager.TEAL_STATUS_CID).first().orEmpty()
             if (cid.isNotEmpty() && session.did.isNotEmpty() && session.appPassword.isNotEmpty()) {
-                val account = org.simpmusic.teal.TealAccount(session.did, session.handle, session.pdsUrl)
-                when (runCatching { org.simpmusic.teal.tealClearStatus(account, session.appPassword, cid) }.getOrNull()) {
+                val account = org.simplayer.teal.TealAccount(session.did, session.handle, session.pdsUrl)
+                when (runCatching { org.simplayer.teal.tealClearStatus(account, session.appPassword, cid) }.getOrNull()) {
                     is TealOutcome.Ok, TealOutcome.Superseded -> Unit
                     else -> dataStoreManager.putString(DataStoreManager.TEAL_PENDING_DELETE, "${account.did} $cid")
                 }

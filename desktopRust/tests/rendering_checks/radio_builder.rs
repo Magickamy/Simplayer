@@ -27,7 +27,7 @@ use super::{
 use anyhow::{Result, ensure};
 use gpui_kit::{test::TestWindowExt, *};
 use serde_json::{Value, json};
-use simpmusic_desktop::ui::nav::{self, Route};
+use simplayer_desktop::ui::nav::{self, Route};
 use std::{
     sync::{
         Arc, Mutex,

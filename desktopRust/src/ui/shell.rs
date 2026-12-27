@@ -131,7 +131,7 @@ pub fn run() {
         cx.spawn(async move |cx| match opening.await {
             Ok(_) => cx.update(platform::integrate),
             Err(error) => {
-                eprintln!("Couldn't open the SimpMusic window: {error:#}");
+                eprintln!("Couldn't open the Simplayer window: {error:#}");
                 cx.update(|cx| cx.quit());
             }
         })

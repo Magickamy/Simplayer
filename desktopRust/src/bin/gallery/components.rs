@@ -19,7 +19,7 @@
 
 use super::{Gallery, Page};
 use gpui_kit::{prelude::*, *};
-use simpmusic_desktop::{
+use simplayer_desktop::{
     components::{
         badge::Badge,
         button::{Button, ButtonKind},
@@ -471,13 +471,13 @@ pub(super) fn page(gallery: &Gallery, theme: &Theme, cx: &Context<Gallery>) -> D
             off.appearance.title_marquee = false;
             column
                 .child(label("Fits: no motion"))
-                .child(sample("fits", "SimpMusic", 220., 3))
+                .child(sample("fits", "Simplayer", 220., 3))
                 .child(label("Three iterations"))
                 .child(sample("three", title, 220., 3))
                 .child(label("Infinite"))
                 .child(sample("infinite", title, 280., u32::MAX))
                 .child(label("Setting off"))
-                .child(simpmusic_desktop::theme::scoped(
+                .child(simplayer_desktop::theme::scoped(
                     off,
                     sample("off", title, 200., 3),
                 ))

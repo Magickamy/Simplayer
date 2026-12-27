@@ -45,7 +45,7 @@ class RecognitionTileService : TileService() {
     override fun onClick() {
         super.onClick()
         val intent =
-            Intent(Intent.ACTION_VIEW, "simpmusic://recognize".toUri(), this, MainActivity::class.java)
+            Intent(Intent.ACTION_VIEW, "simplayer://recognize".toUri(), this, MainActivity::class.java)
                 .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.UPSIDE_DOWN_CAKE) {
             // The Intent overload throws UnsupportedOperationException from Android 14 on.

@@ -596,7 +596,7 @@ private fun typographyItems() = listOf(
     Typography::headlineSmall, Typography::displayMedium, Typography::displaySmall,
 ).map { role ->
     Item(role.name) {
-        Text("SimpMusic Tieng Viet 2026", modifier = it, maxLines = 1, style = role.get(MaterialTheme.typography))
+        Text("Simplayer Tieng Viet 2026", modifier = it, maxLines = 1, style = role.get(MaterialTheme.typography))
     }
 }
 

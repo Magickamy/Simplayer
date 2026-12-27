@@ -27,7 +27,7 @@ use gpui_kit::{
     test::{TestEventExt, TestWindowExt},
     *,
 };
-use simpmusic_desktop::{
+use simplayer_desktop::{
     components::{button::Button, text::Text},
     theme::Theme,
     ui::{
@@ -53,7 +53,7 @@ impl Render for Page {
             self.appearance.set((
                 theme.dark,
                 theme.appearance.text_scale,
-                simpmusic_desktop::t!(search),
+                simplayer_desktop::t!(search),
             ));
             let displaced_click = self.displaced_click.clone();
             div()
@@ -197,7 +197,7 @@ pub(crate) fn run(screen: &mut Screen, fixture: &Fixture) -> Result<()> {
     screen.capture("f0/detail", SIZE)?;
     screen.event(appearance("LIGHT", "vi", "LARGE", false, false));
     screen.wait("appearance updated underneath the detail", |s| {
-        s.update(|_, cx| !Theme::current(cx).dark && simpmusic_desktop::t!(search) == "Tìm kiếm")
+        s.update(|_, cx| !Theme::current(cx).dark && simplayer_desktop::t!(search) == "Tìm kiếm")
     })?;
     screen.update(|w, cx| w.press("escape", cx))?;
     screen.wait("Escape returns to the retained Search page", |s| {
@@ -284,7 +284,7 @@ fn bar(screen: &mut Screen) -> Result<()> {
     screen.wait("Home as it was", |s| Ok(current(s)? != Route::Search))?;
     let home = current(screen)?;
     screen.update(|w, cx| {
-        let field = simpmusic_desktop::ui::pages::search::focus(w, cx);
+        let field = simplayer_desktop::ui::pages::search::focus(w, cx);
         field.focus(w, cx);
     })?;
     screen

@@ -45,10 +45,10 @@ class LayersTest {
     @Test
     fun nothingKnowsWhatIsAboveIt() =
         listOf("bridge/" to "route", "http/" to "route|bridge|platform", "platform/" to "route|bridge").forEach { (folder, above) ->
-            nowhere(Regex("""\bsimpmusic\.server\.($above)\b"""), "$folder may not use $above") { it.startsWith(folder) }
+            nowhere(Regex("""\bsimplayer\.server\.($above)\b"""), "$folder may not use $above") { it.startsWith(folder) }
         }
 
     @Test
     fun nothingComesFromTheComposeApp() =
-        nowhere(Regex("""\bcom\.maxrave\.simpmusic\.(ui|viewModel|expect|extension|utils)\b"""), "The server is built without composeApp") { true }
+        nowhere(Regex("""\bcom\.maxrave\.simplayer\.(ui|viewModel|expect|extension|utils)\b"""), "The server is built without composeApp") { true }
 }

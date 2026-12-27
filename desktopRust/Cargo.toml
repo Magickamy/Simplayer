@@ -1,19 +1,19 @@
 [package]
-name = "simpmusic-desktop-rust"
+name = "simplayer-desktop-rust"
 version = "0.1.0"
 edition = "2024"
 rust-version = "1.100"
-default-run = "simpmusic-desktop-rust"
+default-run = "simplayer-desktop-rust"
 
 [lib]
-name = "simpmusic_desktop"
+name = "simplayer_desktop"
 
 [[bin]]
-name = "simpmusic-desktop-rust"
+name = "simplayer-desktop-rust"
 path = "src/main.rs"
 
 [[bin]]
-name = "simpmusic-gallery"
+name = "simplayer-gallery"
 path = "src/bin/gallery.rs"
 required-features = ["capture"]
 

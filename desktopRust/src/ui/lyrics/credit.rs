@@ -38,7 +38,7 @@ pub fn timing(shown: &Shown) -> SharedString {
 pub fn provider(provider: Provider) -> SharedString {
     match provider {
         Provider::Source(source) => match source {
-            Source::SimpMusic => t!(lyrics_provider_simpmusic).into(),
+            Source::Simplayer => t!(lyrics_provider_simplayer).into(),
             Source::Lrclib => t!(lyrics_provider_lrc).into(),
             Source::YouTube => t!(lyrics_provider_youtube).into(),
             Source::Spotify => t!(spotify_lyrics_provider).into(),

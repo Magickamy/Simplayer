@@ -8,7 +8,7 @@ plugins {
 
 kotlin {
     android {
-        namespace = "org.simpmusic.teal"
+        namespace = "org.simplayer.teal"
         compileSdk {
             version = release(37) { minorApiLevel = 2 }
         }

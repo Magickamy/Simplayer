@@ -537,8 +537,8 @@
     <string name="other_version">Toinen versio</string>
     <string name="later">Myöhemmin</string>
     <string name="give_a_star">Anna tähti</string>
-    <string name="enjoying_simpmusic">Pidätkö Simplayerista</string>
-    <string name="if_you_enjoy_using_simpmusic_star_simpmusic_on_github_or_leave_a_review_on">Jos pidät Simplayerista, anna sille tähti GitHubissa tai jätä arvostelu palvelussa</string>
+    <string name="enjoying_simplayer">Pidätkö Simplayerista</string>
+    <string name="if_you_enjoy_using_simplayer_star_simplayer_on_github_or_leave_a_review_on">Jos pidät Simplayerista, anna sille tähti GitHubissa tai jätä arvostelu palvelussa</string>
     <string name="if_you_love_my_work_consider">"Jos pidät työstäni, harkitse "</string>
     <string name="buying_me_a_coffee">kahvin tarjoamista minulle.</string>
     <string name="footguns_promo_title">Jokainen ansa, johon astuin</string>
@@ -615,8 +615,8 @@
     <string name="contributor_name">Osallistujan nimi</string>
     <string name="contributor_email">Osallistujan sähköposti</string>
     <string name="anonymous">Nimetön</string>
-    <string name="simpmusic_lyrics">Simplayer Lyrics</string>
-    <string name="lyrics_provider_simpmusic">Sanoitukset: Simplayer Lyrics</string>
+    <string name="simplayer_lyrics">Simplayer Lyrics</string>
+    <string name="lyrics_provider_simplayer">Sanoitukset: Simplayer Lyrics</string>
     <string name="backup_in_progress">Varmuuskopiointi käynnissä</string>
     <string name="restore_in_progress">Palautus käynnissä</string>
     <string name="backup_downloaded">Varmuuskopioi ladatut tiedot</string>
@@ -780,7 +780,7 @@
     <string name="local_tracking_description">Tallentaa kuunteluhistoriasi paikalliseen tietokantaan</string>
     <string name="blog_notification_title">Blogi-ilmoitukset</string>
     <string name="blog_notification_description">Saat ilmoituksen, kun uusi blogikirjoitus julkaistaan</string>
-    <string name="simpmusic_charts">Simplayer-listat</string>
+    <string name="simplayer_charts">Simplayer-listat</string>
     <string name="crossfading">Ristihäivytetään</string>
     <string name="your_320kbps_url">320kbps-URL-osoitteesi</string>
     <string name="your_320kbps_url_description">Jätä tyhjäksi, niin toimiva URL valitaan automaattisesti käytettävyystarkistimesta.</string>

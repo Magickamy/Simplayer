@@ -112,11 +112,11 @@ jobs:
       - name: Archive app (unsigned)
         run: |
           xcodebuild archive \
-            -project iosApp/SimpMusic.xcodeproj \
-            -scheme SimpMusic \
+            -project iosApp/Simplayer.xcodeproj \
+            -scheme Simplayer \
             -configuration Release \
             -destination 'generic/platform=iOS' \
-            -archivePath build/ios/SimpMusic.xcarchive \
+            -archivePath build/ios/Simplayer.xcarchive \
             CODE_SIGNING_ALLOWED=NO \
             CODE_SIGNING_REQUIRED=NO \
             CODE_SIGN_IDENTITY="" \
@@ -127,9 +127,9 @@ jobs:
         id: ipa
         run: |
           set -euo pipefail
-          app=$(find build/ios/SimpMusic.xcarchive/Products/Applications -maxdepth 1 -name '*.app' -type d | head -n 1)
+          app=$(find build/ios/Simplayer.xcarchive/Products/Applications -maxdepth 1 -name '*.app' -type d | head -n 1)
           test -n "$app" || { echo "No .app in the archive" >&2; exit 1; }
-          name="SimpMusic-${{ steps.versions.outputs.app }}-${GITHUB_SHA::7}-unsigned.ipa"
+          name="Simplayer-${{ steps.versions.outputs.app }}-${GITHUB_SHA::7}-unsigned.ipa"
           rm -rf build/ios/Payload && mkdir -p build/ios/Payload dist
           cp -R "$app" build/ios/Payload/
           # Ad-hoc sign with an empty entitlements blob: still no team or certificate, but Feather's

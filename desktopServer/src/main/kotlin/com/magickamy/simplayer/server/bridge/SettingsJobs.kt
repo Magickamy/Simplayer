@@ -154,7 +154,7 @@ internal class SettingsJobs(
     suspend fun backup() =
         withContext(Dispatchers.IO) {
             val stamp = LocalDateTime.now().format(DateTimeFormatter.ofPattern("yyyyMMddHHmmss"))
-            ZipOutputStream(File(System.getProperty("user.home"), "SimpMusic_$stamp.backup").outputStream().buffered()).use { zip ->
+            ZipOutputStream(File(System.getProperty("user.home"), "Simplayer_$stamp.backup").outputStream().buffered()).use { zip ->
                 zip.putNextEntry(ZipEntry(SETTINGS_ENTRY))
                 settingsFile().inputStream().use { it.copyTo(zip) }
                 common.databaseDaoCheckpoint()
@@ -176,7 +176,7 @@ internal class SettingsJobs(
                             generateSequence { zip.nextEntry }.forEach { entry ->
                                 val target = targets[entry.name] ?: return@forEach
                                 if (entry.isDirectory || entry.name in staged) throw badBackup()
-                                val file = Files.createTempFile(target.parent, "simpmusic-restore-", ".tmp")
+                                val file = Files.createTempFile(target.parent, "simplayer-restore-", ".tmp")
                                 staged[entry.name] = file
                                 Files.newOutputStream(file).buffered().use { zip.copyTo(it) }
                                 zip.closeEntry()
@@ -247,7 +247,7 @@ internal class SettingsJobs(
         }
     }
 
-    private fun settingsFile() = File(getHomeFolderPath(listOf(".simpmusic")), SETTINGS_ENTRY)
+    private fun settingsFile() = File(getHomeFolderPath(listOf(".simplayer")), SETTINGS_ENTRY)
 
     private fun databaseFile() = File(checkNotNull(common.getDatabasePath()) { "No database path" })
 

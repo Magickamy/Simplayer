@@ -8,7 +8,7 @@ plugins {
 
 kotlin {
     android {
-        namespace = "org.simpmusic.listenbrainz"
+        namespace = "org.simplayer.listenbrainz"
         compileSdk {
             version = release(37) { minorApiLevel = 2 }
         }

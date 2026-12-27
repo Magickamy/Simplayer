@@ -38,7 +38,7 @@ import com.magickamy.simplayer.server.platform.loop
 import com.magickamy.simplayer.server.platform.show
 import com.magickamy.simplayer.server.platform.watching
 import com.magickamy.simplayer.server.route.ndjson
-import com.simpmusic.media_jvm.mpv.MpvPlayerAdapter
+import com.simplayer.media_jvm.mpv.MpvPlayerAdapter
 import io.ktor.http.HttpStatusCode
 import io.ktor.server.application.install
 import io.ktor.server.http.HttpRequestLifecycle

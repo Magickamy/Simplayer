@@ -30,7 +30,7 @@ import platform.Foundation.NSSearchPathDirectory
 import platform.Foundation.NSUserDomainMask
 
 actual fun fileSystem(): FileSystem = FileSystem.SYSTEM
-actual fun fileDir(): String = appDataDirectory() + "/SimpMusic"
+actual fun fileDir(): String = appDataDirectory() + "/Simplayer"
 
 /**
  * The app's own data (database, settings with the sign-in cookies, downloaded songs, logs):

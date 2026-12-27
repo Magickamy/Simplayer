@@ -107,7 +107,7 @@ pub struct Shown {
 impl Shown {
     fn vote(lyrics: &Lyrics, provider: Provider) -> Option<Ballot> {
         let vote = lyrics.simp_music_lyrics.as_ref();
-        (provider == Provider::SIMPMUSIC).then(|| Ballot {
+        (provider == Provider::SIMPLAYER).then(|| Ballot {
             id: vote.map(|vote| vote.id.clone()).unwrap_or_default(),
             count: vote.map_or(0, |vote| vote.vote),
             state: Voting::Idle,
@@ -118,14 +118,14 @@ impl Shown {
     pub fn community_id(&self) -> Option<&String> {
         let vote = self.lyrics.simp_music_lyrics.as_ref();
         vote.map(|vote| &vote.id)
-            .filter(|_| self.provider == Provider::SIMPMUSIC)
+            .filter(|_| self.provider == Provider::SIMPLAYER)
     }
 
     pub fn community_translation_id(&self) -> Option<&String> {
         let (translation, provider) = self.translation.as_ref()?;
         let vote = translation.simp_music_lyrics.as_ref();
         vote.map(|vote| &vote.id)
-            .filter(|_| *provider == Provider::SIMPMUSIC)
+            .filter(|_| *provider == Provider::SIMPLAYER)
     }
 }
 
@@ -376,7 +376,7 @@ fn show<H: Host>(host: &H, id: &str, lyrics: &Lyrics, provider: Provider, picked
 
 /// Lyrics that are not the community's own go to its database, if the user lets them and their song still plays.
 fn contribute<H: Host>(host: &H, song: &Song, lyrics: &Lyrics, provider: Provider) {
-    let wanted = host.preferences().contributes && provider != Provider::SIMPMUSIC;
+    let wanted = host.preferences().contributes && provider != Provider::SIMPLAYER;
     if wanted && host.board(|board| board.plays(&song.id)) {
         host.send(Write::Contribute(song.clone(), lyrics.clone().decoded()));
     }
@@ -432,7 +432,7 @@ fn show_translation<H: Host>(host: &H, id: &str, translation: Lyrics, provider: 
             return host.translate(Translation::Again {
                 id: id.into(),
                 lyrics,
-                rejected: community.filter(|id| provider == Provider::SIMPMUSIC && !id.is_empty()),
+                rejected: community.filter(|id| provider == Provider::SIMPLAYER && !id.is_empty()),
             });
         }
     }
@@ -449,7 +449,7 @@ fn show_translation<H: Host>(host: &H, id: &str, translation: Lyrics, provider: 
         true
     });
     let settings = host.preferences();
-    if plays && settings.contributes && provider != Provider::SIMPMUSIC {
+    if plays && settings.contributes && provider != Provider::SIMPLAYER {
         let language = settings.language.clone();
         host.send(Write::ContributeTranslation(
             id.into(),
@@ -465,7 +465,7 @@ pub async fn translate<H: Host>(host: &H, job: Translation) {
             id,
             lyrics,
             provider,
-        } if provider == Provider::SIMPMUSIC => {
+        } if provider == Provider::SIMPLAYER => {
             let language = host.preferences().language.clone();
             match host.community_translation(&id, &language).await {
                 Some(found) if found.timing() != Timing::Word => {
@@ -594,10 +594,10 @@ pub async fn delete<H: Host>(host: &H, gone: Shown) {
     if let Some((source, id)) = gone.provider.source().zip(gone.lyrics.id.clone()) {
         copies.push((source, id));
     }
-    copies.extend(translated.clone().map(|id| (Source::SimpMusic, id)));
+    copies.extend(translated.clone().map(|id| (Source::Simplayer, id)));
     host.write(Write::Delete(gone.id.clone(), copies)).await;
     let lyrics = gone.community_id().cloned().or_else(|| {
-        let own = gone.provider == Provider::SIMPMUSIC;
+        let own = gone.provider == Provider::SIMPLAYER;
         gone.lyrics.id.clone().filter(|_| own)
     });
     for (id, translated) in [(lyrics, false), (translated, true)] {

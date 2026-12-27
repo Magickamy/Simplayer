@@ -32,7 +32,7 @@ static FOLDER: OnceLock<PathBuf> = OnceLock::new();
 
 pub fn install() {
     if let Some(folder) = cache_folder() {
-        let _ = FOLDER.set(folder.join("simpmusic-last-start"));
+        let _ = FOLDER.set(folder.join("simplayer-last-start"));
     }
 }
 
@@ -64,7 +64,7 @@ mod tests {
     #[test]
     fn the_last_library_comes_back_and_a_damaged_one_does_not() {
         let folder =
-            std::env::temp_dir().join(format!("simpmusic-last-start-{}", std::process::id()));
+            std::env::temp_dir().join(format!("simplayer-last-start-{}", std::process::id()));
         FOLDER.set(folder.clone()).unwrap();
         assert!(read::<Library>(LIBRARY).is_none());
         keep(

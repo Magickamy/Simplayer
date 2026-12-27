@@ -27,7 +27,7 @@ pub(super) const CODE_LENGTH: usize = 8;
 /// What a room's QR code carries. The app's own scheme: a camera would open the site's page of the same name in the
 /// browser.
 pub(super) fn room_link(code: &str) -> String {
-    format!("simpmusic://listen-together?code={code}")
+    format!("simplayer://listen-together?code={code}")
 }
 
 /// A room code in the server's spelling, or None when `code` cannot be one.
@@ -47,9 +47,9 @@ fn code_from_link(link: &str) -> Option<String> {
     let link = Uri::parse(link)?;
     let host = link.host.to_ascii_lowercase();
     let leads_to_a_room = match link.scheme.to_ascii_lowercase().as_str() {
-        "simpmusic" => host == "listen-together",
+        "simplayer" => host == "listen-together",
         "https" => match host.strip_prefix("www.").unwrap_or(&host) {
-            "simpmusic.org" => link.segments == ["app", "listen-together"],
+            "simplayer.org" => link.segments == ["app", "listen-together"],
             "metrolist.cc" => link.segments == ["listen"],
             _ => false,
         },
@@ -69,7 +69,7 @@ mod tests {
     #[test]
     fn a_code_is_found_in_every_text_that_can_carry_one() {
         let message = format!(
-            "Join my SimpMusic room with code ABCD1234\n{}",
+            "Join my Simplayer room with code ABCD1234\n{}",
             room_link("ABCD1234")
         );
         for text in [
@@ -80,7 +80,7 @@ mod tests {
             "https://www.simpmusic.org/app/listen-together?code=ABCD1234",
             "https://metrolist.cc/listen?code=ABCD1234",
             "https://www.metrolist.cc/listen?code=ABCD1234",
-            "SIMPMUSIC://Listen-Together?code=ABCD1234",
+            "SIMPLAYER://Listen-Together?code=ABCD1234",
             "Come over: https://metrolist.cc/listen?code=abcd1234 now",
             &message,
         ] {
@@ -95,15 +95,15 @@ mod tests {
             "https://evil.example/listen?code=ABCD1234",
             "https://simpmusic.org/app/watch?code=ABCD1234",
             "http://metrolist.cc/listen?code=ABCD1234",
-            "simpmusic://watch?code=ABCD1234",
+            "simplayer://watch?code=ABCD1234",
             "wordbyword://listen-together?code=ABCD1234",
             "",
             "ABC123",
             "ABCD12345",
             "ABCD-123",
-            "simpmusic://listen-together",
-            "simpmusic://listen-together?code=ABC",
-            "simpmusic://listen-together?code=ABCD%201234",
+            "simplayer://listen-together",
+            "simplayer://listen-together?code=ABC",
+            "simplayer://listen-together?code=ABCD%201234",
             "not a uri :// at all",
         ] {
             assert_eq!(code_from_text(text), None, "{text}");

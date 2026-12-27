@@ -94,7 +94,7 @@ import simplayer.composeapp.generated.resources.lrc_red
 import simplayer.composeapp.generated.resources.lyrics_provided_by
 import simplayer.composeapp.generated.resources.lyrics_provider_betterlyrics
 import simplayer.composeapp.generated.resources.lyrics_provider_lrc
-import simplayer.composeapp.generated.resources.lyrics_provider_simpmusic
+import simplayer.composeapp.generated.resources.lyrics_provider_simplayer
 import simplayer.composeapp.generated.resources.lyrics_provider_youtube
 import simplayer.composeapp.generated.resources.netease
 import simplayer.composeapp.generated.resources.offline_mode
@@ -408,7 +408,7 @@ private fun appleMusicLyricsSyncText(lyricsData: NowPlayingScreenData.LyricsData
 @Composable
 private fun appleMusicLyricsProviderText(lyricsData: NowPlayingScreenData.LyricsData): String =
     when (lyricsData.lyricsProvider) {
-        LyricsProvider.SIMPMUSIC -> stringResource(Res.string.lyrics_provider_simpmusic)
+        LyricsProvider.SIMPLAYER -> stringResource(Res.string.lyrics_provider_simplayer)
         LyricsProvider.LRCLIB -> stringResource(Res.string.lyrics_provider_lrc)
         LyricsProvider.YOUTUBE -> stringResource(Res.string.lyrics_provider_youtube)
         LyricsProvider.SPOTIFY -> stringResource(Res.string.spotify_lyrics_provider)

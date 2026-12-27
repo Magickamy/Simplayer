@@ -32,7 +32,7 @@ use image::RgbaImage;
 use jiff::{ToSpan as _, civil::Date};
 use listener::{Listener, argument};
 use serde_json::json;
-use simpmusic_desktop::{
+use simplayer_desktop::{
     i18n::figures::today,
     ui::{
         nav::{self, Route},
@@ -291,7 +291,7 @@ fn page() -> Result<()> {
         stage.has("toast")?,
         "nothing said that the receipt was saved"
     );
-    let saved = stage.saved("SimpMusic_receipt_")?;
+    let saved = stage.saved("Simplayer_receipt_")?;
     let [receipt] = saved.as_slice() else {
         anyhow::bail!("{} receipts were saved", saved.len());
     };
@@ -309,7 +309,7 @@ fn page() -> Result<()> {
     );
     // Saving again replaces it; sharing writes the same file and opens its folder.
     stage.press("share-send")?;
-    ensure!(stage.saved("SimpMusic_receipt_")?.len() == 1);
+    ensure!(stage.saved("Simplayer_receipt_")?.len() == 1);
     stage.sheet_back()?;
     ensure!(!stage.has("share-save")?, "the sheet stayed open");
     Ok(())
@@ -567,7 +567,7 @@ fn reel() -> Result<()> {
     stage.press("reel-save")?;
     stage.picture("wrapped-saved")?;
     ensure!(stage.card()?.0 == 9, "Save turned the card over");
-    let posters = stage.saved("SimpMusic_Wrapped_")?;
+    let posters = stage.saved("Simplayer_Wrapped_")?;
     ensure!(posters.len() == 1 && posters[0].dimensions() == (380, 675));
 
     stage.tap(0.2)?;
@@ -628,7 +628,7 @@ fn reel() -> Result<()> {
     let shot = stage.screen.app.capture_screenshot(stage.screen.view)?;
     let page = stage.place("reel-touch")?;
     stage.press("reel-share")?;
-    let cards = stage.saved("SimpMusic_Wrapped_")?;
+    let cards = stage.saved("Simplayer_Wrapped_")?;
     ensure!(cards.len() == 1, "{} pictures of one visit", cards.len());
     let origin = (
         f32::from(page.left()) as u32,

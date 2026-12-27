@@ -36,19 +36,19 @@ import io.ktor.server.routing.Route
 import io.ktor.server.routing.get
 import io.ktor.server.routing.post
 import kotlinx.coroutines.flow.first
-import org.simpmusic.lastfm.authorizeUrl
-import org.simpmusic.lastfm.completeLogin
-import org.simpmusic.librefm.completeLibrefmLogin
-import org.simpmusic.librefm.librefmAuthorizeUrl
-import org.simpmusic.listenbrainz.ListenBrainzTokenCheck
-import org.simpmusic.listenbrainz.OFFICIAL_API_BASE
-import org.simpmusic.listenbrainz.normalizeApiBase
-import org.simpmusic.listenbrainz.validateToken
-import org.simpmusic.teal.TealAccount
-import org.simpmusic.teal.TealOutcome
-import org.simpmusic.teal.checkTealLogin
-import org.simpmusic.teal.resolveTealAccount
-import org.simpmusic.teal.tealClearStatus
+import org.simplayer.lastfm.authorizeUrl
+import org.simplayer.lastfm.completeLogin
+import org.simplayer.librefm.completeLibrefmLogin
+import org.simplayer.librefm.librefmAuthorizeUrl
+import org.simplayer.listenbrainz.ListenBrainzTokenCheck
+import org.simplayer.listenbrainz.OFFICIAL_API_BASE
+import org.simplayer.listenbrainz.normalizeApiBase
+import org.simplayer.listenbrainz.validateToken
+import org.simplayer.teal.TealAccount
+import org.simplayer.teal.TealOutcome
+import org.simplayer.teal.checkTealLogin
+import org.simplayer.teal.resolveTealAccount
+import org.simplayer.teal.tealClearStatus
 
 /** Signing in and out of the linked services. What is typed goes in and is never sent back. */
 internal fun Route.serviceRoutes(dataStore: DataStoreManager, discord: DiscordRepository) {

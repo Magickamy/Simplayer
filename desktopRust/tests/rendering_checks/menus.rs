@@ -30,7 +30,7 @@ use gpui_kit::{
     *,
 };
 use serde_json::json;
-use simpmusic_desktop::{
+use simplayer_desktop::{
     icons::Icon,
     models::{player::Event, track::Track},
     ui::{
@@ -543,7 +543,7 @@ fn playlist_menus(stage: &mut Stage) -> Result<()> {
     let menu = PlaylistMenu {
         id: "VLPLmine".into(),
         title: "Mine on YouTube".into(),
-        author: "SimpMusic".into(),
+        author: "Simplayer".into(),
         artwork: None,
         kind: ShareKind::Playlist,
         yours: true,

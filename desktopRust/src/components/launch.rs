@@ -62,7 +62,7 @@ impl RenderOnce for ReviewText {
         let rtl = LayoutDirection::global(cx).is_rtl();
         let lines = [
             (
-                t!(if_you_enjoy_using_simpmusic_star_simpmusic_on_github_or_leave_a_review_on),
+                t!(if_you_enjoy_using_simplayer_star_simplayer_on_github_or_leave_a_review_on),
                 REVIEWS,
                 "https://www.producthunt.com/products/simpmusic",
             ),

@@ -33,7 +33,7 @@ use gpui_kit::{
     *,
 };
 use serde_json::{Value, json};
-use simpmusic_desktop::ui::mini_window::{self, MiniWindow};
+use simplayer_desktop::ui::mini_window::{self, MiniWindow};
 use std::time::Duration;
 
 fn stage(lyrics: Option<Value>) -> Result<Stage> {

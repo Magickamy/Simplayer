@@ -30,7 +30,7 @@ class SearchDtoTest {
     fun everyResultSaysWhatItIs() {
         val radio =
             PlaylistsResult(
-                author = "SimpMusic",
+                author = "Simplayer",
                 browseId = "RDTMAK5uy_mix",
                 category = "",
                 itemCount = "",
@@ -61,7 +61,7 @@ class SearchDtoTest {
             {
               "queries": ["supermix"],
               "items": [
-                {"type": "playlist", "id": "RDTMAK5uy_mix", "title": "Supermix", "author": "SimpMusic", "artwork": null, "radio": true},
+                {"type": "playlist", "id": "RDTMAK5uy_mix", "title": "Supermix", "author": "Simplayer", "artwork": null, "radio": true},
                 {"type": "song", "track": ${serverJson.encodeToString(song)}}
               ]
             }

@@ -108,7 +108,7 @@ fn file_name(bytes: &[u8]) -> String {
 fn save(jpeg: &[u8]) -> Result<String> {
     let covers = env::home_dir()
         .context("no home folder")?
-        .join(".simpmusic/playlist_covers");
+        .join(".simplayer/playlist_covers");
     fs::create_dir_all(&covers)?;
     let file = covers.join(file_name(jpeg));
     fs::write(&file, jpeg)?;

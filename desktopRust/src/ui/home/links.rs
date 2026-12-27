@@ -69,10 +69,10 @@ impl<'a> Uri<'a> {
     /// The page of the app it names, and what follows that: simpmusic://channel/UC1 and
     /// https://simpmusic.org/app/channel/UC1 are the same link. None for a link to somewhere else.
     fn page(&self) -> Option<(&'a str, &[&'a str])> {
-        if self.scheme == "simpmusic" {
+        if self.scheme == "simplayer" {
             return Some((self.host, &self.segments));
         }
-        (self.host == "simpmusic.org").then(|| {
+        (self.host == "simplayer.org").then(|| {
             let page = self.segments.get(1).copied().unwrap_or_default();
             (page, self.segments.get(2..).unwrap_or_default())
         })
@@ -119,7 +119,7 @@ pub(super) fn available(link: &str, local_tracking: bool, signed_in: bool) -> bo
         return true;
     }
     Uri::parse(link)
-        .filter(|link| link.scheme == "simpmusic")
+        .filter(|link| link.scheme == "simplayer")
         .is_some_and(|link| is_there(&link, link.host, local_tracking, signed_in))
 }
 
@@ -243,7 +243,7 @@ pub(crate) fn external(link: &str, tracking: bool, signed_in: bool, cx: &mut App
 /// simpmusic://open-app?url=… brings the site's own link with it. Without one it only brings the window up.
 fn unwrapped(link: &str) -> Option<String> {
     match Uri::parse(link) {
-        Some(uri) if uri.scheme == "simpmusic" && uri.host == "open-app" => uri.value("url"),
+        Some(uri) if uri.scheme == "simplayer" && uri.host == "open-app" => uri.value("url"),
         _ => Some(link.into()),
     }
 }
@@ -263,8 +263,8 @@ fn callback(link: &str) -> Option<&'static str> {
     };
     match target {
         "wordbyword://lastfm-auth" if value("token") => Some("lastfm"),
-        "simpmusic://discord-auth" if value("code") && value("state") => Some("discord"),
-        "simpmusic://librefm-auth" if value("token") => Some("librefm"),
+        "simplayer://discord-auth" if value("code") && value("state") => Some("discord"),
+        "simplayer://librefm-auth" if value("token") => Some("librefm"),
         _ => None,
     }
 }
@@ -341,7 +341,7 @@ mod tests {
         ] {
             // The system's links come as the site's, a banner's as the app's own.
             for link in [
-                format!("simpmusic://{link}"),
+                format!("simplayer://{link}"),
                 format!("https://simpmusic.org/app/{link}"),
             ] {
                 assert_eq!(place(&link, true, true), expected, "{link}");
@@ -376,30 +376,30 @@ mod tests {
         // (local tracking, signed in)
         for (link, expected) in [
             ("https://simpmusic.org", [true; 4]),
-            ("HTTPS://simpmusic.org", [true; 4]),
+            ("HTTPS://simplayer.org", [true; 4]),
             ("http://simpmusic.org", [false; 4]),
-            ("simpmusic://analytics", [false, false, true, true]),
-            ("simpmusic://taste", [false, false, true, true]),
-            ("simpmusic://library", [true; 4]),
+            ("simplayer://analytics", [false, false, true, true]),
+            ("simplayer://taste", [false, false, true, true]),
+            ("simplayer://library", [true; 4]),
             (
-                "simpmusic://library?tab=wrapped",
+                "simplayer://library?tab=wrapped",
                 [false, false, true, true],
             ),
             (
-                "simpmusic://library?tab=youtube_music_playlist",
+                "simplayer://library?tab=youtube_music_playlist",
                 [false, true, false, true],
             ),
-            ("simpmusic://library?tab=wrapped&type=favorite", [true; 4]),
-            ("simpmusic://listen-together?code=ABCD1234", [true; 4]),
-            ("simpmusic://recognize", [false; 4]),
-            ("simpmusic://nowhere", [false; 4]),
+            ("simplayer://library?tab=wrapped&type=favorite", [true; 4]),
+            ("simplayer://listen-together?code=ABCD1234", [true; 4]),
+            ("simplayer://recognize", [false; 4]),
+            ("simplayer://nowhere", [false; 4]),
             ("analytics", [false; 4]),
         ] {
             let users = [(false, false), (false, true), (true, false), (true, true)];
             let got = users.map(|(tracking, signed_in)| available(link, tracking, signed_in));
             assert_eq!(got, expected, "{link}");
             // The router turns away exactly what a banner may not point at.
-            if link.starts_with("simpmusic://") {
+            if link.starts_with("simplayer://") {
                 let opens = users.map(|(tracking, signed_in)| {
                     place(link, tracking, signed_in) != Some(Place::Unsupported)
                 });
@@ -411,25 +411,25 @@ mod tests {
     #[test]
     fn one_wrapper_is_taken_off_and_no_more() {
         let link =
-            "simpmusic://open-app?url=https%3A%2F%2Fsimpmusic.org%2Fapp%2Fwatch%3Fv%3D4NRXx6U8ABQ";
+            "simplayer://open-app?url=https%3A%2F%2Fsimplayer.org%2Fapp%2Fwatch%3Fv%3D4NRXx6U8ABQ";
         assert_eq!(
             place(&unwrapped(link).unwrap(), false, false),
             Some(Place::Song("4NRXx6U8ABQ".into()))
         );
         assert_eq!(
-            unwrapped("simpmusic://open-app?url=%252F").as_deref(),
+            unwrapped("simplayer://open-app?url=%252F").as_deref(),
             Some("%2F")
         );
         for nothing in [
-            "simpmusic://open-app",
-            "simpmusic://open-app?url=",
-            "simpmusic://open-app?url=%XX",
-            "simpmusic://open-app?url=%FF",
+            "simplayer://open-app",
+            "simplayer://open-app?url=",
+            "simplayer://open-app?url=%XX",
+            "simplayer://open-app?url=%FF",
         ] {
             assert_eq!(unwrapped(nothing), None, "{nothing}");
         }
         assert_eq!(
-            place("simpmusic://open-app?url=x", true, true),
+            place("simplayer://open-app?url=x", true, true),
             Some(Place::Unsupported)
         );
     }
@@ -439,17 +439,17 @@ mod tests {
         for (link, service) in [
             ("wordbyword://lastfm-auth?token=sample", "lastfm"),
             (
-                "simpmusic://discord-auth?code=sample&state=sample",
+                "simplayer://discord-auth?code=sample&state=sample",
                 "discord",
             ),
-            ("simpmusic://librefm-auth?token=sample", "librefm"),
+            ("simplayer://librefm-auth?token=sample", "librefm"),
         ] {
             assert_eq!(callback(link), Some(service));
         }
         for invalid in [
-            "simpmusic://discord-auth?code=sample",
-            "simpmusic://discord-auth.example?code=sample&state=sample",
-            "simpmusic://discord-auth/path?code=sample&state=sample",
+            "simplayer://discord-auth?code=sample",
+            "simplayer://discord-auth.example?code=sample&state=sample",
+            "simplayer://discord-auth/path?code=sample&state=sample",
             "wordbyword://lastfm-auth?token=sample#fragment",
             "wordbyword://lastfm-auth?token=",
         ] {

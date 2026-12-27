@@ -404,7 +404,7 @@ impl Rows {
                         Empty.into_any_element()
                     };
                 }
-                EndOfPage::with_credit(i18n::year(), env!("SIMPMUSIC_VERSION")).into_any_element()
+                EndOfPage::with_credit(i18n::year(), env!("SIMPLAYER_VERSION")).into_any_element()
             },
         )
         .on_move(move |from, to, _, cx| {

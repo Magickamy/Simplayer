@@ -30,8 +30,8 @@ import com.maxrave.domain.repository.LibrarySyncPhoneRepository
 import com.maxrave.domain.repository.LibrarySyncRepository
 import com.maxrave.domain.repository.LoginSyncSenderRepository
 import org.koin.core.context.loadKoinModules
-import org.simpmusic.loginsync.LoginSyncClient
-import org.simpmusic.loginsync.PairedSyncClient
+import org.simplayer.loginsync.LoginSyncClient
+import org.simplayer.loginsync.PairedSyncClient
 import org.koin.dsl.module
 
 actual fun loadMediaService() {

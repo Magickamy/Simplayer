@@ -31,7 +31,7 @@ import com.magickamy.simplayer.ui.screen.login.DiscordOAuthLoginScreen
 import com.magickamy.simplayer.ui.screen.login.LastfmLoginScreen
 import com.magickamy.simplayer.ui.screen.login.LoginScreen
 import com.magickamy.simplayer.ui.screen.login.SpotifyLoginScreen
-import org.simpmusic.discord.isDiscordOAuthAvailable
+import org.simplayer.discord.isDiscordOAuthAvailable
 
 fun NavGraphBuilder.loginScreenGraph(
     innerPadding: PaddingValues,

@@ -21,7 +21,7 @@
 
 #![cfg(unix)]
 
-use simpmusic_desktop::{
+use simplayer_desktop::{
     api::{Inbox, Message, Report, ServerExit},
     server::Server,
 };
@@ -50,7 +50,7 @@ fn next(inbox: &Inbox<Message>) -> Message {
 #[test]
 fn restore_and_one_crash_restart_the_companion_but_the_second_crash_stops_it() {
     let runs = std::env::temp_dir().join(format!(
-        "simpmusic-restart-{}-{}",
+        "simplayer-restart-{}-{}",
         std::process::id(),
         std::time::SystemTime::now()
             .duration_since(std::time::UNIX_EPOCH)
@@ -64,10 +64,10 @@ fn restore_and_one_crash_restart_the_companion_but_the_second_crash_stops_it() {
         .unwrap();
     // Restore, then a crash, then another crash, which says what it was.
     let script = format!(
-        r#"echo run >> "{0}"; echo "SIMPMUSIC_SERVER port=9 token=ab"; [ $(wc -l < "{0}") -eq 1 ] && exit 10; echo 'SIMPMUSIC_SERVER crash={{"thread":"main","trace":"java.lang.Error"}}'; exit 1"#,
+        r#"echo run >> "{0}"; echo "SIMPLAYER_SERVER port=9 token=ab"; [ $(wc -l < "{0}") -eq 1 ] && exit 10; echo 'SIMPLAYER_SERVER crash={{"thread":"main","trace":"java.lang.Error"}}'; exit 1"#,
         runs.display()
     );
-    unsafe { std::env::set_var("SIMPMUSIC_SERVER_CMD", script) };
+    unsafe { std::env::set_var("SIMPLAYER_SERVER_CMD", script) };
     let inbox = Inbox::default();
     let server = Arc::new(Server::default());
     server.start(inbox.clone());

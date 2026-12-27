@@ -329,7 +329,7 @@ internal inline fun <reified T> GridLibraryPlaylist(
 
                     item(span = { GridItemSpan(maxLineSpan) }) {
                         val uriHandler = LocalUriHandler.current
-                        SimpMusicChartButton(
+                        SimplayerChartButton(
                             modifier =
                                 Modifier.wrapContentWidth().padding(
                                     vertical = 16.dp,

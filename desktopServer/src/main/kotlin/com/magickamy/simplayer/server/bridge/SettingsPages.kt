@@ -46,7 +46,7 @@ import kotlinx.coroutines.withTimeoutOrNull
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.json.JsonPrimitive
 import kotlinx.serialization.json.booleanOrNull
-import org.simpmusic.lastfm.isLastfmAvailable
+import org.simplayer.lastfm.isLastfmAvailable
 
 /** Shorter than the app's own request timeout. */
 private const val WAIT_FOR_CHANGE_MS = 25_000L

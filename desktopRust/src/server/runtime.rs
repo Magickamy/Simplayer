@@ -20,7 +20,7 @@
 use std::path::{Path, PathBuf};
 
 /// What its Java launcher is called, since the system lists a program by the name of its file.
-pub(super) const LAUNCHER: &str = "SimpMusic Server";
+pub(super) const LAUNCHER: &str = "Simplayer Server";
 
 /// The companion has the same layout on all three systems, only the root moves inside a macOS app.
 pub(super) struct BundledRuntime {
@@ -64,10 +64,10 @@ mod tests {
 
     #[test]
     fn macos_bundle_resolves_relative_to_contents() {
-        let path = Path::new("App Folder/SimpMusic.app/Contents/MacOS/simpmusic");
+        let path = Path::new("App Folder/Simplayer.app/Contents/MacOS/simplayer");
         let paths = BundledRuntime::paths(path, true, false).unwrap();
-        let root = Path::new("App Folder/SimpMusic.app/Contents/Resources/companion");
-        assert_eq!(paths.java, root.join("runtime/bin/SimpMusic Server"));
+        let root = Path::new("App Folder/Simplayer.app/Contents/Resources/companion");
+        assert_eq!(paths.java, root.join("runtime/bin/Simplayer Server"));
         assert_eq!(paths.lib, root.join("lib"));
         assert_eq!(paths.mpv, root.join("mpv"));
     }
@@ -76,7 +76,7 @@ mod tests {
     #[test]
     fn a_link_to_the_binary_still_finds_what_it_ships_with() {
         use std::fs;
-        let folder = std::env::temp_dir().join(format!("simpmusic-bundle-{}", std::process::id()));
+        let folder = std::env::temp_dir().join(format!("simplayer-bundle-{}", std::process::id()));
         let _ = fs::remove_dir_all(&folder);
         let macos = cfg!(target_os = "macos");
         let (binaries, companion) = if macos {
@@ -85,9 +85,9 @@ mod tests {
             ("a", "a/companion")
         };
         fs::create_dir_all(folder.join(binaries)).unwrap();
-        let exe = folder.join(binaries).join("simpmusic");
+        let exe = folder.join(binaries).join("simplayer");
         fs::write(&exe, "").unwrap();
-        let link = folder.join("simpmusic");
+        let link = folder.join("simplayer");
         std::os::unix::fs::symlink(&exe, &link).unwrap();
         // Out of a build folder there is nothing beside it, and the environment says where the server is.
         assert!(BundledRuntime::locate(&exe).is_none());
@@ -101,9 +101,9 @@ mod tests {
     #[test]
     fn windows_and_linux_keep_companion_beside_the_executable() {
         let root = Path::new("App Folder");
-        let windows = BundledRuntime::paths(&root.join("simpmusic.exe"), false, true).unwrap();
-        let linux = BundledRuntime::paths(&root.join("simpmusic"), false, false).unwrap();
-        let launcher = root.join("companion/runtime/bin/SimpMusic Server");
+        let windows = BundledRuntime::paths(&root.join("simplayer.exe"), false, true).unwrap();
+        let linux = BundledRuntime::paths(&root.join("simplayer"), false, false).unwrap();
+        let launcher = root.join("companion/runtime/bin/Simplayer Server");
         assert_eq!(windows.java, launcher.with_extension("exe"));
         assert_eq!(linux.java, launcher);
         assert_eq!(windows.lib, linux.lib);

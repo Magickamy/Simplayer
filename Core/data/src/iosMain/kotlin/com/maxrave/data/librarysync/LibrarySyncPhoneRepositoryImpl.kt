@@ -53,13 +53,13 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withTimeoutOrNull
-import org.simpmusic.loginsync.LocatedDesktop
-import org.simpmusic.loginsync.PairedSyncClient
-import org.simpmusic.loginsync.PairedSyncException
-import org.simpmusic.loginsync.PairedTarget
-import org.simpmusic.loginsync.PhoneHello
-import org.simpmusic.loginsync.SyncPairInvite
-import org.simpmusic.loginsync.keyFromHex
+import org.simplayer.loginsync.LocatedDesktop
+import org.simplayer.loginsync.PairedSyncClient
+import org.simplayer.loginsync.PairedSyncException
+import org.simplayer.loginsync.PairedTarget
+import org.simplayer.loginsync.PhoneHello
+import org.simplayer.loginsync.SyncPairInvite
+import org.simplayer.loginsync.keyFromHex
 
 private const val TAG = "LibrarySync"
 

@@ -28,7 +28,7 @@ use gpui_kit::{
     *,
 };
 use serde_json::json;
-use simpmusic_desktop::ui::player;
+use simplayer_desktop::ui::player;
 use world::{Stage, look};
 
 /// The page over the whole window: its own chrome, following the song, letting go of it, and its timing.
@@ -544,7 +544,7 @@ fn votes_and_promo() -> Result<()> {
     stage.settle()?;
     stage.capture("page-promo")?;
     stage.screen.click("lyrics-promo-close")?;
-    let version = env!("SIMPMUSIC_VERSION").trim_end_matches("-dev");
+    let version = env!("SIMPLAYER_VERSION").trim_end_matches("-dev");
     stage.sent(
         "/home/promos/shown",
         json!({ "shown": format!("{version}\na-line") }),

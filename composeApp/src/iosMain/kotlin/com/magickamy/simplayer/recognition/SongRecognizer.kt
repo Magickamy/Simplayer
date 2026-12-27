@@ -139,7 +139,7 @@ internal object SongRecognizer {
      * pass only once the microphone is allowed.
      */
     private suspend fun record(): ShortArray {
-        val path = NSTemporaryDirectory() + "simpmusic-recognition.wav"
+        val path = NSTemporaryDirectory() + "simplayer-recognition.wav"
         val session = AVAudioSession.sharedInstance()
         session.setCategory(AVAudioSessionCategoryPlayAndRecord, AVAudioSessionCategoryOptionDefaultToSpeaker or AVAudioSessionCategoryOptionAllowBluetoothA2DP, null)
         session.setActive(true, null)

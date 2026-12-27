@@ -19,7 +19,7 @@
 
 use gpui_kit::{Hsla, Rgba};
 use image::{Rgba as Pixel, RgbaImage};
-use simpmusic_desktop::{
+use simplayer_desktop::{
     i18n::{self, keys},
     palette,
     theme::color::{Scheme, Style, lerp, parse_hex},

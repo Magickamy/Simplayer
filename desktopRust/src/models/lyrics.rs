@@ -57,7 +57,7 @@ pub struct SourceSetting {
 /// Where lyrics come from (LyricsSource).
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Source {
-    SimpMusic,
+    Simplayer,
     Spotify,
     Lrclib,
     BetterLyrics,
@@ -69,7 +69,7 @@ pub enum Source {
 
 impl Source {
     const ALL: [Self; 8] = [
-        Self::SimpMusic,
+        Self::Simplayer,
         Self::Spotify,
         Self::Lrclib,
         Self::BetterLyrics,
@@ -81,7 +81,7 @@ impl Source {
 
     pub fn id(self) -> &'static str {
         match self {
-            Self::SimpMusic => "simpmusic",
+            Self::Simplayer => "simplayer",
             Self::Spotify => "spotify",
             Self::Lrclib => "lrclib",
             Self::BetterLyrics => "better_lyrics",

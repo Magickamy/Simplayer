@@ -138,7 +138,7 @@ import simplayer.composeapp.generated.resources.no_favorite_playlists
 import simplayer.composeapp.generated.resources.no_favorite_podcasts
 import simplayer.composeapp.generated.resources.no_playlists_added
 import simplayer.composeapp.generated.resources.no_playlists_downloaded
-import simplayer.composeapp.generated.resources.simpmusic_charts
+import simplayer.composeapp.generated.resources.simplayer_charts
 import simplayer.composeapp.generated.resources.wrapped
 import simplayer.composeapp.generated.resources.your_library
 import simplayer.composeapp.generated.resources.your_playlists
@@ -558,7 +558,7 @@ fun LibraryScreen(
                     .background(Color.Transparent),
             horizontalArrangement = Arrangement.spacedBy(4.dp),
         ) {
-            LibraryChipType.entries.forEach { type ->
+            LibraryChipType.entries.filter { it != LibraryChipType.CHART }.forEach { type ->
                 // Mix for you left this row for a tab of its own.
                 if (type == LibraryChipType.YOUTUBE_MIX_FOR_YOU) {
                     return@forEach
@@ -585,7 +585,7 @@ fun LibraryScreen(
                                 LibraryChipType.FAVORITE_PLAYLIST -> stringResource(Res.string.favorite_playlists)
                                 LibraryChipType.DOWNLOADED_PLAYLIST -> stringResource(Res.string.downloaded_playlists)
                                 LibraryChipType.FAVORITE_PODCAST -> stringResource(Res.string.favorite_podcasts)
-                                LibraryChipType.CHART -> stringResource(Res.string.simpmusic_charts)
+                                LibraryChipType.CHART -> stringResource(Res.string.simplayer_charts)
                                 LibraryChipType.WRAPPED -> stringResource(Res.string.wrapped)
                             },
                         backdrop = chipBackdrop,

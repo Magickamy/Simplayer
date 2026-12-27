@@ -24,7 +24,7 @@ use super::{
 use anyhow::{Result, ensure};
 use gpui_kit::{test::TestWindowExt, *};
 use serde_json::{Value, json};
-use simpmusic_desktop::ui::{
+use simplayer_desktop::ui::{
     nav::{self, Route},
     pages::{self, search::SearchPage},
 };
@@ -123,7 +123,7 @@ fn card(port: u16, i: usize) -> Value {
     let video = i % 5 == 1 || i % 5 == 2;
     let playlist = i % 5 == 4;
     json!({"title":TITLES[i % 6],"videoId":(!playlist).then(|| format!("video{i}")),"playlistId":playlist.then(|| format!("PL{i}")),
-        "description":playlist.then_some("Playlist • SimpMusic • 9.8K views"),"artists":[{"id":"UC1","name":ARTISTS[i % 6]}],
+        "description":playlist.then_some("Playlist • Simplayer • 9.8K views"),"artists":[{"id":"UC1","name":ARTISTS[i % 6]}],
         "thumbnails":[{"url":artwork(port,i),"width":if video {1280} else {544},"height":if video {720} else {544}}],
         "isLive":i == 6,"isExplicit":i == 3,"views":video.then_some("175M views"),
         "album":(!video && !playlist).then(|| json!({"id":"MPRE1","name":"After Hours"}))})
@@ -187,7 +187,7 @@ fn answer(told: &Told, path: &str, sent: &Value) -> Option<(&'static str, Value)
                 "track":(shelf == 2).then(|| track(port,i))})).collect::<Vec<_>>()})).collect::<Vec<_>>()})
         }
         "/home" => {
-            json!({"accountName":"SimpMusic","accountThumbUrl":null,"background":null,"continuation":null,"shelves":[
+            json!({"accountName":"Simplayer","accountThumbUrl":null,"background":null,"continuation":null,"shelves":[
                 {"title":ARTISTS[4],"subtitle":"MORE FROM","thumbnailUrl":artwork(port,4),"channelId":"UC4","itemsPerColumn":null,"playAll":null,
                     "more":{"browseId":"VLPL9","params":null,"pageType":"MUSIC_PAGE_TYPE_PLAYLIST"},"cards":(3..9).map(|i| card(port,i)).collect::<Vec<_>>()},
                 {"title":"Listen again","subtitle":null,"thumbnailUrl":null,"channelId":null,"itemsPerColumn":null,"playAll":null,
@@ -383,7 +383,7 @@ fn writing() -> Result<()> {
     let (mut screen, fixture, told) = open(WIDE)?;
     // Pressed on another page the field opens the search with everything there is to browse, and can be written in.
     screen.click("search-field")?;
-    screen.shown("simpmusic-chart")?;
+    screen.shown("simplayer-chart")?;
     screen.shown(mood(0, 0))?;
     screen.wait("covers of the moods in sight", |_| {
         Ok(told.covers.lock().unwrap().len() >= 12)
@@ -517,13 +517,13 @@ fn writing() -> Result<()> {
     screen.click("search-clear")?;
     screen.click("search-field")?;
     screen.click("clear-search-history")?;
-    screen.shown("simpmusic-chart")?;
+    screen.shown("simplayer-chart")?;
     screen.wait("an empty history", |_| {
         Ok(told.history.lock().unwrap().is_empty())
     })?;
     screen.app.advance_clock(Duration::from_millis(1100));
     screen.click("search-field")?;
-    screen.gone("simpmusic-chart")?;
+    screen.gone("simplayer-chart")?;
     screen.gone(("search-earlier", 0_usize))?;
     screen.still("history-empty", WIDE)
 }

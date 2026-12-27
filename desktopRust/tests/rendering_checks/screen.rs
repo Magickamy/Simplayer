@@ -20,7 +20,7 @@
 use super::shell_fixture::{Fixture, mock, preferences};
 use gpui_kit::{test::TestWindowExt, *};
 use serde_json::Value;
-use simpmusic_desktop::{
+use simplayer_desktop::{
     api::{Client, Inbox, Message},
     icons,
     models::player::Event,

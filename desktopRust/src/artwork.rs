@@ -777,7 +777,7 @@ fn fetch(agent: &ureq::Agent, key: &str, worker: usize, network: &Network) -> Fe
 }
 
 pub fn cache_directory() -> Option<PathBuf> {
-    Some(cache_folder()?.join("simpmusic-artwork"))
+    Some(cache_folder()?.join("simplayer-artwork"))
 }
 
 /// macOS and Windows give each user a temporary folder of their own. Linux shares /tmp, where someone else could
@@ -1022,7 +1022,7 @@ mod tests {
     }
     #[::core::prelude::v1::test]
     fn the_disk_cache_drops_its_oldest_files() {
-        let directory = env::temp_dir().join(format!("simpmusic-prune-{}", std::process::id()));
+        let directory = env::temp_dir().join(format!("simplayer-prune-{}", std::process::id()));
         fs::create_dir_all(&directory).unwrap();
         let start = std::time::SystemTime::now() - Duration::from_secs(100);
         for (age, name) in ["old", "middle", "new"].iter().enumerate() {

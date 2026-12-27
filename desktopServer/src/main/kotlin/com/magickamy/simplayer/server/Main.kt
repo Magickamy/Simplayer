@@ -92,7 +92,7 @@ import com.magickamy.simplayer.server.route.settings.readRestore
 import com.magickamy.simplayer.server.route.settings.settingsRoutes
 import com.magickamy.simplayer.server.route.settings.telemetryRoutes
 import com.magickamy.simplayer.server.route.settings.windowRoutes
-import com.simpmusic.media_jvm.mpv.MpvVideoFrameSource
+import com.simplayer.media_jvm.mpv.MpvVideoFrameSource
 import dev.nucleusframework.core.runtime.SingleInstanceManager
 import io.ktor.server.application.Application
 import io.ktor.server.cio.CIO
@@ -125,8 +125,8 @@ import org.koin.core.Koin
 import org.koin.core.context.loadKoinModules
 import org.koin.core.context.startKoin
 import org.koin.dsl.module
-import org.simpmusic.discord.configDiscord
-import org.simpmusic.lastfm.configLastfm
+import org.simplayer.discord.configDiscord
+import org.simplayer.lastfm.configLastfm
 
 private const val HOST = "127.0.0.1"
 private const val MAIN_CLASS = "com.magickamy.simplayer.server.MainKt"
@@ -150,13 +150,13 @@ fun main() {
     if (System.getProperty("os.name").startsWith("Windows")) {
         // Java's selectors talk to themselves through a socket in the folder for temporary files. For an installed .msix
         // that folder is one Windows keeps apart, and on some computers no such socket opens there (JDK-8312215).
-        System.setProperty("jdk.net.unixdomain.tmpdir", getHomeFolderPath(listOf(".simpmusic")))
+        System.setProperty("jdk.net.unixdomain.tmpdir", getHomeFolderPath(listOf(".simplayer")))
     }
     // Lines are read while a request waits, never on a UI thread (PlatformRomanizer.jvm.kt).
-    System.setProperty("simpmusic.japanese-dictionary-may-leave", "true")
+    System.setProperty("simplayer.japanese-dictionary-may-leave", "true")
     // Share the Compose Desktop lock because both processes open ~/.simpmusic.
     SingleInstanceManager.configuration = SingleInstanceManager.Configuration(lockIdentifier = "com.magickamy.simplayer.MainKt")
-    val link = System.getenv("SIMPMUSIC_LINK")
+    val link = System.getenv("SIMPLAYER_LINK")
     if (link == null) awaitRelease(SingleInstanceManager.configuration.lockFilePath)
     // Kept until the app listens: the Compose app may be started while this one still starts.
     val restores = Channel<ServerEvent>(Channel.BUFFERED)
@@ -167,12 +167,12 @@ fun main() {
             onRestoreRequest = { restores.trySend(readRestore(this)) },
         )
     if (!single) {
-        println("SIMPMUSIC_SERVER error=already-running")
+        println("SIMPLAYER_SERVER error=already-running")
         System.out.flush()
         exitProcess(3)
     }
 
-    Logger.enableFileLogging(getHomeFolderPath(listOf(".simpmusic", "logs")))
+    Logger.enableFileLogging(getHomeFolderPath(listOf(".simplayer", "logs")))
     val services = Properties().apply {
         Main::class.java.getResourceAsStream("/server-services.properties")?.use { load(it) }
     }
@@ -183,7 +183,7 @@ fun main() {
             applicationId = "com.magickamy.simplayer",
             versionName = Class.forName(MAIN_CLASS).getPackage().implementationVersion ?: "dev",
             platform = "${System.getProperty("os.name")} ${System.getProperty("os.version")}",
-            isDevBuild = System.getProperty("simpmusic.dev") == "true",
+            isDevBuild = System.getProperty("simplayer.dev") == "true",
         )
     val notifications = AppNotifications()
     // The app gets its frames through a file they share (VideoFrames.kt).
@@ -212,7 +212,7 @@ fun main() {
     server.start(wait = false)
     // The one the system gave it, which from then on is nobody else's.
     val port = runBlocking { server.engine.resolvedConnectors().first().port }
-    println("SIMPMUSIC_SERVER port=$port token=$token")
+    println("SIMPLAYER_SERVER port=$port token=$token")
     System.out.flush()
 
     val end =

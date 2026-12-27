@@ -19,7 +19,7 @@
 
 use super::{Gallery, Page};
 use gpui_kit::*;
-use simpmusic_desktop::{
+use simplayer_desktop::{
     artwork::Picture,
     components::{
         description::{DescriptionView, ExpandableText},
@@ -66,7 +66,7 @@ pub(super) fn reference_items(name: &str) -> Vec<(&'static str, AnyElement)> {
         "section-header" => row!(
             "plain" => div().w(px(380.)).child(SectionHeader::new("plain", "Quick picks")),
             "more" => div().w(px(380.)).child(SectionHeader::new("more", "Quick picks").on_open(|_, _, _| {})
-                .button(SectionHeaderButton::new("more-button", simpmusic_desktop::t!(more), |_, _, _| {}))),
+                .button(SectionHeaderButton::new("more-button", simplayer_desktop::t!(more), |_, _, _| {}))),
         ),
         "row-playlist" => row!(
             "playlist" => div().w(px(560.)).child(MediaRow::new("playlist", RowKind::Playlist, SHORT).subtitle("Playlist  • You")),
@@ -75,7 +75,7 @@ pub(super) fn reference_items(name: &str) -> Vec<(&'static str, AnyElement)> {
             "artist" => div().w(px(560.)).child(MediaRow::new("artist", RowKind::Artist, ARTIST).on_open(|_, _, _| {})),
         ),
         "settings" => row!(
-            "group" => div().w(px(560.)).child(SettingGroup::new(simpmusic_desktop::t!(playback))
+            "group" => div().w(px(560.)).child(SettingGroup::new(simplayer_desktop::t!(playback))
                 .row(SettingItem::new("plain", "Title", "Subtitle"))
                 .row(SettingItem::new("on", "Title", "Subtitle").switch(true, |_, _, _| {}))
                 .row(SettingItem::new("off", "Title", "Subtitle").enabled(false).switch(false, |_, _, _| {}))),

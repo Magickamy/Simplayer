@@ -320,8 +320,8 @@ fn said(text: &str, source: Source) -> Option<(String, Provider)> {
 
 #[test]
 fn the_first_source_with_lyrics_gives_them_and_the_rest_are_not_asked() {
-    let world = Fake::with(&["-simpmusic", "spotify", "lrclib", "kugou"])
-        .has("simpmusic", lines("off"))
+    let world = Fake::with(&["-simplayer", "spotify", "lrclib", "kugou"])
+        .has("simplayer", lines("off"))
         .reply("spotify", Reply::Nothing)
         .has("lrclib", plain("found"))
         .has("kugou", by_word("never asked"));
@@ -343,12 +343,12 @@ fn an_answer_without_lines_is_no_answer() {
 
 #[test]
 fn word_times_are_looked_for_while_what_was_found_is_on_screen() {
-    let world = Fake::with(&["simpmusic", "spotify", "lrclib", "better_lyrics", "kugou"])
+    let world = Fake::with(&["simplayer", "spotify", "lrclib", "better_lyrics", "kugou"])
         .set(|settings| {
             settings.prefer_word_synced = true;
             settings.contributes = true;
         })
-        .has("simpmusic", plain("plain"))
+        .has("simplayer", plain("plain"))
         // As good as what is shown is not better.
         .has("spotify", plain("another plain"))
         .has("lrclib", lines("lines"))
@@ -357,7 +357,7 @@ fn word_times_are_looked_for_while_what_was_found_is_on_screen() {
     world.run();
     assert_eq!(
         world.asked(),
-        ["simpmusic", "spotify", "lrclib", "better_lyrics"]
+        ["simplayer", "spotify", "lrclib", "better_lyrics"]
     );
     assert_eq!(*world.0.seen.borrow(), ["plain", "lines", "words"]);
     assert_eq!(world.shown(), said("words", Source::BetterLyrics));

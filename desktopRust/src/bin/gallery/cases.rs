@@ -20,7 +20,7 @@
 use anyhow::{Context as _, Result, ensure};
 use gpui_kit::{test::TestWindowExt as _, *};
 use serde::{Deserialize, Serialize};
-use simpmusic_desktop::{
+use simplayer_desktop::{
     components::{
         Anchor,
         badge::Badge,
@@ -220,7 +220,7 @@ fn items(name: &str, theme: &Theme) -> Vec<(&'static str, AnyElement)> {
                 .map(|(id, role)| {
                     (
                         id,
-                        Text::new("SimpMusic Tieng Viet 2026")
+                        Text::new("Simplayer Tieng Viet 2026")
                             .role(role)
                             .lines(1)
                             .into_any_element(),
@@ -713,7 +713,7 @@ fn html(value: &str) -> String {
 }
 fn write_report(report: &Path, reports: &[Report], failed: usize) -> Result<()> {
     let mut out = format!(
-        r#"<!doctype html><meta charset="utf-8"><title>SimpMusic reference comparison</title><style>
+        r#"<!doctype html><meta charset="utf-8"><title>Simplayer reference comparison</title><style>
 body{{font:14px system-ui;margin:24px;background:#171717;color:#eee}} section{{padding:16px;border-top:1px solid #555}} .pictures{{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}} figure{{margin:0}} img{{display:block;width:100%}} .overlay{{display:grid}} .overlay img{{grid-area:1/1}} .overlay img+img{{opacity:.5}} td,th{{text-align:left;padding:4px 12px}} .fail{{color:#ffa2a2}}
 </style><h1>Reference comparison</h1><p>{} passed · {failed} failed</p>"#,
         reports.len() - failed

@@ -31,7 +31,7 @@ mod layers;
 use anyhow::{Context as _, Result, bail, ensure};
 use effect_page::{effects_page, pattern};
 use gpui_kit::{prelude::FluentBuilder as _, test::TestWindowExt as _, *};
-use simpmusic_desktop::{
+use simplayer_desktop::{
     components::text::Text,
     effects::{self, Glass},
     i18n,
@@ -386,8 +386,8 @@ impl Render for Gallery {
                     .child(Text::new(self.page.name()).role(Role::TitleLarge))
                     .child(
                         Text::new(format!(
-                            "SimpMusic Desktop / Design system  •  {}",
-                            simpmusic_desktop::t!(your_library)
+                            "Simplayer Desktop / Design system  •  {}",
+                            simplayer_desktop::t!(your_library)
                         ))
                         .role(Role::BodySmall),
                     )
@@ -483,7 +483,7 @@ fn types(theme: &Theme) -> Div {
                 div()
                     .flex_1()
                     .min_w_0()
-                    .child(scoped(local, Text::new("SimpMusic").role(role).lines(1))),
+                    .child(scoped(local, Text::new("Simplayer").role(role).lines(1))),
             );
         }
         table = table.child(row);
@@ -491,7 +491,7 @@ fn types(theme: &Theme) -> Div {
     table.child(div().mt(px(8.)).flex().gap(px(8.)).children([
         ("Vietnamese", "Nghe Như Tình Yêu — Những bài hát yêu thích", TextAlign::Left),
         ("Japanese", "音楽を聴く — お気に入りの曲", TextAlign::Left),
-        ("Hebrew with Latin", "נגינה עכשיו · SimpMusic (2026)", TextAlign::Right),
+        ("Hebrew with Latin", "נגינה עכשיו · Simplayer (2026)", TextAlign::Right),
     ].map(|(label, example, align)| {
         div().flex_1().min_w_0().p(px(8.)).bg(theme.scheme.surface_container)
             .child(title(label)).child(Text::new(example).role(Role::TitleMedium).align(align).lines(2))
@@ -705,7 +705,7 @@ fn main() -> Result<()> {
             return cases::compare(Path::new(reference), Path::new(report));
         }
         [] => {}
-        _ => bail!("Usage: simpmusic-gallery [--shots DIRECTORY | --compare REFERENCE REPORT]"),
+        _ => bail!("Usage: simplayer-gallery [--shots DIRECTORY | --compare REFERENCE REPORT]"),
     }
     let (app, text_system) = theme::application();
     app.with_assets(Assets).run(move |cx| {
@@ -719,7 +719,7 @@ fn main() -> Result<()> {
                     cx,
                 ))),
                 titlebar: Some(TitlebarOptions {
-                    title: Some("SimpMusic Design System".into()),
+                    title: Some("Simplayer Design System".into()),
                     ..Default::default()
                 }),
                 ..Default::default()

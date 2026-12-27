@@ -167,7 +167,7 @@ fn lyrics_of(id: &str) -> Option<Value> {
         "community" => {
             let mut lyrics = by_line(words);
             lyrics["id"] = json!("community-copy");
-            lyrics["simpMusicLyrics"] = json!({ "id": "community-copy", "vote": 12 });
+            lyrics["simplayerLyrics"] = json!({ "id": "community-copy", "vote": 12 });
             answer(lyrics, Value::Null)
         }
         _ => return None,
@@ -214,7 +214,7 @@ impl World {
                 return done;
             }
             "/lyrics/source" => match body["source"].as_str() {
-                Some("simpmusic") if body["videoId"] != "community" => Value::Null,
+                Some("simplayer") if body["videoId"] != "community" => Value::Null,
                 _ => lyrics_of(body["videoId"].as_str()?).unwrap_or(Value::Null),
             },
             "/lyrics/search" => match body["source"].as_str() {
@@ -235,7 +235,7 @@ impl World {
                         .collect::<Vec<_>>()
                 )
             }
-            "/lyrics/translation/saved" | "/lyrics/translation/simpmusic" if body.is_null() => {
+            "/lyrics/translation/saved" | "/lyrics/translation/simplayer" if body.is_null() => {
                 Value::Null
             }
             "/lyrics/vote" => {
@@ -277,7 +277,7 @@ pub struct Stage {
 
 impl Stage {
     pub fn new() -> Result<Self> {
-        let sources = ["simpmusic", "spotify", "lrclib", "better_lyrics", "youtube"];
+        let sources = ["simplayer", "spotify", "lrclib", "better_lyrics", "youtube"];
         let sources = sources.map(|id| json!({ "id": id, "enabled": id != "youtube" }));
         let world = Arc::new(World {
             settings: Mutex::new(json!({

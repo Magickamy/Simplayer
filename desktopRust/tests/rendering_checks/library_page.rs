@@ -25,7 +25,7 @@ use super::{
 use anyhow::{Result, ensure};
 use gpui_kit::{test::TestWindowExt, *};
 use serde_json::{Value, json};
-use simpmusic_desktop::ui::{
+use simplayer_desktop::ui::{
     nav::{self, Route},
     pages,
 };
@@ -51,7 +51,7 @@ const NAMES: [&str; 5] = [
     "DAOKO × 米津玄師",
     "The Weeknd",
     "Hoàng Thùy Linh",
-    "SimpMusic",
+    "Simplayer",
 ];
 
 const MOODS: [&str; 4] = ["Relax", "Tập trung làm việc", "ドライブ", "Energize"];
@@ -201,9 +201,9 @@ impl Told {
                 {"title":"Genres","items":(0..22).map(|i| json!({"title":GENRES[i % 4],"params":format!("g{i}"),"stripeColor":4294198070_i64})).collect::<Vec<_>>()},
             ]}),
             "/home" => {
-                json!({"accountName":self.signed_in.then_some("SimpMusic"),"accountThumbUrl":null,"background":null,"continuation":null,"shelves":[
+                json!({"accountName":self.signed_in.then_some("Simplayer"),"accountThumbUrl":null,"background":null,"continuation":null,"shelves":[
                     {"title":"Listen again","subtitle":null,"thumbnailUrl":null,"channelId":null,"itemsPerColumn":null,"playAll":null,"more":{"browseId":"FEmusic_listen_again","params":null},
-                     "cards":(0..9).map(|i| json!({"title":TITLES[i % 5],"videoId":null,"playlistId":format!("PL{i}"),"description":"SimpMusic","thumbnails":[{"url":artwork(port,i),"width":544,"height":544}]})).collect::<Vec<_>>()},
+                     "cards":(0..9).map(|i| json!({"title":TITLES[i % 5],"videoId":null,"playlistId":format!("PL{i}"),"description":"Simplayer","thumbnails":[{"url":artwork(port,i),"width":544,"height":544}]})).collect::<Vec<_>>()},
                 ]})
             }
             "/home/new-releases" => json!({"shelves":[]}),
