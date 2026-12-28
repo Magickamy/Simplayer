@@ -152,6 +152,9 @@ tasks.named<hydraulic.conveyor.gradle.WriteConveyorConfigTask>("writeConveyorCon
             |app.fsname = simplayer
             |app.display-name = Simplayer
             |app.rdns-name = com.magickamy.simplayer
+            |// Conveyor's app.version must be numeric-only; do not infer it from the
+            |// SemVer release label or the ProGuard input jar filename.
+            |app.version = "${project.version}"
             |
             |// Override the Gradle-detected classpath with the ProGuard'd
             |// jar directory. Conveyor expands a directory entry to every
