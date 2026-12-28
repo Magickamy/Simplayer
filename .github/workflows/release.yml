@@ -142,6 +142,8 @@ jobs:
           require_one '*.AppImage'
           require_one '*.dmg'
           require_one '*.msix'
+          require_one '*.crt'
+          require_one '*.bat'
           require_one '*.ipa'
           require_one "Simplayer-source-${RELEASE_VERSION}.tar.gz"
           require_one "Simplayer-source-${RELEASE_VERSION}.tar.gz.sha256"
