@@ -225,7 +225,6 @@ jobs:
           name: desktop-mac-zips
           path: output/*-mac-*.zip
           if-no-files-found: error
-          if-no-files-found: error
 
       # Stage the Windows installer components as individual release assets.
       # The offline installer is assembled by the user from these three files.
