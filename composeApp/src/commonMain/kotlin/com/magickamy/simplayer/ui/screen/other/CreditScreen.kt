@@ -41,7 +41,6 @@ import androidx.compose.ui.text.style.TextDecoration
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.navigation.NavController
-import com.magickamy.simplayer.domain.extension.now
 import com.magickamy.simplayer.expect.openUrl
 import com.magickamy.simplayer.expect.ui.DesktopMiniPlayerClearance
 import com.magickamy.simplayer.expect.ui.VerticalScrollBar
@@ -109,9 +108,9 @@ fun CreditScreen(
             fontSize = scaledSp(13),
         )
 
-        // Developer - clickable, opens dev blog
+        // Simplayer project maintainers
         Text(
-            text = stringResource(Res.string.maxrave_dev),
+            text = "Simplayer contributors",
             style = typo().bodyMedium,
             textDecoration = TextDecoration.Underline,
             modifier =
@@ -122,7 +121,7 @@ fun CreditScreen(
 
         // Required attribution under the SimpMusic license's additional section 7 terms.
         Text(
-            text = "Based on SimpMusic by maxrave-dev",
+            text = "Based on SimpMusic by maxrave-dev - https://github.com/maxrave-dev/SimpMusic",
             style = typo().bodySmall,
             textDecoration = TextDecoration.Underline,
             modifier =
@@ -156,7 +155,8 @@ fun CreditScreen(
 
         // App description
         Text(
-            text = stringResource(Res.string.credit_app),
+            text = "Simplayer is an independent open-source music player maintained by the Simplayer contributors. " +
+                "It is derived from SimpMusic and is not an official release or endorsed by maxrave-dev.",
             style = typo().bodyMedium,
             modifier =
                 Modifier
@@ -259,9 +259,9 @@ fun CreditScreen(
             )
         }
 
-        // Copyright text
+        // Keep original and third-party rights with their respective holders.
         Text(
-            text = stringResource(Res.string.copyright, now().year.toString()),
+            text = "Simplayer is independently maintained. Original copyright and license notices remain with their respective holders.",
             style = typo().bodySmall,
             modifier =
                 Modifier
