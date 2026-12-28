@@ -185,7 +185,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: app-full-release
-          path: androidApp/build/outputs/apk/release/*.apk
+          path: androidApp/build/outputs/apk/release/Simplayer-full-*.apk
           if-no-files-found: error
 
   # Simplayer for vivo: androidApp under a package vivo's Origin Island follows (vivoAndroidApp),
@@ -265,7 +265,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: app-vivo-release
-          path: vivoAndroidApp/build/outputs/apk/release/*.apk
+          path: vivoAndroidApp/build/outputs/apk/release/Simplayer-full-vivo-*.apk
           if-no-files-found: error
 
   build-foss-release:
@@ -325,4 +325,5 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: app-foss-release
-          path: androidApp/build/outputs/apk/release/*.apk
+          path: androidApp/build/outputs/apk/release/Simplayer-foss-*.apk
+          if-no-files-found: error
