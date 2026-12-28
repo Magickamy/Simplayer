@@ -8,8 +8,9 @@ concurrency:
 # Full build only, there is no FOSS IPA.
 #
 # Runs on GitHub's free xcode-27 image (macOS 27, 3-core M1, 7 GB RAM), the Xcode 27 the app is built with. The Release framework is linked with
-# Kotlin/Native's release binary cache (one prebuilt cache per library), which keeps the link at about
-# 2.4 GB of heap and 4.3 GB of RAM with clang (measured 2026-12-08); whole-program LTO without it needs
+# Kotlin/Native's release binary cache. Both kotlin.native.binary.enableReleaseBinaryCache
+# and kotlin.internal.native.enableReleaseBinaryCache are required: they make KGP pass per-library
+# caches instead of attempting the memory-heavy whole-program LTO path on this 7 GB runner.
 # more than 8 GB and does not fit this runner.
 #
 # The IPA is unsigned: users sign it themselves (AltStore, Sideloadly...).
@@ -164,6 +165,7 @@ jobs:
         run: >-
           python3 scripts/build-ios-framework.py :iosFramework:linkReleaseFrameworkIosArm64
           -Pkotlin.native.binary.enableReleaseBinaryCache=true
+          -Pkotlin.internal.native.enableReleaseBinaryCache=true
           "-Dorg.gradle.jvmargs=-Xmx5g -XX:+UseParallelGC"
           --max-workers=1
 
