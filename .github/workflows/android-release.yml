@@ -40,7 +40,7 @@ jobs:
           git archive --format=zip --prefix="Simplayer-${GITHUB_SHA}/" --output="$archive" "$GITHUB_SHA"
           {
             echo "## Corresponding source"
-            echo "The source corresponding to this workflow run's binaries and build artifacts is pinned to commit `$GITHUB_SHA`."
+            echo "The source corresponding to this workflow run's binaries and build artifacts is pinned to commit: $GITHUB_SHA."
             echo
             echo "- [Source tree](https://github.com/Magickamy/Simplayer/tree/$GITHUB_SHA)"
             echo "- [Download source ZIP](https://github.com/Magickamy/Simplayer/archive/$GITHUB_SHA.zip)"
