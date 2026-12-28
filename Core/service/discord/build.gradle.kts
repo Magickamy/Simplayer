@@ -10,6 +10,7 @@ plugins {
 kotlin {
     android {
         namespace = "org.simplayer.discord"
+        withHostTest {}
         compileSdk {
             version = release(37) { minorApiLevel = 2 }
         }
