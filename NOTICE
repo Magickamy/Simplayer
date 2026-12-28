@@ -1,0 +1,50 @@
+Simplayer — Copyright and Third-Party Notices
+=================================================
+
+Simplayer is a modified, renamed and independently maintained version of
+SimpMusic. It contains code derived from:
+
+  SimpMusic
+  Copyright (C) maxrave-dev and other respective contributors
+  https://github.com/maxrave-dev/SimpMusic
+
+This project is distributed under the GNU General Public License, version 3
+(GPL-3.0), together with the applicable additional terms under section 7
+included in the LICENSE file. The original copyright and license notices in
+upstream files remain applicable and must be preserved.
+
+Modification notice
+-------------------
+This repository is a modified version of SimpMusic. It has been renamed to
+Simplayer and contains changes made by its maintainers and contributors.
+The modifications in this repository are maintained separately from the
+upstream SimpMusic project. Relevant modified files and releases should be
+identified as modified versions and dated.
+
+Required attribution
+--------------------
+The application About/Credits screen must display:
+
+  Based on SimpMusic by maxrave-dev - https://github.com/maxrave-dev/SimpMusic
+
+Project source:
+  https://github.com/Magickamy/Simplayer
+
+Trademark notice
+----------------
+The names and branding of SimpMusic and maxrave-dev, and the SimpMusic logo
+and icons, are not licensed for use as Simplayer branding or endorsement.
+Simplayer uses its own name, application identifier and branding.
+
+AI training notice
+------------------
+The additional terms in the upstream LICENSE prohibit use of SimpMusic
+material to train, fine-tune or evaluate AI models. Those terms are retained
+in this repository's LICENSE.
+
+Third-party components
+----------------------
+Third-party libraries and assets remain subject to their own copyright and
+license terms. Their notices are not replaced by this project's GPL license.
+See the generated third-party library notices in the application and the
+individual component repositories for their applicable terms.

@@ -1,18 +1,15 @@
-## Legal Disclaimer & Terms of Use
+## Simplayer — Legal Disclaimer
 
-### 1. 100% Free, Open-Source & Strictly Non-Commercial
-SimpMusic is a fully open-source project (FOSS) created purely for educational purposes and personal use. **We do not sell this application, nor do we monetize it in any way.** There are no advertisements, no premium features, no subscriptions, and no hidden fees within the app. This project has absolutely no commercial value or financial intent.
+### Copyright and open-source license
+Simplayer is a modified version of [SimpMusic](https://github.com/maxrave-dev/SimpMusic), originally created by maxrave-dev and its contributors. Simplayer is distributed under the GNU General Public License version 3 (GPL-3.0), together with the applicable additional terms under section 7. The complete license and required notices are available in the repository's [LICENSE](https://github.com/Magickamy/Simplayer/blob/main/LICENSE) and [NOTICE](https://github.com/Magickamy/Simplayer/blob/main/NOTICE) files.
 
-### 2. A Custom Browser with Content Filtering
-SimpMusic acts strictly as a specialized, third-party web browser and client. It simply parses the publicly available website content and APIs of YouTube and YouTube Music, rendering them in a custom user interface. The ad-free experience it provides is fundamentally no different from using a standard web browser (like Chrome, Firefox, or Brave) equipped with a common ad-blocking extension (such as uBlock Origin).
+The application is independently maintained as Simplayer. It is not the official SimpMusic application and is not endorsed by maxrave-dev. SimpMusic names, logos and icons are not used as Simplayer branding.
 
-### 3. Support Content Creators
-We deeply respect the hard work of artists, musicians, and content creators. **We strongly encourage all users to subscribe to [YouTube Premium](https://www.youtube.com/premium).** Purchasing a Premium subscription is the best way to financially support the creators you listen to and ensure the continued growth of the platform. SimpMusic is built as a proof-of-concept for developers and enthusiasts, not to harm creators' revenues.
+### Third-party content and services
+Simplayer does not claim ownership of third-party names, trademarks, recordings, artwork, metadata or other content that may be accessed through integrations or supplied by users. Such material remains the property of its respective rights holders and is subject to their terms.
 
-### 4. No Hosting of Copyrighted Material
-We do not host, upload, distribute, or store any audio, video, or copyrighted media files on our own servers. All content accessed through this application is stored entirely on Google's/YouTube's servers and remains the property of their respective copyright owners. The app merely acts as a conduit to stream publicly accessible links.
+### User responsibility
+Users are responsible for ensuring that their use of Simplayer and any third-party services or content complies with applicable laws and the terms that govern those services. The project is provided on an “AS IS” basis, without warranties to the extent permitted by applicable law. The complete warranty disclaimer and limitation of liability are set out in GPL-3.0.
 
-### 5. User Responsibility & Legal Contact
-The software is provided "AS IS", without warranty of any kind. The developers of SimpMusic do not encourage or condone piracy. Users are solely responsible for ensuring their usage of this app complies with their local copyright laws and the Terms of Service of the platforms they access.
-
-Because we do not host any media files, we cannot process DMCA takedown requests for audio or video content. However, if you represent a copyright holder or have legal concerns regarding the open-source code itself, please contact us via email at: **ndtminh2608@gmail.com**
+### Legal and copyright contact
+For concerns about this repository's source code, copyright notices or licensing, please use the [Simplayer GitHub repository](https://github.com/Magickamy/Simplayer) and its issue tracker. For material owned by SimpMusic contributors, contact the relevant upstream rights holder through the [SimpMusic project](https://github.com/maxrave-dev/SimpMusic).
