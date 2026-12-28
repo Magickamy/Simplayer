@@ -71,6 +71,7 @@ jobs:
     needs: versioned-source
     uses: ./.github/workflows/android-release.yml
     with:
+      source_managed_externally: true
       version: ${{ needs.versioned-source.outputs.version }}
     secrets: inherit
 
@@ -79,6 +80,7 @@ jobs:
     needs: versioned-source
     uses: ./.github/workflows/desktop-release.yml
     with:
+      source_managed_externally: true
       version: ${{ needs.versioned-source.outputs.version }}
     secrets: inherit
 
@@ -87,6 +89,7 @@ jobs:
     needs: versioned-source
     uses: ./.github/workflows/ios-release.yml
     with:
+      source_managed_externally: true
       version: ${{ needs.versioned-source.outputs.version }}
     secrets: inherit
 
