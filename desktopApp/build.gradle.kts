@@ -332,10 +332,14 @@ compose.desktop {
             }
             windows {
                 includeAllModules = true
+                // Windows MSI requires MAJOR.MINOR.BUILD and rejects SemVer
+                // prerelease/build metadata such as 2.9.1-rc.1.
                 packageVersion =
                     libs.versions.version.name
                         .get()
                         .removeSuffix("-hf")
+                        .substringBefore('-')
+                        .substringBefore('+')
                 iconFile.set(rootDir.resolve("composeApp/icon/circle_app_icon.ico"))
             }
             linux {
