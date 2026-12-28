@@ -131,6 +131,27 @@ fun CreditScreen(
                 },
         )
 
+        // GPL-3.0 requires the interactive UI to provide prominent legal notices.
+        Text(
+            text = "Copyright © Simplayer contributors and the original SimpMusic contributors. " +
+                "Licensed under GNU GPL-3.0 with additional terms. " +
+                "This software is provided without warranty. You may redistribute it under the license.",
+            style = typo().bodySmall,
+            modifier =
+                Modifier
+                    .fillMaxWidth()
+                    .padding(horizontal = 25.dp),
+            textAlign = TextAlign.Start,
+        )
+        Text(
+            text = "View GNU GPL-3.0 and additional terms",
+            style = typo().bodySmall,
+            textDecoration = TextDecoration.Underline,
+            modifier = Modifier.clickable {
+                openUrl("https://github.com/Magickamy/Simplayer/blob/main/LICENSE")
+            },
+        )
+
         Spacer(modifier = Modifier.height(20.dp))
 
         // App description
