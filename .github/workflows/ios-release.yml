@@ -164,8 +164,8 @@ jobs:
         run: >-
           python3 scripts/build-ios-framework.py :iosFramework:linkReleaseFrameworkIosArm64
           -Pkotlin.native.binary.enableReleaseBinaryCache=true
-          "-Dorg.gradle.jvmargs=-Xmx4g -XX:+UseParallelGC"
-          --max-workers=2
+          "-Dorg.gradle.jvmargs=-Xmx5g -XX:+UseParallelGC"
+          --max-workers=1
 
       - name: Archive app (unsigned)
         run: |
