@@ -1,8 +1,8 @@
 name: Build desktop release packages (Linux, macOS and Windows)
 
 concurrency:
-  group: ${{ github.workflow }}-${{ github.ref }}
-  cancel-in-progress: true
+  group: desktop-${{ github.workflow }}-${{ github.ref }}-${{ inputs.version || 'build' }}
+  cancel-in-progress: false
 
 # Two-job pipeline:
 #  1) build-desktop-packages (ubuntu-22.04) — Conveyor cross-builds
