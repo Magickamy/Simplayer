@@ -1,3 +1,4 @@
+// Modified from SimpMusic by maxrave-dev; Simplayer changes dated 2026-12-28.
 package com.magickamy.simplayer.ui.screen.other
 
 import androidx.compose.foundation.Image
@@ -116,6 +117,17 @@ fun CreditScreen(
             modifier =
                 Modifier.clickable {
                     openUrl("https://github.com/Magickamy/Simplayer")
+                },
+        )
+
+        // Required attribution under the SimpMusic license's additional section 7 terms.
+        Text(
+            text = "Based on SimpMusic by maxrave-dev",
+            style = typo().bodySmall,
+            textDecoration = TextDecoration.Underline,
+            modifier =
+                Modifier.clickable {
+                    openUrl("https://github.com/maxrave-dev/SimpMusic")
                 },
         )
 
