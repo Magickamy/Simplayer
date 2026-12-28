@@ -35,7 +35,7 @@ on:
       - '.github/ISSUE_TEMPLATE/**'
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
   corresponding-source:
