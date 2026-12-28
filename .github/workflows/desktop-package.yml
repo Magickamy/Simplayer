@@ -38,6 +38,40 @@ permissions:
   contents: write
 
 jobs:
+  corresponding-source:
+    name: Package corresponding source
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout exact build commit
+        uses: actions/checkout@v6
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 1
+
+      - name: Create source archive and publish permanent source links
+        shell: bash
+        run: |
+          set -euo pipefail
+          archive="Simplayer-source-${GITHUB_SHA}.zip"
+          git archive --format=zip --prefix="Simplayer-${GITHUB_SHA}/" --output="$archive" "$GITHUB_SHA"
+          {
+            echo "## Corresponding source"
+            echo "The source corresponding to this workflow run's binaries and build artifacts is pinned to commit `$GITHUB_SHA`."
+            echo
+            echo "- [Source tree](https://github.com/Magickamy/Simplayer/tree/$GITHUB_SHA)"
+            echo "- [Download source ZIP](https://github.com/Magickamy/Simplayer/archive/$GITHUB_SHA.zip)"
+            echo "- [Download source TAR.GZ](https://github.com/Magickamy/Simplayer/archive/$GITHUB_SHA.tar.gz)"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload matching source archive
+        uses: actions/upload-artifact@v4
+        with:
+          name: corresponding-source-${{ github.sha }}
+          path: Simplayer-source-${{ github.sha }}.zip
+          if-no-files-found: error
+          retention-days: 90
+
   build-desktop-packages:
     name: Build desktop packages (AppImage + Mac zip + Windows msix)
     runs-on: ubuntu-22.04
