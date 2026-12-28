@@ -24,6 +24,7 @@ jobs:
     timeout-minutes: 10
     outputs:
       version: ${{ steps.version.outputs.value }}
+      android_version_code: ${{ steps.version.outputs.android_version_code }}
     steps:
       - name: Checkout exact release commit
         uses: actions/checkout@v6
@@ -40,6 +41,7 @@ jobs:
           VERSION_CODE=$((1000 + GITHUB_RUN_NUMBER))
           python3 scripts/apply_release_version.py "$RELEASE_VERSION" --android-version-code "$VERSION_CODE"
           echo "value=$RELEASE_VERSION" >> "$GITHUB_OUTPUT"
+          echo "android_version_code=$VERSION_CODE" >> "$GITHUB_OUTPUT"
           echo "Android versionCode: $VERSION_CODE"
 
       - name: Package exact versioned source
@@ -73,6 +75,7 @@ jobs:
     with:
       source_managed_externally: true
       version: ${{ needs.versioned-source.outputs.version }}
+      android_version_code: ${{ needs.versioned-source.outputs.android_version_code }}
     secrets: inherit
 
   desktop:
