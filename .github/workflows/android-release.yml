@@ -21,6 +21,40 @@ permissions:
   contents: write
 
 jobs:
+  corresponding-source:
+    name: Package corresponding source
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout exact build commit
+        uses: actions/checkout@v6
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 1
+
+      - name: Create source archive and publish permanent source links
+        shell: bash
+        run: |
+          set -euo pipefail
+          archive="Simplayer-source-${GITHUB_SHA}.zip"
+          git archive --format=zip --prefix="Simplayer-${GITHUB_SHA}/" --output="$archive" "$GITHUB_SHA"
+          {
+            echo "## Corresponding source"
+            echo "The source corresponding to this workflow run's binaries and build artifacts is pinned to commit: $GITHUB_SHA."
+            echo
+            echo "- [Source tree](https://github.com/Magickamy/Simplayer/tree/$GITHUB_SHA)"
+            echo "- [Download source ZIP](https://github.com/Magickamy/Simplayer/archive/$GITHUB_SHA.zip)"
+            echo "- [Download source TAR.GZ](https://github.com/Magickamy/Simplayer/archive/$GITHUB_SHA.tar.gz)"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload matching source archive
+        uses: actions/upload-artifact@v4
+        with:
+          name: corresponding-source-${{ github.sha }}
+          path: Simplayer-source-${{ github.sha }}.zip
+          if-no-files-found: error
+          retention-days: 90
+
   lint-vital:
     name: Lint release (${{ matrix.name }})
     runs-on: ubuntu-latest
@@ -41,6 +75,7 @@ jobs:
       - run: ./gradlew ${{ matrix.task }} -PisFullBuild=${{ matrix.full }}
 
   build-full-release:
+    needs: corresponding-source
     name: Build full release version
     runs-on: ubuntu-latest
     timeout-minutes: 30
@@ -106,6 +141,7 @@ jobs:
   # Simplayer for vivo: androidApp under a package vivo's Origin Island follows (vivoAndroidApp),
   # Full build, arm64-v8a only, signed with the same key so the official-build check accepts it.
   build-vivo-release:
+    needs: corresponding-source
     name: Build vivo release version
     runs-on: ubuntu-latest
     timeout-minutes: 30
@@ -169,6 +205,7 @@ jobs:
           path: vivoAndroidApp/build/outputs/apk/release/*.apk
 
   build-foss-release:
+    needs: corresponding-source
     name: Build foss release version
     runs-on: ubuntu-latest
     timeout-minutes: 30
@@ -214,6 +251,7 @@ jobs:
           path: androidApp/build/outputs/apk/release/*.apk
 
   build-desktop-packages:
+    needs: corresponding-source
     name: Build desktop packages (AppImage + Mac zip + Windows msix)
     runs-on: ubuntu-22.04
     timeout-minutes: 60
@@ -450,6 +488,7 @@ jobs:
   # with Kotlin/Native's release binary cache, which keeps the link at about 2.4 GB of heap and 4.3 GB of
   # RAM with clang (measured 2026-12-08); whole-program LTO without it needs more than 8 GB.
   build-ios-release:
+    needs: corresponding-source
     name: Build iOS release IPA (unsigned)
     permissions:
       contents: read
