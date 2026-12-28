@@ -13,6 +13,7 @@ kotlin {
     // See: https://kotlinlang.org/docs/multiplatform-discover-project.html#targets
     android {
         namespace = "org.simplayer.lyrics"
+        withHostTest {}
         compileSdk {
             version = release(37) { minorApiLevel = 2 }
         }
