@@ -344,10 +344,15 @@ compose.desktop {
             }
             linux {
                 includeAllModules = true
+                // Conveyor's Linux package version parser rejects SemVer prerelease
+                // labels such as 0.0.0-pr.3.6. Keep the app's SemVer version intact,
+                // but publish the numeric MAJOR.MINOR.BUILD package version.
                 packageVersion =
                     libs.versions.version.name
                         .get()
                         .removeSuffix("-hf")
+                        .substringBefore('-')
+                        .substringBefore('+')
                 iconFile.set(rootDir.resolve("composeApp/icon/circle_app_icon.png"))
             }
         }
