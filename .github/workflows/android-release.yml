@@ -23,6 +23,11 @@ on:
         required: false
         type: boolean
         default: false
+      android_version_code:
+        description: 'Android versionCode computed by the release orchestrator.'
+        required: false
+        type: string
+        default: ''
   push:
     branches:
       - 'main'
@@ -56,7 +61,10 @@ jobs:
           RELEASE_VERSION: ${{ inputs.version }}
         run: |
           set -euo pipefail
-          VERSION_CODE=$((1000 + GITHUB_RUN_NUMBER))
+          VERSION_CODE="${{ inputs.android_version_code }}"
+          if [[ -z "$VERSION_CODE" ]]; then
+            VERSION_CODE=$((1000 + GITHUB_RUN_NUMBER))
+          fi
           python3 scripts/apply_release_version.py "$RELEASE_VERSION" --android-version-code "$VERSION_CODE"
 
       - name: Create source archive and publish permanent source links
@@ -124,7 +132,10 @@ jobs:
           RELEASE_VERSION: ${{ inputs.version }}
         run: |
           set -euo pipefail
-          VERSION_CODE=$((1000 + GITHUB_RUN_NUMBER))
+          VERSION_CODE="${{ inputs.android_version_code }}"
+          if [[ -z "$VERSION_CODE" ]]; then
+            VERSION_CODE=$((1000 + GITHUB_RUN_NUMBER))
+          fi
           python3 scripts/apply_release_version.py "$RELEASE_VERSION" --android-version-code "$VERSION_CODE"
 
       - name: set up JDK 21
@@ -201,7 +212,10 @@ jobs:
           RELEASE_VERSION: ${{ inputs.version }}
         run: |
           set -euo pipefail
-          VERSION_CODE=$((1000 + GITHUB_RUN_NUMBER))
+          VERSION_CODE="${{ inputs.android_version_code }}"
+          if [[ -z "$VERSION_CODE" ]]; then
+            VERSION_CODE=$((1000 + GITHUB_RUN_NUMBER))
+          fi
           python3 scripts/apply_release_version.py "$RELEASE_VERSION" --android-version-code "$VERSION_CODE"
 
       - name: set up JDK 21
@@ -276,7 +290,10 @@ jobs:
           RELEASE_VERSION: ${{ inputs.version }}
         run: |
           set -euo pipefail
-          VERSION_CODE=$((1000 + GITHUB_RUN_NUMBER))
+          VERSION_CODE="${{ inputs.android_version_code }}"
+          if [[ -z "$VERSION_CODE" ]]; then
+            VERSION_CODE=$((1000 + GITHUB_RUN_NUMBER))
+          fi
           python3 scripts/apply_release_version.py "$RELEASE_VERSION" --android-version-code "$VERSION_CODE"
 
       - name: set up JDK 21
