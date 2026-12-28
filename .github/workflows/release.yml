@@ -138,7 +138,9 @@ jobs:
               exit 1
             fi
           }
-          require_one '*.apk'
+          require_one 'Simplayer-full-*.apk'
+          require_one 'Simplayer-foss-*.apk'
+          require_one 'Simplayer-full-vivo-*.apk'
           require_one '*.AppImage'
           require_one '*.dmg'
           require_one '*.msix'
