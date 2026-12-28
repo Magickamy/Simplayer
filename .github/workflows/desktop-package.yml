@@ -73,6 +73,7 @@ jobs:
           retention-days: 90
 
   build-desktop-packages:
+    needs: corresponding-source
     name: Build desktop packages (AppImage + Mac zip + Windows msix)
     runs-on: ubuntu-22.04
     timeout-minutes: 60
