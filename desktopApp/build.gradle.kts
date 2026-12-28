@@ -55,10 +55,16 @@ plugins {
     alias(libs.plugins.compose.hotReload)
 }
 
+// Conveyor consumes the Gradle project version as app.version. Its Linux
+// package version parser rejects SemVer prerelease labels (for example
+// 0.0.0-pr.3.7), so supply the numeric MAJOR.MINOR.BUILD triplet here.
+// The app's displayed version still comes from libs.versions.version.name.
 version =
     libs.versions.version.name
         .get()
         .removeSuffix("-hf")
+        .substringBefore('-')
+        .substringBefore('+')
 
 kotlin {
     // 21 matches :media-jvm-ui (requires 21+).
