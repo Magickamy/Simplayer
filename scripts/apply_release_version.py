@@ -43,6 +43,19 @@ def main() -> int:
         )
         return 2
 
+    # Compose's Windows MSI packaging uses MAJOR.MINOR.BUILD, with
+    # limits stricter than SemVer. Prerelease/build metadata is stripped
+    # for MSI versioning in desktopApp/build.gradle.kts.
+    core_version = version.split("-", 1)[0].split("+", 1)[0]
+    major, minor, build = (int(part) for part in core_version.split("."))
+    if major > 255 or minor > 255 or build > 65535:
+        print(
+            "Windows MSI version components exceed its limits "
+            "(MAJOR <= 255, MINOR <= 255, BUILD <= 65535).",
+            file=sys.stderr,
+        )
+        return 2
+
     if args.android_version_code is not None:
         if not 1 <= args.android_version_code <= MAX_ANDROID_VERSION_CODE:
             print("Android versionCode must be between 1 and 2,100,000,000.", file=sys.stderr)
