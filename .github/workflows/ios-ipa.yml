@@ -4,7 +4,7 @@ concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
 
-# Runs on every push to dev, as the desktop packages do; the build-ios-release job in android-release.yml builds main.
+# Development and PR workflow. The dedicated main-branch release pipeline is in ios-release.yml.
 # Full build only, there is no FOSS IPA.
 #
 # Runs on GitHub's free xcode-27 image (macOS 27, 3-core M1, 7 GB RAM), the Xcode 27 the app is built with. The Release framework is linked with
