@@ -1,8 +1,8 @@
 name: Build iOS release IPA (unsigned)
 
 concurrency:
-  group: ${{ github.workflow }}-${{ github.ref }}
-  cancel-in-progress: true
+  group: ios-${{ github.workflow }}-${{ github.ref }}-${{ inputs.version || 'build' }}
+  cancel-in-progress: false
 
 # Dedicated main-branch release workflow. Development builds and PR validation remain in ios-ipa.yml.
 # Full build only, there is no FOSS IPA.
