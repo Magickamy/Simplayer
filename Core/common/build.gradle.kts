@@ -13,6 +13,8 @@ kotlin {
     // See: https://kotlinlang.org/docs/multiplatform-discover-project.html#targets
     android {
         namespace = "com.magickamy.simplayer.common"
+        withHostTest {}
+        withDeviceTest {}
         compileSdk {
             version = release(37) { minorApiLevel = 2 }
         }
