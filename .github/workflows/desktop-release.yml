@@ -161,12 +161,18 @@ jobs:
           path: mpv-natives
           key: mpv-natives-${{ hashFiles('composeApp/build.gradle.kts') }}
 
-      # Run the three independent preparation tasks in one Gradle invocation.
-      # This shares a single daemon/configuration pass instead of starting Gradle
-      # three times, while preserving the required order before Conveyor runs.
-      - name: Prepare desktop build inputs
-        run: |
-          ./gradlew exportLibraryDefinitions :composeApp:mpvSetupAll :desktopApp:writeConveyorConfig --no-configuration-cache
+      # Keep exportLibraryDefinitions in its own Gradle invocation.
+      # It writes into composeResources, which is also consumed by the Compose
+      # resource-copy tasks. Combining it with the desktop build graph makes
+      # Gradle 9.8 report an implicit output dependency.
+      - name: Export library definitions
+        run: ./gradlew exportLibraryDefinitions --no-configuration-cache
+
+      - name: Prepare mpv native libraries
+        run: ./gradlew :composeApp:mpvSetupAll --no-configuration-cache
+
+      - name: Prepare Conveyor configuration
+        run: ./gradlew :desktopApp:writeConveyorConfig --no-configuration-cache
 
       # Linux first: `make linux-app` emits the unpacked tree under output/
       # that our packageConveyorAppImage task wraps into a portable AppImage.
