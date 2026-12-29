@@ -22,18 +22,6 @@ on:
         description: 'Release version (SemVer, e.g. 2.9.1)'
         required: true
         type: string
-  workflow_call:
-    inputs:
-      version:
-        description: 'Release version (SemVer, without a leading v)'
-        required: false
-        type: string
-        default: ''
-      source_managed_externally:
-        description: 'Set true when the caller provides the matching versioned source archive.'
-        required: false
-        type: boolean
-        default: false
   push:
     branches:
       - 'main'
@@ -50,7 +38,6 @@ permissions:
 
 jobs:
   corresponding-source:
-    if: ${{ !inputs.source_managed_externally }}
     name: Package corresponding source
     runs-on: ubuntu-latest
     timeout-minutes: 5
@@ -93,7 +80,6 @@ jobs:
 
   build-ipa:
     needs: corresponding-source
-    if: ${{ !cancelled() && (needs.corresponding-source.result == 'success' || (inputs.source_managed_externally && needs.corresponding-source.result == 'skipped')) }}
     name: Build unsigned IPA
     runs-on: xcode-27
     timeout-minutes: 60
