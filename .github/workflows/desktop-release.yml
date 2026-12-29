@@ -155,23 +155,18 @@ jobs:
           echo "LASTFM_SECRET=${{ secrets.LASTFM_SECRET }}" >> ./local.properties
           echo "DISCORD_CLIENT_ID=${{ secrets.DISCORD_CLIENT_ID }}" >> ./local.properties
 
-      - name: Generate aboutLibraries.json
-        run: ./gradlew exportLibraryDefinitions
-
       - name: Cache mpv-natives
         uses: actions/cache@v4
         with:
           path: mpv-natives
           key: mpv-natives-${{ hashFiles('composeApp/build.gradle.kts') }}
 
-      - name: Populate mpv-natives for all OSes
-        run: ./gradlew :composeApp:mpvSetupAll --no-configuration-cache
-
-      - name: Generate Conveyor config
-        # Run writeConveyorConfig BEFORE Conveyor so the parser only reads
-        # the static generated.conveyor.conf and never tastes Gradle stdout
-        # (which can contain plugin println output and break HOCON parsing).
-        run: ./gradlew :desktopApp:writeConveyorConfig --no-configuration-cache
+      # Run the three independent preparation tasks in one Gradle invocation.
+      # This shares a single daemon/configuration pass instead of starting Gradle
+      # three times, while preserving the required order before Conveyor runs.
+      - name: Prepare desktop build inputs
+        run: |
+          ./gradlew exportLibraryDefinitions :composeApp:mpvSetupAll :desktopApp:writeConveyorConfig --no-configuration-cache
 
       # Linux first: `make linux-app` emits the unpacked tree under output/
       # that our packageConveyorAppImage task wraps into a portable AppImage.
