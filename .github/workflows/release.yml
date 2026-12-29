@@ -138,8 +138,13 @@ jobs:
               exit 1
             fi
           }
-          require_one 'Simplayer-full-*.apk'
-          require_one 'Simplayer-foss-*.apk'
+          # Publish the three requested Android variants as standalone APK release assets.
+          require_one 'Simplayer-full-armeabi-v7a-release.apk'
+          require_one 'Simplayer-full-arm64-v8a-release.apk'
+          require_one 'Simplayer-full-universal-release.apk'
+          require_one 'Simplayer-foss-armeabi-v7a-release.apk'
+          require_one 'Simplayer-foss-arm64-v8a-release.apk'
+          require_one 'Simplayer-foss-universal-release.apk'
           require_one 'Simplayer-full-vivo-*.apk'
           require_one '*.AppImage'
           require_one '*.dmg'
