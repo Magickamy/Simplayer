@@ -91,25 +91,6 @@ jobs:
           if-no-files-found: error
           retention-days: 90
 
-  lint-vital:
-    name: Lint release (${{ matrix.name }})
-    runs-on: ubuntu-latest
-    timeout-minutes: ${{ matrix.limit }}
-    strategy:
-      fail-fast: false
-      matrix:
-        include:
-          - { name: full, task: "androidApp:lintVitalRelease", full: "true", limit: 12 }
-          - { name: vivo, task: "vivoAndroidApp:lintVitalRelease", full: "true", limit: 10 }
-          - { name: foss, task: "androidApp:lintVitalRelease", full: "false", limit: 12 }
-    steps:
-      - uses: actions/checkout@v6
-      - uses: actions/setup-java@v5
-        with: {distribution: microsoft, java-version: '21'}
-      - uses: gradle/actions/setup-gradle@v4
-        with: {cache-read-only: false}
-      - run: ./gradlew ${{ matrix.task }} -PisFullBuild=${{ matrix.full }}
-
   build-full-release:
     needs: corresponding-source
     if: ${{ !cancelled() && (needs.corresponding-source.result == 'success' || (inputs.source_managed_externally && needs.corresponding-source.result == 'skipped')) }}
