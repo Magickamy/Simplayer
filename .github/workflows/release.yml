@@ -87,14 +87,6 @@ jobs:
       version: ${{ needs.versioned-source.outputs.version }}
     secrets: inherit
 
-  ios:
-    name: Build iOS IPA
-    needs: versioned-source
-    uses: ./.github/workflows/ios-release.yml
-    with:
-      source_managed_externally: true
-      version: ${{ needs.versioned-source.outputs.version }}
-    secrets: inherit
 
   publish:
     name: Publish GitHub Release
@@ -102,7 +94,6 @@ jobs:
       - versioned-source
       - android
       - desktop
-      - ios
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
@@ -151,7 +142,6 @@ jobs:
           require_one '*.msix'
           require_one '*.crt'
           require_one '*.bat'
-          require_one '*.ipa'
           require_one "Simplayer-source-${RELEASE_VERSION}.tar.gz"
           require_one "Simplayer-source-${RELEASE_VERSION}.tar.gz.sha256"
 
