@@ -35,7 +35,6 @@ android {
             libs.versions.version.name
                 .get()
         vectorDrawables.useSupportLibrary = true
-        multiDexEnabled = true
 
         @Suppress("UnstableApiUsage")
         androidResources {

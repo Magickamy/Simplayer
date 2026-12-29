@@ -13,6 +13,7 @@ kotlin {
     jvmToolchain(21)
     android {
         namespace = "com.magickamy.simplayer.domain"
+        withHostTest {}
         compileSdk {
             version = release(37) { minorApiLevel = 2 }
         }

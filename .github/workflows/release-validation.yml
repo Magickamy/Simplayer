@@ -1,0 +1,34 @@
+name: Validate platform release builds
+
+on:
+  pull_request:
+    branches:
+      - 'main'
+
+permissions:
+  contents: read
+
+jobs:
+  android:
+    name: Validate Android release build
+    uses: ./.github/workflows/android-release.yml
+    with:
+      version: "1.0.0-pr.${{ github.event.pull_request.number }}.${{ github.run_number }}"
+      source_managed_externally: false
+    secrets: inherit
+
+  desktop:
+    name: Validate Linux, macOS and Windows release build
+    uses: ./.github/workflows/desktop-release.yml
+    with:
+      version: "1.0.0-pr.${{ github.event.pull_request.number }}.${{ github.run_number }}"
+      source_managed_externally: false
+    secrets: inherit
+
+  ios:
+    name: Validate iOS release build
+    uses: ./.github/workflows/ios-release.yml
+    with:
+      version: "1.0.0-pr.${{ github.event.pull_request.number }}.${{ github.run_number }}"
+      source_managed_externally: false
+    secrets: inherit

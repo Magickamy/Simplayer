@@ -55,10 +55,16 @@ plugins {
     alias(libs.plugins.compose.hotReload)
 }
 
+// Conveyor consumes the Gradle project version as app.version. Its Linux
+// package version parser rejects SemVer prerelease labels (for example
+// 0.0.0-pr.3.7), so supply the numeric MAJOR.MINOR.BUILD triplet here.
+// The app's displayed version still comes from libs.versions.version.name.
 version =
     libs.versions.version.name
         .get()
         .removeSuffix("-hf")
+        .substringBefore('-')
+        .substringBefore('+')
 
 kotlin {
     // 21 matches :media-jvm-ui (requires 21+).
@@ -146,6 +152,9 @@ tasks.named<hydraulic.conveyor.gradle.WriteConveyorConfigTask>("writeConveyorCon
             |app.fsname = simplayer
             |app.display-name = Simplayer
             |app.rdns-name = com.magickamy.simplayer
+            |// Conveyor's app.version must be numeric-only; do not infer it from the
+            |// SemVer release label or the ProGuard input jar filename.
+            |app.version = "${project.version}"
             |
             |// Override the Gradle-detected classpath with the ProGuard'd
             |// jar directory. Conveyor expands a directory entry to every
@@ -332,18 +341,27 @@ compose.desktop {
             }
             windows {
                 includeAllModules = true
+                // Windows MSI requires MAJOR.MINOR.BUILD and rejects SemVer
+                // prerelease/build metadata such as 2.9.1-rc.1.
                 packageVersion =
                     libs.versions.version.name
                         .get()
                         .removeSuffix("-hf")
+                        .substringBefore('-')
+                        .substringBefore('+')
                 iconFile.set(rootDir.resolve("composeApp/icon/circle_app_icon.ico"))
             }
             linux {
                 includeAllModules = true
+                // Conveyor's Linux package version parser rejects SemVer prerelease
+                // labels such as 0.0.0-pr.3.6. Keep the app's SemVer version intact,
+                // but publish the numeric MAJOR.MINOR.BUILD package version.
                 packageVersion =
                     libs.versions.version.name
                         .get()
                         .removeSuffix("-hf")
+                        .substringBefore('-')
+                        .substringBefore('+')
                 iconFile.set(rootDir.resolve("composeApp/icon/circle_app_icon.png"))
             }
         }

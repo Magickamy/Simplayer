@@ -1,8 +1,8 @@
 name: Build desktop release packages (Linux, macOS and Windows)
 
 concurrency:
-  group: ${{ github.workflow }}-${{ github.ref }}
-  cancel-in-progress: true
+  group: desktop-${{ github.workflow }}-${{ github.ref }}-${{ inputs.version || 'build' }}
+  cancel-in-progress: false
 
 # Two-job pipeline:
 #  1) build-desktop-packages (ubuntu-22.04) — Conveyor cross-builds
@@ -23,6 +23,23 @@ concurrency:
 
 on:
   workflow_dispatch:
+    inputs:
+      version:
+        description: 'Release version (SemVer, e.g. 2.9.1)'
+        required: true
+        type: string
+  workflow_call:
+    inputs:
+      version:
+        description: 'Release version (SemVer, without a leading v)'
+        required: false
+        type: string
+        default: ''
+      source_managed_externally:
+        description: 'Set true when the caller provides the matching versioned source archive.'
+        required: false
+        type: boolean
+        default: false
   push:
     branches:
       - 'main'
@@ -35,10 +52,11 @@ on:
       - '.github/ISSUE_TEMPLATE/**'
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
   corresponding-source:
+    if: ${{ !inputs.source_managed_externally }}
     name: Package corresponding source
     runs-on: ubuntu-latest
     timeout-minutes: 5
@@ -49,31 +67,39 @@ jobs:
           ref: ${{ github.sha }}
           fetch-depth: 1
 
+      - name: Apply requested release version to source
+        if: ${{ inputs.version != '' }}
+        env:
+          RELEASE_VERSION: ${{ inputs.version }}
+        run: python3 scripts/apply_release_version.py "$RELEASE_VERSION"
+
       - name: Create source archive and publish permanent source links
         shell: bash
         run: |
           set -euo pipefail
-          archive="Simplayer-source-${GITHUB_SHA}.zip"
-          git archive --format=zip --prefix="Simplayer-${GITHUB_SHA}/" --output="$archive" "$GITHUB_SHA"
+          archive="Simplayer-source-desktop-${GITHUB_SHA}.tar.gz"
+          stage="$(mktemp -d)"
+          git archive "$GITHUB_SHA" | tar -x -C "$stage"
+          cp gradle/libs.versions.toml "$stage/gradle/libs.versions.toml"
+          tar -czf "$GITHUB_WORKSPACE/$archive" -C "$stage" .
+          rm -rf "$stage"
           {
             echo "## Corresponding source"
-            echo "The source corresponding to this workflow run's binaries and build artifacts is pinned to commit: $GITHUB_SHA."
-            echo
-            echo "- [Source tree](https://github.com/Magickamy/Simplayer/tree/$GITHUB_SHA)"
-            echo "- [Download source ZIP](https://github.com/Magickamy/Simplayer/archive/$GITHUB_SHA.zip)"
-            echo "- [Download source TAR.GZ](https://github.com/Magickamy/Simplayer/archive/$GITHUB_SHA.tar.gz)"
+            echo "The source archive is based on commit $GITHUB_SHA and includes the version applied for this build."
+            echo "- [Source commit](https://github.com/Magickamy/Simplayer/tree/$GITHUB_SHA)"
           } >> "$GITHUB_STEP_SUMMARY"
 
       - name: Upload matching source archive
         uses: actions/upload-artifact@v4
         with:
-          name: corresponding-source-${{ github.sha }}
-          path: Simplayer-source-${{ github.sha }}.zip
+          name: corresponding-source-desktop-${{ github.sha }}
+          path: Simplayer-source-desktop-${{ github.sha }}.tar.gz
           if-no-files-found: error
           retention-days: 90
 
   build-desktop-packages:
     needs: corresponding-source
+    if: ${{ !cancelled() && (needs.corresponding-source.result == 'success' || (inputs.source_managed_externally && needs.corresponding-source.result == 'skipped')) }}
     name: Build desktop packages (AppImage + Mac zip + Windows msix)
     runs-on: ubuntu-22.04
     timeout-minutes: 60
@@ -85,8 +111,14 @@ jobs:
         with:
           submodules: 'recursive'
 
+      - name: Apply requested release version
+        if: ${{ inputs.version != '' }}
+        env:
+          RELEASE_VERSION: ${{ inputs.version }}
+        run: python3 scripts/apply_release_version.py "$RELEASE_VERSION"
+
       - name: Set up JDK 21
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v5
         with:
           java-version: 21
           distribution: "microsoft"
@@ -123,23 +155,18 @@ jobs:
           echo "LASTFM_SECRET=${{ secrets.LASTFM_SECRET }}" >> ./local.properties
           echo "DISCORD_CLIENT_ID=${{ secrets.DISCORD_CLIENT_ID }}" >> ./local.properties
 
-      - name: Generate aboutLibraries.json
-        run: ./gradlew exportLibraryDefinitions
-
       - name: Cache mpv-natives
         uses: actions/cache@v4
         with:
           path: mpv-natives
           key: mpv-natives-${{ hashFiles('composeApp/build.gradle.kts') }}
 
-      - name: Populate mpv-natives for all OSes
-        run: ./gradlew :composeApp:mpvSetupAll --no-configuration-cache
-
-      - name: Generate Conveyor config
-        # Run writeConveyorConfig BEFORE Conveyor so the parser only reads
-        # the static generated.conveyor.conf and never tastes Gradle stdout
-        # (which can contain plugin println output and break HOCON parsing).
-        run: ./gradlew :desktopApp:writeConveyorConfig --no-configuration-cache
+      # Run the three independent preparation tasks in one Gradle invocation.
+      # This shares a single daemon/configuration pass instead of starting Gradle
+      # three times, while preserving the required order before Conveyor runs.
+      - name: Prepare desktop build inputs
+        run: |
+          ./gradlew exportLibraryDefinitions :composeApp:mpvSetupAll :desktopApp:writeConveyorConfig --no-configuration-cache
 
       # Linux first: `make linux-app` emits the unpacked tree under output/
       # that our packageConveyorAppImage task wraps into a portable AppImage.
@@ -185,6 +212,7 @@ jobs:
         with:
           name: desktop-appimage
           path: output/Simplayer-*.AppImage
+          if-no-files-found: error
 
       - name: Upload macOS zips to run artifacts
         uses: actions/upload-artifact@v4
@@ -193,18 +221,11 @@ jobs:
           path: output/*-mac-*.zip
           if-no-files-found: error
 
-      # Bundle Windows installer = install.bat + simplayer.crt + msix.
-      # Conveyor's default .exe wrapper + .appinstaller fetch URLs from
-      # `site.base-url` (GitHub Releases /latest/download/) which 404 for
-      # unreleased builds, so we ship our own scripts/windows/install.bat
-      # that trusts the cert and sideloads the msix offline — no network
-      # round-trip, double-click works, UAC self-elevates.
-      #
-      # Only x64 is shipped — windows.aarch64 is dropped because
-      # androidx.sqlite-bundled lacks a Windows ARM64 native (see
-      # conveyor.conf for full context). ARM Windows users get the x64
-      # msix running under Prism emulation, which works correctly.
-      - name: Bundle Windows offline installer
+      # Stage the Windows installer components as individual release assets.
+      # The offline installer is assembled by the user from these three files.
+      # Conveyor's default .exe wrapper and .appinstaller use the Releases /latest/download/
+      # URL, which does not work for build-only runs.
+      - name: Stage Windows installer files separately
         run: |
           set -euo pipefail
           if [ ! -f output/simplayer.crt ]; then
@@ -217,21 +238,17 @@ jobs:
             exit 1
           fi
           mkdir -p installers/
-          stage="$(mktemp -d)"
-          cp scripts/windows/install.bat "$stage/"
-          cp output/simplayer.crt        "$stage/"
-          cp "$msix"                      "$stage/"
-          ( cd "$stage" && zip -q -j \
-            "${GITHUB_WORKSPACE}/installers/Simplayer-Windows-installer.zip" \
-            install.bat simplayer.crt "$(basename "$msix")" )
-          rm -rf "$stage"
+          cp scripts/windows/install.bat installers/
+          cp output/simplayer.crt installers/
+          cp "$msix" installers/
           ls -lh installers/
 
-      - name: Upload Windows offline installer
+      - name: Upload Windows installer files separately
         uses: actions/upload-artifact@v4
         with:
-          name: desktop-windows
-          path: installers/Simplayer-Windows-installer.zip
+          name: desktop-windows-files
+          path: installers/*
+          if-no-files-found: error
 
   wrap-mac-dmg:
     name: Wrap macOS .zip → .dmg (installer UX)
@@ -243,6 +260,12 @@ jobs:
         shell: bash
     steps:
       - uses: actions/checkout@v6
+
+      - name: Apply requested release version
+        if: ${{ inputs.version != '' }}
+        env:
+          RELEASE_VERSION: ${{ inputs.version }}
+        run: python3 scripts/apply_release_version.py "$RELEASE_VERSION"
 
       - name: Install create-dmg + ImageMagick
         # create-dmg = sindresorhus brew formula. ImageMagick is used to
@@ -299,3 +322,4 @@ jobs:
         with:
           name: desktop-mac-dmg
           path: dist/*.dmg
+          if-no-files-found: error

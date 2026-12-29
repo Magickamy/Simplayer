@@ -46,6 +46,7 @@ kotlin {
     }
     android {
         namespace = "com.magickamy.simplayer.composeapp"
+        withHostTest {}
         compileSdk {
             version = release(37) { minorApiLevel = 2 }
         }

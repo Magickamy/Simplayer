@@ -9,6 +9,7 @@ plugins {
 kotlin {
     android {
         namespace = "org.simplayer.teal"
+        withHostTest {}
         compileSdk {
             version = release(37) { minorApiLevel = 2 }
         }
