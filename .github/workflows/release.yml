@@ -90,6 +90,7 @@ jobs:
 
   publish:
     name: Publish GitHub Release
+    if: ${{ always() && needs.versioned-source.result == 'success' }}
     needs:
       - versioned-source
       - android
