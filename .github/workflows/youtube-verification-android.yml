@@ -1,0 +1,72 @@
+name: YouTube verification Android build
+
+on:
+  push:
+    branches:
+      - feature/youtube-verification-android
+  pull_request:
+    branches:
+      - main
+    paths:
+      - 'Core/**'
+      - 'composeApp/**'
+      - 'androidApp/**'
+      - 'gradle/**'
+      - '*.gradle.kts'
+      - 'gradle.properties'
+      - 'scripts/**'
+      - '.github/workflows/youtube-verification-android.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: youtube-verification-android-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  android-build:
+    name: Compile Android release variant
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v6
+        with:
+          ref: ${{ github.sha }}
+          submodules: recursive
+          fetch-depth: 1
+
+      - name: Set up JDK 21
+        uses: actions/setup-java@v5
+        with:
+          java-version: 21
+          distribution: microsoft
+
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          cache-read-only: false
+
+      - name: Configure Full build
+        shell: bash
+        run: echo 'isFullBuild=true' >> gradle.properties
+
+      - name: Generate library definitions
+        run: ./scripts/gradle_ci.sh exportLibraryDefinitions
+
+      - name: Compile Android release APK
+        timeout-minutes: 25
+        run: ./scripts/gradle_ci.sh androidApp:assembleRelease
+
+      - name: Report result
+        if: always()
+        shell: bash
+        run: |
+          {
+            echo '## Android verification build'
+            echo "- Commit: $GITHUB_SHA"
+            echo "- Result: ${{ job.status }}"
+            echo '- Task: androidApp:assembleRelease'
+          } >> "$GITHUB_STEP_SUMMARY"

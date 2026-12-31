@@ -52,6 +52,7 @@ actual class Extractor {
 
     actual fun logIn(cookie: String?) {
         ServiceList.YouTube.tokens = cookie ?: ""
+        braveNewPipeDownloader.setYouTubeCookie(cookie)
     }
 
     private val botChecked = java.util.concurrent.ConcurrentHashMap.newKeySet<String>()
