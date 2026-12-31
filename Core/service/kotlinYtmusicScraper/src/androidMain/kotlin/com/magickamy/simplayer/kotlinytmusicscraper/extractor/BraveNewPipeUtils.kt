@@ -116,7 +116,8 @@ class BraveNewPipeDownloaderImpl(
             }
         }
 
-        val requestHost = okhttp3.HttpUrl.get(url).host
+        val builtRequest = requestBuilder.build()
+        val requestHost = builtRequest.url.host
         // YouTube extractor requests should never forward the session to other Google services.
         if (requestHost == "youtube.com" || requestHost.endsWith(".youtube.com")) {
             youTubeCookie?.let { requestBuilder.header("Cookie", it) }
