@@ -71,6 +71,17 @@ internal fun List<Pair<Int, String>>.headCheckRandomStream(): Boolean {
 class BraveNewPipeDownloaderImpl(
     proxy: Proxy?,
 ) : Downloader() {
+    @Volatile
+    private var youTubeCookie: String? = null
+
+    /**
+     * Session cookies are supplied only by the user's interactive YouTube sign-in.
+     * They are attached to YouTube/Google web requests only, never to media CDN URLs.
+     */
+    fun setYouTubeCookie(cookie: String?) {
+        youTubeCookie = cookie?.takeIf { it.isNotBlank() }
+    }
+
     private val client =
         OkHttpClient
             .Builder()
@@ -103,6 +114,15 @@ class BraveNewPipeDownloaderImpl(
             } else if (headerValueList.size == 1) {
                 requestBuilder.header(headerName, headerValueList[0])
             }
+        }
+
+        val requestHost = okhttp3.HttpUrl.get(url).host
+        if (requestHost == "youtube.com" ||
+            requestHost.endsWith(".youtube.com") ||
+            requestHost == "google.com" ||
+            requestHost.endsWith(".google.com")
+        ) {
+            youTubeCookie?.let { requestBuilder.header("Cookie", it) }
         }
 
         val response = client.newCall(requestBuilder.build()).execute()
